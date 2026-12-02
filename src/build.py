@@ -28,7 +28,7 @@ CUR = ' aria-current="page"'
 NAV = [('home', '/', 'Home'), ('research', '/research.html', 'Research'),
        ('publications', '/publications.html', 'Publications'), ('working-papers', '/working-papers.html', 'Working Papers'),
        ('projects', '/projects.html', 'Projects'), ('teaching', '/teaching.html', 'Teaching'),
-       ('blog', '/blog/', 'Blog'), ('cv', '/cv.html', 'CV'), ('contact', '/contact.html', 'Contact')]
+       ('blog', '/blog/', 'Notes'), ('cv', '/cv.html', 'CV'), ('contact', '/contact.html', 'Contact')]
 NAV_JA = {'home': 'ホーム', 'research': '研究', 'publications': '論文', 'working-papers': 'ワーキングペーパー',
           'projects': 'プロジェクト', 'teaching': '教育', 'blog': 'ブログ', 'cv': 'CV', 'contact': 'お問い合わせ'}
 STREAM_BY_ID = {s['id']: s for s in STREAMS}
@@ -84,7 +84,7 @@ def head(title, desc, path, lds=(), og_type='website', robots='index, follow'):
   <meta name="twitter:image" content="{BASE}/assets/img/og-image.png">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
-  <link rel="alternate" type="application/rss+xml" title="{NAME} Research Column" href="{BASE}/blog/feed.xml">
+  <link rel="alternate" type="application/rss+xml" title="{NAME} Research Notes" href="{BASE}/blog/feed.xml">
   <script>(function(){{var d=document.documentElement;d.classList.add('js');try{{var t=localStorage.getItem('theme');if(t)d.setAttribute('data-theme',t);}}catch(e){{}}}})();</script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -1151,6 +1151,21 @@ def build_contact():
     page('contact.html', body)
 
 
+def takeaway_html(p):
+    if not p.get('takeaway'):
+        return ''
+    en = f'<p class="kt-en" lang="en">{E(p["takeaway_en"])}</p>' if p.get('takeaway_en') else ''
+    return f'<aside class="key-takeaway" aria-label="Key Takeaway"><p class="kt-h">Key Takeaway</p>{en}<p class="kt-ja">{E(p["takeaway"])}</p></aside>'
+
+
+def related_html(p):
+    ss = [STREAM_BY_ID[x] for x in p.get('streams', []) if x in STREAM_BY_ID]
+    if not ss:
+        return ''
+    li = ''.join(f'<li><a href="/research.html#{x["id"]}"><span class="rs-id">{x["id"]}</span>{E(x["title"])}<span class="rs-ja">{E(x["title_ja"])}</span></a></li>' for x in ss)
+    return f'<section class="related-streams" aria-label="Related Research Streams"><p class="kt-h">Related Research Streams</p><ul>{li}</ul></section>'
+
+
 def build_blog():
     posts = sorted(POSTS, key=lambda p: p['date'], reverse=True)
     items = []
@@ -1164,11 +1179,11 @@ def build_blog():
           <ul class="post-tags">{tags}</ul>
         </div>
       </li>''')
-    blog_ld = {"@context": "https://schema.org", "@type": "Blog", "name": f"{NAME} Research Column", "url": BASE + "/blog/", "inLanguage": "ja", "author": AUTHOR_REF,
+    blog_ld = {"@context": "https://schema.org", "@type": "Blog", "name": f"{NAME} Research Notes", "url": BASE + "/blog/", "inLanguage": "ja", "author": AUTHOR_REF,
                "blogPost": [{"@type": "BlogPosting", "headline": p['title'], "datePublished": p['date'], "url": f"{BASE}/blog/{p['slug']}.html"} for p in posts]}
-    body = head('Research Column', f'{NAME}による学術コラム。設備投資意思決定、キャパシティ制約、人的資本投資、管理会計に関する研究成果と理論の解説。', '/blog/',
-                [blog_ld, crumbs_ld([('Home', '/'), ('Blog', '/blog/')])]) + header('blog') + page_header(
-        'Research Column', '学術コラム', '研究成果と理論的知見を、研究者・実務家に向けて解説します。', [('Home', '/'), ('Blog', '/blog/')]) + f'''<main id="main">
+    body = head('Research Notes', f'{NAME}による研究ノート。設備投資意思決定、キャパシティ制約、人的資本投資、管理会計に関する研究成果と理論の解説。', '/blog/',
+                [blog_ld, crumbs_ld([('Home', '/'), ('Research Notes', '/blog/')])]) + header('blog') + page_header(
+        'Research Notes', '研究ノート', '研究プログラムの理論的背景と知見を、研究者・実務家に向けて解説します。', [('Home', '/'), ('Research Notes', '/blog/')]) + f'''<main id="main">
   <div class="container" style="padding:3rem 1.5rem 4rem">
     <ul class="post-list">
 {chr(10).join(items)}
@@ -1186,12 +1201,12 @@ def build_blog():
               "datePublished": p['date'], "dateModified": p['date'], "inLanguage": "ja", "author": AUTHOR_REF,
               "publisher": AUTHOR_REF, "mainEntityOfPage": BASE + path, "image": BASE + "/assets/img/og-image.png", "keywords": ', '.join(p['tags'])}
         tags = ' · '.join(E(t) for t in p['tags'])
-        body = head(p['title'], p['desc'], path, [ld, crumbs_ld([('Home', '/'), ('Blog', '/blog/'), (p['title'], path)])], og_type='article') + header('blog') + f'''<main id="main">
+        body = head(p['title'], p['desc'], path, [ld, crumbs_ld([('Home', '/'), ('Research Notes', '/blog/'), (p['title'], path)])], og_type='article') + header('blog') + f'''<main id="main">
   <article>
     <header class="article-head">
       <div class="container">
-        <nav class="breadcrumb" aria-label="パンくずリスト"><ol><li><a href="/">Home</a></li><li><a href="/blog/">Research Column</a></li><li aria-current="page">{E(p['title'])}</li></ol></nav>
-        <p class="eyebrow">Research Column · {tags}</p>
+        <nav class="breadcrumb" aria-label="パンくずリスト"><ol><li><a href="/">Home</a></li><li><a href="/blog/">Research Notes</a></li><li aria-current="page">{E(p['title'])}</li></ol></nav>
+        <p class="eyebrow">Research Notes · {tags}</p>
         <h1>{E(p['title'])}</h1>
         <p class="standfirst">{E(p['desc'])}</p>
         <p class="byline">{NAME}（{SITE['affiliation']}）｜ <time datetime="{p['date']}">{ja_date(p['date'])}</time></p>
@@ -1200,11 +1215,13 @@ def build_blog():
     <div class="article-body">
       <div class="container">
         <div class="prose">
+{takeaway_html(p)}
 {content}
+{related_html(p)}
         </div>
         <div class="author-box">
           <p style="margin:0"><strong style="color:var(--ink)">{NAME}</strong>　{SITE['affiliation']}。{SITE['identity']}に取り組んでいる。</p>
-          <p style="margin:.8rem 0 0"><a class="text-link" href="/blog/">コラム一覧</a></p>
+          <p style="margin:.8rem 0 0"><a class="text-link" href="/blog/">研究ノート一覧</a></p>
         </div>
       </div>
     </div>
@@ -1226,9 +1243,9 @@ def build_blog():
     page('blog/feed.xml', f'''<?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
-    <title>{NAME} Research Column</title>
+    <title>{NAME} Research Notes</title>
     <link>{BASE}/blog/</link>
-    <description>{NAME}（{NAME_EN}）による学術コラム</description>
+    <description>{NAME}（{NAME_EN}）による研究ノート</description>
     <language>ja</language>
     <atom:link href="{BASE}/blog/feed.xml" rel="self" type="application/rss+xml"/>
 {feed_items}  </channel>

@@ -619,3 +619,33 @@ i, em { font-style: italic; }
 .btn.is-off { color: var(--ink-3); border-style: dashed; cursor: default; flex-direction: column; line-height: 1.15; }
 .btn.is-off small { font-size: .62rem; font-weight: 400; letter-spacing: .04em; }
 .wp-cite { margin-top: 1rem; }
+
+/* Research Notes */
+.key-takeaway { border: 1px solid var(--rule-strong); border-left: 3px solid var(--accent); background: var(--accent-tint); padding: 1.1rem 1.3rem; margin: 0 0 2.2rem; }
+.kt-h { font-family: var(--sans); font-size: .68rem !important; letter-spacing: .16em; text-transform: uppercase; font-weight: 600; color: var(--accent-ink); margin: 0 0 .5rem !important; }
+.kt-en { font-family: var(--serif); font-size: 1.05rem !important; line-height: 1.55; color: var(--ink); margin: 0 0 .5rem !important; }
+.kt-ja { font-size: .92rem !important; color: var(--ink-2); margin: 0 !important; }
+.note-fig { margin: 2rem 0; padding: 1.2rem 1rem .8rem; border-top: 1px solid var(--rule); border-bottom: 1px solid var(--rule); }
+.note-fig svg { display: block; width: 100%; height: auto; }
+.note-fig figcaption { font-size: .8rem; color: var(--ink-3); margin-top: .6rem; }
+.nf-axis { stroke: var(--ink-3); stroke-width: 1; }
+.nf-demand { stroke: var(--accent); stroke-width: 2; stroke-dasharray: 6 4; fill: none; }
+.nf-cap { stroke: var(--ink); stroke-width: 2.2; fill: none; }
+.nf-gap { fill: var(--accent); opacity: .18; }
+.nf-guide { stroke: var(--rule-strong); stroke-dasharray: 2 3; }
+.nf-pt { fill: var(--ink); }
+.nf-bracket { stroke: var(--ink-3); stroke-width: 1; marker-start: none; }
+.nf-lbl { font-family: var(--sans); font-size: 12px; fill: var(--ink-2); }
+.nf-sm { font-family: var(--sans); font-size: 11px; fill: var(--ink-3); }
+.nf-acc { fill: var(--accent-ink); font-weight: 600; }
+.related-streams { margin: 2.4rem 0 0; padding-top: 1.2rem; border-top: 1px solid var(--ink); }
+.related-streams ul { list-style: none; padding: 0; margin: 0; display: flex; flex-wrap: wrap; gap: .6rem; }
+.related-streams a { display: inline-flex; align-items: baseline; gap: .5rem; padding: .5rem .9rem; border: 1px solid var(--rule-strong); text-decoration: none; color: var(--ink); font-size: .9rem; }
+.related-streams a:hover { border-color: var(--accent); background: var(--accent-tint); }
+.rs-id { font-size: .72rem; font-weight: 600; color: var(--accent-ink); }
+.rs-ja { font-size: .78rem; color: var(--ink-3); }
+.nf-neg { fill: var(--ink-3); opacity: .55; }
+.nf-pos { fill: var(--accent); opacity: .55; }
+.nf-head { font-weight: 600; fill: var(--ink); }
+.nf-x { font-family: var(--sans); font-size: 11px; fill: var(--ink-3); }
+.nf-arrow { fill: none; stroke: var(--accent); stroke-width: 1.2; stroke-dasharray: 3 3; }

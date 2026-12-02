@@ -11,7 +11,7 @@ GitHub Pages で配信する静的サイトです。
 ## 更新手順
 
 1. `src/content.py` を編集します。新しい業績は該当する新スキーマのリストに追加します（`id`・`research_stream`・研究費の `status` は空欄でよく、自動で補完されます）。
-2. 学術コラムを追加するときは、本文を `src/posts/<slug>.html` に置き、`content.py` の `POSTS` に登録します。
+2. 研究ノートを追加するときは、本文を `src/posts/<slug>.html` に置き、`content.py` の `POSTS` に登録します。
 3. `python3 src/build.py` を実行します（移行 → `data/*.json` → HTML → `migration_report.md`）。外部 URL の確認を省く場合は `--no-network` を付けます。
    - ID は `data/id_registry.json` に記録され、再実行しても変わりません。
 4. CV の PDF を更新する場合は、`python3 -m http.server 8080` でサイトを配信したうえで次を実行します。
@@ -31,7 +31,7 @@ GitHub Pages で配信する静的サイトです。
 | `working-papers.html` | Working Papers |
 | `projects.html` | Projects |
 | `teaching.html` | Teaching |
-| `blog/` | Research Column（RSS: `blog/feed.xml`） |
+| `blog/` | Research Notes（RSS: `blog/feed.xml`） |
 | `cv.html`, `assets/cv.pdf` | CV |
 | `contact.html` | Contact |
 | `assets/css/style.css`, `assets/js/main.js` | スタイル・スクリプト |

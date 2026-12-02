@@ -134,16 +134,22 @@ STATUS_LABEL = {
 STATUS_STAGE = {'idea': 0, 'theory': 1, 'wp': 2, 'review': 3, 'rr': 3, 'accepted': 4, 'published': 4}
 
 
-# ブログ（学術コラム）。本文は src/posts/<slug>.html に置きます。
+# 研究ノート（Research Notes）。本文は src/posts/<slug>.html に置きます。
 POSTS = [
     {'slug': 'time-to-build-capacity', 'date': '2026-12-02',
      'title': '投資ラグとキャパシティ制約は資本予算をどう変えるか',
      'desc': '建設期間と生産能力の上限という二つの現実的な制約が、正味現在価値法にもとづく標準的な投資評価にどのような修正を迫るのかを解説する。',
-     'tags': ['投資タイミング', 'キャパシティ制約']},
+     'tags': ['投資タイミング', 'キャパシティ制約'],
+     'takeaway_en': 'Productive capacity cannot be adjusted instantly. Ignoring time-to-build and capacity constraints can lead to systematic misvaluation of investment projects.',
+     'takeaway': '生産能力は即座には調整できない。投資ラグとキャパシティ制約を無視すると、投資案件の価値は系統的に誤って評価されうる。',
+     'streams': ['RS4', 'RS9']},
     {'slug': 'human-capital-accounting', 'date': '2026-12-02',
      'title': '人的資本投資はなぜ財務諸表に映らないのか',
      'desc': '教育訓練などの人的資本投資が会計上費用として処理される理由と、それが投資意思決定と管理会計に与える含意を整理する。',
-     'tags': ['人的資本投資', '管理会計']},
+     'tags': ['人的資本投資', '管理会計'],
+     'takeaway_en': 'Human capital investment builds future productive capacity, yet it is expensed when incurred. This treatment can lead managers to underinvest in people.',
+     'takeaway': '人的資本投資は将来の生産能力を形成するが、会計上は発生時に費用処理される。この扱いは、管理者による人的資本への過少投資を招きうる。',
+     'streams': ['RS7']},
 ]
 
 # ==========================================================================

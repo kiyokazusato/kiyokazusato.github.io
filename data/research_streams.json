@@ -32,16 +32,16 @@
     "description": "自治体病院をはじめとする非営利組織の会計情報と業績評価のあり方を検討する。",
     "period_source": "computed from linked records",
     "records": {
+      "PRESENTATIONS": [
+        "PRES2007_001",
+        "PRES2006_001"
+      ],
       "PUBLICATIONS": [
         "PUB2007_001",
         "PUB2007_002",
         "PUB2005_001",
         "PUB2004_002",
         "PUB1999_002"
-      ],
-      "PRESENTATIONS": [
-        "PRES2007_001",
-        "PRES2006_001"
       ]
     },
     "related_records": {},
@@ -57,6 +57,14 @@
     "description": "原価・営業量・利益の関係にもとづく利益計画の理論を、原価態様の非対称性やオプション理論の観点から拡張する。",
     "period_source": "computed from linked records",
     "records": {
+      "PRESENTATIONS": [
+        "PRES2015_001",
+        "PRES2013_001",
+        "PRES2012_001",
+        "PRES2012_002",
+        "PRES2011_001",
+        "PRES2010_001"
+      ],
       "CONFERENCE_PAPERS": [
         "CONF2015_001",
         "CONF2013_001"
@@ -68,14 +76,6 @@
         "PUB2011_001",
         "PUB2010_001",
         "PUB1999_001"
-      ],
-      "PRESENTATIONS": [
-        "PRES2015_001",
-        "PRES2013_001",
-        "PRES2012_001",
-        "PRES2012_002",
-        "PRES2011_001",
-        "PRES2010_001"
       ],
       "GRANTS": [
         "GRANT2015_001",
@@ -95,24 +95,14 @@
     "description": "オプション理論を企業の投資・経営意思決定と会計に応用する。利益計画、企業価値評価、人的資本投資、機関投資家行動の分析に共通する方法論的基盤。",
     "period_source": "computed from linked records",
     "records": {
-      "PUBLICATIONS": [
-        "PUB2013_002"
-      ],
       "PRESENTATIONS": [
         "PRES2016_001"
+      ],
+      "PUBLICATIONS": [
+        "PUB2013_002"
       ]
     },
     "related_records": {
-      "CONFERENCE_PAPERS": [
-        "CONF2016_001",
-        "CONF2015_001",
-        "CONF2015_002",
-        "CONF2014_001"
-      ],
-      "PUBLICATIONS": [
-        "PUB2024_001",
-        "PUB2008_001"
-      ],
       "PRESENTATIONS": [
         "PRES2024_002",
         "PRES2024_001",
@@ -125,14 +115,24 @@
         "PRES2015_002",
         "PRES2014_001"
       ],
-      "GRANTS": [
-        "GRANT2025_001",
-        "GRANT2022_001",
-        "GRANT2015_001"
+      "CONFERENCE_PAPERS": [
+        "CONF2016_001",
+        "CONF2015_001",
+        "CONF2015_002",
+        "CONF2014_001"
       ],
       "RESEARCH_PROGRAMS": [
         "PROJ2026_006",
         "PROJ2026_005"
+      ],
+      "PUBLICATIONS": [
+        "PUB2024_001",
+        "PUB2008_001"
+      ],
+      "GRANTS": [
+        "GRANT2025_001",
+        "GRANT2022_001",
+        "GRANT2015_001"
       ]
     },
     "evolution_order": 4,
@@ -147,17 +147,6 @@
     "description": "残余利益モデル（RIM）による株式価値評価を、リアルオプション法と統合して拡張する。",
     "period_source": "computed from linked records",
     "records": {
-      "CONFERENCE_PAPERS": [
-        "CONF2019_001",
-        "CONF2016_001",
-        "CONF2015_002",
-        "CONF2014_001",
-        "CONF2014_002"
-      ],
-      "PUBLICATIONS": [
-        "PUB2022_001",
-        "PUB2016_001"
-      ],
       "PRESENTATIONS": [
         "PRES2019_006",
         "PRES2015_003",
@@ -166,22 +155,33 @@
         "PRES2014_001",
         "PRES2014_003"
       ],
+      "CONFERENCE_PAPERS": [
+        "CONF2019_001",
+        "CONF2016_001",
+        "CONF2015_002",
+        "CONF2014_001",
+        "CONF2014_002"
+      ],
       "RESEARCH_PROGRAMS": [
         "PROJ2026_005"
+      ],
+      "PUBLICATIONS": [
+        "PUB2022_001",
+        "PUB2016_001"
       ]
     },
     "related_records": {
+      "PRESENTATIONS": [
+        "PRES2019_005",
+        "PRES2017_002",
+        "PRES2012_002"
+      ],
       "CONFERENCE_PAPERS": [
         "CONF2013_001"
       ],
       "PUBLICATIONS": [
         "PUB2021_001",
         "PUB2013_001"
-      ],
-      "PRESENTATIONS": [
-        "PRES2019_005",
-        "PRES2017_002",
-        "PRES2012_002"
       ],
       "GRANTS": [
         "GRANT2025_001",
@@ -200,11 +200,6 @@
     "description": "企業運動方程式、会計場、資本コストポテンシャルなどの概念を用いて、会計数値の時間的変化を動学的に記述する理論を構築する。",
     "period_source": "computed from linked records",
     "records": {
-      "PUBLICATIONS": [
-        "PUB2023_001",
-        "PUB2021_001",
-        "PUB2019_001"
-      ],
       "PRESENTATIONS": [
         "PRES2022_001",
         "PRES2021_002",
@@ -213,6 +208,11 @@
         "PRES2019_001",
         "PRES2017_002",
         "PRES2017_001"
+      ],
+      "PUBLICATIONS": [
+        "PUB2023_001",
+        "PUB2021_001",
+        "PUB2019_001"
       ]
     },
     "related_records": {},
@@ -228,18 +228,18 @@
     "description": "人的資本投資の業績評価と企業価値評価に、リアルオプション法を応用する。",
     "period_source": "computed from linked records",
     "records": {
-      "PUBLICATIONS": [
-        "PUB2024_001"
-      ],
       "PRESENTATIONS": [
         "PRES2024_002",
         "PRES2024_001"
       ],
-      "GRANTS": [
-        "GRANT2025_001"
-      ],
       "RESEARCH_PROGRAMS": [
         "PROJ2026_001"
+      ],
+      "PUBLICATIONS": [
+        "PUB2024_001"
+      ],
+      "GRANTS": [
+        "GRANT2025_001"
       ]
     },
     "related_records": {},
@@ -285,11 +285,11 @@
     "description": "機関投資家によるエンゲージメント活動の動機付けを、リアルオプション分析により検討する。",
     "period_source": "computed from linked records",
     "records": {
-      "GRANTS": [
-        "GRANT2022_001"
-      ],
       "RESEARCH_PROGRAMS": [
         "PROJ2026_006"
+      ],
+      "GRANTS": [
+        "GRANT2022_001"
       ]
     },
     "related_records": {},
@@ -357,12 +357,6 @@
     "description": "上記の研究ストリームに分類されない研究。",
     "period_source": "computed from linked records",
     "records": {
-      "CONFERENCE_PAPERS": [
-        "CONF2020_001"
-      ],
-      "PUBLICATIONS": [
-        "PUB2003_001"
-      ],
       "PRESENTATIONS": [
         "PRES2020_001",
         "PRES2020_002",
@@ -373,6 +367,9 @@
         "PRES2018_001",
         "PRES2013_002"
       ],
+      "CONFERENCE_PAPERS": [
+        "CONF2020_001"
+      ],
       "RESEARCH_PROGRAMS": [
         "PROJ2026_002",
         "PROJ2026_004",
@@ -380,6 +377,9 @@
       ],
       "WORKING_PAPERS": [
         "WP2026_001"
+      ],
+      "PUBLICATIONS": [
+        "PUB2003_001"
       ]
     },
     "related_records": {},

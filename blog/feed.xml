@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
-    <title>佐藤 清和 Research Column</title>
+    <title>佐藤 清和 Research Notes</title>
     <link>https://kiyokazusato.github.io/blog/</link>
-    <description>佐藤 清和（Kiyokazu Sato）による学術コラム</description>
+    <description>佐藤 清和（Kiyokazu Sato）による研究ノート</description>
     <language>ja</language>
     <atom:link href="https://kiyokazusato.github.io/blog/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
