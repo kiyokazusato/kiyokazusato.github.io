@@ -4,16 +4,19 @@
     "title": "Mathematical Model Describing Design Processes of Fashion Apparels and Management of Fashion Apparel Stores",
     "conference": "Advances in Intelligent Systems and Computing",
     "year": 2020,
-    "peer_reviewed": false,
+    "peer_reviewed": true,
     "research_stream": "RS0",
     "language": "en",
-    "source": "Mathematical Model Describing Design Processes of Fashion Apparels and Management of Fashion Apparel Stores　Advances in Intelligent Systems and Computing　1256 AISC巻　129頁　2020　研究論文（プロシーディング）",
+    "source": "Mathematical Model Describing Design Processes of Fashion Apparels and Management of Fashion Apparel Stores　Masato Takahashi,Kiyokazu Sato,Tsuyoshi Otani　Advances in Intelligent Systems and Computing　1256巻　129頁　2020　査読有　研究論文（プロシーディング）",
     "category_basis": "種別「プロシーディング」",
-    "authors": [],
-    "authors_missing": true,
-    "peer_review_status": "unknown",
+    "authors": [
+      "Takahashi, M.",
+      "Sato, K.",
+      "Otani, T."
+    ],
+    "peer_review_status": "査読有",
     "published_date": "2020",
-    "volume": "1256 AISC",
+    "volume": "1256",
     "pages": "129",
     "type_tags": [
       "研究論文（プロシーディング）"
@@ -117,14 +120,14 @@
     "peer_reviewed": false,
     "research_stream": "RS5",
     "language": "ja",
-    "source": "残余利益のリアルオプション的性質に基づく株式価値評価法　佐藤 清和　日本会計研究学会2015全国大会Proceedings　2015巻　1頁　2015　査読無　研究論文（学術雑誌）",
+    "source": "残余利益のリアルオプション的性質に基づく株式価値評価法　佐藤 清和　日本会計研究学会2015全国大会Proceedings　1頁　2015　査読無　研究論文（学術雑誌）",
     "category_basis": "項目「Proceedings」",
     "authors": [
       "佐藤清和"
     ],
     "peer_review_status": "査読無",
     "published_date": "2015",
-    "volume": "2015",
+    "volume": "",
     "pages": "1",
     "type_tags": [
       "研究論文（学術雑誌）"

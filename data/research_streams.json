@@ -57,6 +57,10 @@
     "description": "原価・営業量・利益の関係にもとづく利益計画の理論を、原価態様の非対称性やオプション理論の観点から拡張する。",
     "period_source": "computed from linked records",
     "records": {
+      "CONFERENCE_PAPERS": [
+        "CONF2015_001",
+        "CONF2013_001"
+      ],
       "PRESENTATIONS": [
         "PRES2015_001",
         "PRES2013_001",
@@ -64,10 +68,6 @@
         "PRES2012_002",
         "PRES2011_001",
         "PRES2010_001"
-      ],
-      "CONFERENCE_PAPERS": [
-        "CONF2015_001",
-        "CONF2013_001"
       ],
       "PUBLICATIONS": [
         "PUB2014_001",
@@ -103,6 +103,12 @@
       ]
     },
     "related_records": {
+      "CONFERENCE_PAPERS": [
+        "CONF2016_001",
+        "CONF2015_001",
+        "CONF2015_002",
+        "CONF2014_001"
+      ],
       "PRESENTATIONS": [
         "PRES2024_002",
         "PRES2024_001",
@@ -115,19 +121,13 @@
         "PRES2015_002",
         "PRES2014_001"
       ],
-      "CONFERENCE_PAPERS": [
-        "CONF2016_001",
-        "CONF2015_001",
-        "CONF2015_002",
-        "CONF2014_001"
+      "PUBLICATIONS": [
+        "PUB2024_001",
+        "PUB2008_001"
       ],
       "RESEARCH_PROGRAMS": [
         "PROJ2026_006",
         "PROJ2026_005"
-      ],
-      "PUBLICATIONS": [
-        "PUB2024_001",
-        "PUB2008_001"
       ],
       "GRANTS": [
         "GRANT2025_001",
@@ -147,6 +147,13 @@
     "description": "残余利益モデル（RIM）による株式価値評価を、リアルオプション法と統合して拡張する。",
     "period_source": "computed from linked records",
     "records": {
+      "CONFERENCE_PAPERS": [
+        "CONF2019_001",
+        "CONF2016_001",
+        "CONF2015_002",
+        "CONF2014_001",
+        "CONF2014_002"
+      ],
       "PRESENTATIONS": [
         "PRES2019_006",
         "PRES2015_003",
@@ -155,29 +162,22 @@
         "PRES2014_001",
         "PRES2014_003"
       ],
-      "CONFERENCE_PAPERS": [
-        "CONF2019_001",
-        "CONF2016_001",
-        "CONF2015_002",
-        "CONF2014_001",
-        "CONF2014_002"
-      ],
-      "RESEARCH_PROGRAMS": [
-        "PROJ2026_005"
-      ],
       "PUBLICATIONS": [
         "PUB2022_001",
         "PUB2016_001"
+      ],
+      "RESEARCH_PROGRAMS": [
+        "PROJ2026_005"
       ]
     },
     "related_records": {
+      "CONFERENCE_PAPERS": [
+        "CONF2013_001"
+      ],
       "PRESENTATIONS": [
         "PRES2019_005",
         "PRES2017_002",
         "PRES2012_002"
-      ],
-      "CONFERENCE_PAPERS": [
-        "CONF2013_001"
       ],
       "PUBLICATIONS": [
         "PUB2021_001",
@@ -232,11 +232,11 @@
         "PRES2024_002",
         "PRES2024_001"
       ],
-      "RESEARCH_PROGRAMS": [
-        "PROJ2026_001"
-      ],
       "PUBLICATIONS": [
         "PUB2024_001"
+      ],
+      "RESEARCH_PROGRAMS": [
+        "PROJ2026_001"
       ],
       "GRANTS": [
         "GRANT2025_001"
@@ -357,6 +357,9 @@
     "description": "上記の研究ストリームに分類されない研究。",
     "period_source": "computed from linked records",
     "records": {
+      "CONFERENCE_PAPERS": [
+        "CONF2020_001"
+      ],
       "PRESENTATIONS": [
         "PRES2020_001",
         "PRES2020_002",
@@ -367,8 +370,8 @@
         "PRES2018_001",
         "PRES2013_002"
       ],
-      "CONFERENCE_PAPERS": [
-        "CONF2020_001"
+      "PUBLICATIONS": [
+        "PUB2003_001"
       ],
       "RESEARCH_PROGRAMS": [
         "PROJ2026_002",
@@ -377,9 +380,6 @@
       ],
       "WORKING_PAPERS": [
         "WP2026_001"
-      ],
-      "PUBLICATIONS": [
-        "PUB2003_001"
       ]
     },
     "related_records": {},

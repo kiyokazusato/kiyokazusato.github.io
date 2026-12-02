@@ -1104,19 +1104,61 @@ def build_cv():
     serv = lambda t: [r for r in R['SERVICE'] if r.get('type') == t]
     fields = ('<p style="margin:0;color:var(--ink)">' + '、'.join(PROFILE.get('specializations_ja', [])) + '（' + ', '.join(PROFILE.get('specializations', [])) + '）<br>'
               + 'キーワード：' + '、'.join(PROFILE.get('keywords_ja', []) or FIELDS) + '</p>')
-    pointer = ('<p style="margin:0">研究業績（論文・著書・ワーキングペーパー・学会報告）は '
-               '<a href="/publications.html">Publications</a>、<a href="/working-papers.html">Working Papers</a>、'
-               '<a href="/research.html">Research</a> に掲載しています。</p>')
+    def is_ja(r):
+        import re as _re
+        return bool(_re.search(r'[\u3040-\u30ff\u4e00-\u9fff]', r.get('title', '') + r.get('journal', '') + r.get('conference', '') + r.get('outlet', '')))
+
+    def cv_cite(r, cat):
+        if not is_ja(r):
+            if cat == 'PUBLICATIONS' and not r.get('journal'):
+                return f'{rec_authors(r)} ({yr(r) or "n.d."}). <span class="t">{E(r["title"])}</span>.（学内競争的研究資金による共同研究の成果、単著）'
+            return apa(r, cat)
+        au = '・'.join(E(x) for x in (r.get('authors') or ['佐藤清和']))
+        y = yr(r) or ''
+        t = E(r.get('title', ''))
+        if cat == 'BOOKS':
+            return f'{au}（{y}）『{t}』{E(r.get("publisher", ""))}。'
+        if cat == 'PRESENTATIONS':
+            return f'{au}（{y}）「{t}」{E(r.get("conference", ""))}。'
+        venue = r.get('journal') or r.get('conference') or r.get('outlet') or ''
+        vi = ''
+        if r.get('volume'):
+            vi = f'{E(r["volume"])}巻' + (f'{E(r["issue"])}号' if r.get('issue') else '')
+        elif r.get('issue'):
+            vi = E(r['issue'])
+        pg = r.get('pages', '')
+        pg = (f'{E(pg)}頁' if pg and not str(pg).endswith('頁') else E(pg)) if pg else ''
+        tail = '、'.join(x for x in [vi, pg] if x)
+        v = f'『{E(venue)}』' if venue else '（学術会議資料）'
+        if r.get('_rev'):
+            t = f'書評：{t}'
+        return f'{au}（{y}）「{t}」{v}{("、" + tail) if tail else ""}。'
+
+    def olist(cat, recs=None):
+        recs = R[cat] if recs is None else recs
+        if not recs:
+            return '<p class="cv-tbd">該当なし</p>'
+        items = ''
+        for r in sorted(recs, key=lambda r: (-yr(r), r['id'])):
+            pr = ' <span class="cv-pr">査読有</span>' if r.get('peer_reviewed') else ''
+            items += f'<li>{cv_cite(r, cat)}{pr}</li>'
+        return f'<ol class="cv-list" reversed>{items}</ol>'
+
     secs = [
         ('職歴', 'Employment', rows(PROFILE.get('employment', []))),
         ('研究分野', 'Research Fields', fields),
         ('科研費・研究助成', 'Grants', grants),
-        ('研究業績', 'Research Output', pointer),
+        ('著書', 'Books', olist('BOOKS')),
+        ('学術論文', 'Journal Articles', olist('PUBLICATIONS')),
+        ('会議論文', 'Conference Proceedings', olist('CONFERENCE_PAPERS')),
+        ('ワーキングペーパー', 'Working Papers', olist('WORKING_PAPERS')),
+        ('学会報告', 'Presentations', olist('PRESENTATIONS')),
+        ('解説・書評', 'Articles & Reviews', olist('MEDIA', R['MEDIA'] + [dict(r, _rev=1) for r in R['REVIEWS']]) if (R['MEDIA'] or R['REVIEWS']) else '<p class="cv-tbd">該当なし</p>'),
     ]
     html_secs = '\n'.join(f'      <section class="cv-section"><h2>{ja}<span class="en">{en}</span></h2><div>{b}</div></section>' for ja, en, b in secs)
     pos = (' ' + PROFILE['position_ja']) if PROFILE.get('position_ja') else ''
     lead = f'{SITE["affiliation"]}{pos}<br><a href="mailto:{SITE["email"]}">{SITE["email"]}</a> ｜ <a href="{BASE}/">{BASE.replace("https://", "")}</a>'
-    body = head('Curriculum Vitae', f'{NAME}（{NAME_EN}）の略歴。職歴、研究分野、研究助成。研究業績は Publications を参照。', '/cv.html',
+    body = head('Curriculum Vitae', f'{NAME}（{NAME_EN}）の略歴と研究業績。職歴、研究分野、研究助成、著書、論文、学会報告。', '/cv.html',
                 [PERSON, crumbs_ld([('Home', '/'), ('CV', '/cv.html')])]) + header('cv') + page_header(
         'Curriculum Vitae', f'{NAME}<span class="muted" style="font-size:.5em;margin-left:.6em;letter-spacing:.04em">{NAME_EN}</span>', lead, [('Home', '/'), ('CV', '/cv.html')]) + f'''<main id="main">
   <div class="container" style="padding:2.5rem 1.5rem 4rem">

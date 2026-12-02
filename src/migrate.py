@@ -245,6 +245,9 @@ def normalize_authors(names, lang):
             n = '佐藤清和' if lang == 'ja' else 'Sato, K.'
         elif re.search(r'[\u3040-\u30ff\u4e00-\u9fff]', n):
             n = n.replace(' ', '')
+        elif re.fullmatch(r'[A-Z][a-z]+ [A-Z][a-z]+', n):  # 'Masato Takahashi' -> 'Takahashi, M.'
+            g, f = n.split(' ')
+            n = f'{f}, {g[0]}.'
         if n not in out:
             out.append(n)
     return out

@@ -649,3 +649,9 @@ i, em { font-style: italic; }
 .nf-head { font-weight: 600; fill: var(--ink); }
 .nf-x { font-family: var(--sans); font-size: 11px; fill: var(--ink-3); }
 .nf-arrow { fill: none; stroke: var(--accent); stroke-width: 1.2; stroke-dasharray: 3 3; }
+.cv-list { margin: 0; padding-left: 2.2rem; font-size: .9rem; color: var(--ink); }
+.cv-list li { padding: .35rem 0; line-height: 1.65; }
+.cv-list li::marker { color: var(--ink-3); font-size: .8rem; }
+.cv-pr { display: inline-block; font-size: .68rem; padding: 0 .4rem; border: 1px solid var(--accent); color: var(--accent-ink); margin-left: .3rem; vertical-align: .1em; }
+@media print { .cv-list { font-size: 9.5pt; } }
+@media print { .cv-section { break-inside: auto !important; } .cv-section h2 { break-after: avoid; } .cv-list li { break-inside: avoid; } }

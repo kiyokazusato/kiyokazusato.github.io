@@ -161,8 +161,6 @@ AU  - 佐藤清和
 TI  - 自治体病院の採算性評価式--LIMによる社会的コストの推定
 PY  - 2007
 JO  - 金沢大学経済論集
-VL  - 42
-IS  - 42
 ID  - PUB2007_002
 ER  - 
 
@@ -258,11 +256,13 @@ ID  - BOOK1996_001
 ER  - 
 
 TY  - CPAPER
+AU  - Takahashi, M.
 AU  - Sato, K.
+AU  - Otani, T.
 TI  - Mathematical Model Describing Design Processes of Fashion Apparels and Management of Fashion Apparel Stores
 PY  - 2020
 T2  - Advances in Intelligent Systems and Computing
-VL  - 1256 AISC
+VL  - 1256
 ID  - CONF2020_001
 ER  - 
 
@@ -295,7 +295,6 @@ AU  - 佐藤清和
 TI  - 残余利益のリアルオプション的性質に基づく株式価値評価法
 PY  - 2015
 T2  - 日本会計研究学会2015全国大会Proceedings
-VL  - 2015
 ID  - CONF2015_002
 ER  - 
 
@@ -358,7 +357,9 @@ ID  - PRES2021_002
 ER  - 
 
 TY  - SLIDE
+AU  - 高橋正人
 AU  - 佐藤清和
+AU  - 大谷毅
 TI  - ファッション衣料設計における顧客部分集合把握の重要性-シミュレーション・モデルの構築-
 PY  - 2020
 T2  - 日本感性工学会春季大会
@@ -374,7 +375,9 @@ ID  - PRES2021_001
 ER  - 
 
 TY  - SLIDE
+AU  - 高橋正人
 AU  - 佐藤清和
+AU  - 大谷毅
 TI  - ファッション衣料設計における顧客部分集合把握の重要性-日本のファッション企業による中国市場進出失敗の分析-
 PY  - 2020
 T2  - 日本感性工学会春季大会
@@ -398,7 +401,9 @@ ID  - PRES2019_006
 ER  - 
 
 TY  - SLIDE
+AU  - 高橋正人
 AU  - 佐藤清和
+AU  - 大谷毅
 TI  - ファッション衣料製品販売動向に基づく顧客集団の嗜好調査 -顧客行動空間把握のための実践活動-
 PY  - 2019
 T2  - 日本感性工学会春季大会
@@ -406,7 +411,9 @@ ID  - PRES2019_003
 ER  - 
 
 TY  - SLIDE
+AU  - 高橋正人
 AU  - 佐藤清和
+AU  - 大谷毅
 TI  - システム・ダイナミックスによる「のれん」評価-LVMHによるBVLGARI買収を事例として-
 PY  - 2019
 T2  - 日本感性工学会春季大会
@@ -414,7 +421,9 @@ ID  - PRES2019_001
 ER  - 
 
 TY  - SLIDE
+AU  - 高橋正人
 AU  - 佐藤清和
+AU  - 大谷毅
 TI  - ファッション衣料設計における行動空間認知の重要性-百貨店取引とSPA業態の比較を通しての考察-
 PY  - 2019
 T2  - 日本感性工学会大会
@@ -422,7 +431,9 @@ ID  - PRES2019_004
 ER  - 
 
 TY  - SLIDE
+AU  - 高橋正人
 AU  - 佐藤清和
+AU  - 大谷毅
 TI  - ファッション企業のテナント出店成否の条件
 PY  - 2019
 T2  - 日本感性工学会大会
