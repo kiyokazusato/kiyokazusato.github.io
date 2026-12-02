@@ -203,7 +203,11 @@ def page(name, html_str):
 
 PERSON = {
     "@context": "https://schema.org", "@type": "Person", "@id": BASE + "/#person",
-    "name": NAME, "alternateName": NAME_EN, "url": BASE + "/", "email": "mailto:" + SITE['email'],
+    "name": NAME, "alternateName": [NAME_EN, "佐藤清和", "サトウ キヨカズ", "Sato Kiyokazu", "K. Sato"],
+    "familyName": [{"@value": "佐藤", "@language": "ja"}, {"@value": "Sato", "@language": "en"}],
+    "givenName": [{"@value": "清和", "@language": "ja"}, {"@value": "Kiyokazu", "@language": "en"}],
+    "identifier": {"@type": "PropertyValue", "propertyID": "KAKEN Researcher Number", "value": "40258819"},
+    "url": BASE + "/", "email": "mailto:" + SITE['email'],
     "jobTitle": PROFILE.get('position') or "Faculty", "description": SITE['mission'],
     "affiliation": {"@type": "CollegeOrUniversity", "name": SITE['affiliation'], "alternateName": SITE['affiliation_en'], "url": SITE['affiliation_url']},
     "knowsAbout": PROFILE.get('specializations', []) + PROFILE.get('keywords', []) + FIELDS + [s['title'] for s in STREAMS if s['id'] != 'RS0'],
@@ -860,8 +864,8 @@ def build_home():
     news = ''.join(f'<li><time datetime="{n["date"]}">{dot_date(n["date"])}</time><span class="cat">{E(n["category"])}</span><p>{n["text"]}</p></li>'
                    for n in sorted(R['NEWS'], key=lambda n: n['date'], reverse=True))
     areas = ''.join(f'<li>{E(a)}</li>' for a in RESEARCH_AREAS)
-    body = head(f'{NAME}（{NAME_EN}）| {SITE["tagline"]}',
-                f'{NAME}（{NAME_EN}）、{SITE["affiliation"]}{PROFILE.get("position_ja", "")}。{SITE["identity"]}。{SITE["mission"]}', '/',
+    body = head(f'{NAME}（{NAME_EN}）| {SITE["affiliation"]} 管理会計・リアルオプション研究',
+                f'佐藤清和（さとう きよかず／Kiyokazu Sato）は{SITE["affiliation"]} 経済学経営学系 {PROFILE.get("position_ja", "教授")}。専門は管理会計・財務会計・リアルオプション。投資タイミング、キャパシティ制約、人的資本投資を研究している。研究業績、ワーキングペーパー、研究ノートを掲載。', '/',
                 [PERSON, {"@context": "https://schema.org", "@type": "WebSite", "name": f"{NAME}（{NAME_EN}）", "url": BASE + "/", "inLanguage": "ja", "author": AUTHOR_REF}]
                 + [scholarly_ld(r, c) for c, r in sel]) + header('home') + f'''<main id="main">
   <section class="profile-hero" aria-labelledby="hero-name">
