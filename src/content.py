@@ -1,0 +1,364 @@
+"""サイトの内容データ（一元管理）。
+
+- 新スキーマ（PROFILE, RESEARCH_STREAMS, PUBLICATIONS, ... DATASETS）に直接追記できます。
+  id・research_stream・period・status は空欄のままで、src/migrate.py が自動補完します。
+- LEGACY_* は旧スキーマのデータです。src/migrate.py が新スキーマへ自動変換します（手作業での移行は不要）。
+- 編集後は `python3 src/build.py` を実行してください（移行 → data/*.json 生成 → HTML 生成 → migration_report.md 更新）。
+"""
+
+# ==========================================================================
+# サイト設定
+# ==========================================================================
+SITE = {
+    'base_url': 'https://kiyokazusato.github.io',
+    'tagline': 'Management Accounting Research',
+    'affiliation': '金沢大学',
+    'affiliation_en': 'Kanazawa University',
+    'affiliation_url': 'https://www.kanazawa-u.ac.jp/',
+    'email': 'kiyosato@staff.kanazawa-u.ac.jp',
+    'photo': '',  # 例: '/assets/img/profile.jpg'（空欄の場合はイニシャル表示）
+    'identity': '投資タイミング・キャパシティ制約・人的資本投資の研究',
+    'mission': 'キャパシティ制約および人的資本投資を考慮した資本予算理論の構築と検証を通じて、管理会計・組織経済学・戦略的意思決定研究の発展に貢献することを目指している。',
+    'updated': '2026-12-02',
+    'current_year': 2026,
+}
+
+# URL を設定したリンクのみ表示されます。
+PROFILES = [
+    ('Google Scholar', ''),
+    ('SSRN', ''),
+    ('ORCID', ''),
+    ('researchmap', ''),
+    ('KAKEN', 'https://nrid.nii.ac.jp/ja/nrid/1000040258819'),
+    ('ResearchGate', ''),
+    ('GitHub', 'https://github.com/kiyokazusato'),
+]
+
+# ==========================================================================
+# 新スキーマ
+# ==========================================================================
+PROFILE = {
+    'name_ja': '佐藤 清和',
+    'name_en': 'Kiyokazu Sato',
+    'name_kana': 'さとう きよかず',
+    'position': 'Professor',
+    'position_ja': '教授',
+    'specializations': ['Financial Accounting', 'Accounting Theory', 'Real Options', 'Business Valuation'],
+    'keywords': ['Accounting', 'Real Options', 'Human Capital Investment', 'Residual Income Model', 'Accounting Dynamics'],
+}
+
+# period と parent_stream が空欄の場合、period は関連する業績・研究費の年から自動算出されます。
+RESEARCH_STREAMS = [
+    {'id': 'RS1', 'title': 'Earnings Management', 'title_ja': '利益調整', 'period': '', 'parent_stream': '',
+     'description': '経営者による裁量的な会計選択と利益調整行動を対象に、裁量的会計発生高の測定とその決定要因を分析する。'},
+    {'id': 'RS2', 'title': 'Nonprofit Accounting', 'title_ja': '非営利組織会計', 'period': '', 'parent_stream': '',
+     'description': '自治体病院をはじめとする非営利組織の会計情報と業績評価のあり方を検討する。'},
+    {'id': 'RS3', 'title': 'CVP Analysis', 'title_ja': 'CVP分析', 'period': '', 'parent_stream': '',
+     'description': '原価・営業量・利益の関係にもとづく利益計画の理論を、原価態様の非対称性やオプション理論の観点から拡張する。'},
+    {'id': 'RS4', 'title': 'Real Options', 'title_ja': 'リアルオプション', 'period': '', 'parent_stream': '',
+     'description': 'オプション理論を企業の投資・経営意思決定と会計に応用する。利益計画、企業価値評価、人的資本投資、機関投資家行動の分析に共通する方法論的基盤。'},
+    {'id': 'RS5', 'title': 'Residual Income Valuation', 'title_ja': '残余利益モデルによる企業価値評価', 'period': '', 'parent_stream': 'RS4',
+     'description': '残余利益モデル（RIM）による株式価値評価を、リアルオプション法と統合して拡張する。'},
+    {'id': 'RS6', 'title': 'Accounting Dynamics', 'title_ja': '会計ダイナミクス', 'period': '', 'parent_stream': '',
+     'description': '企業運動方程式、会計場、資本コストポテンシャルなどの概念を用いて、会計数値の時間的変化を動学的に記述する理論を構築する。'},
+    {'id': 'RS7', 'title': 'Human Capital Investment', 'title_ja': '人的資本投資', 'period': '', 'parent_stream': 'RS4',
+     'description': '人的資本投資の業績評価と企業価値評価に、リアルオプション法を応用する。'},
+    {'id': 'RS8', 'title': 'Institutional Investor Engagement', 'title_ja': '機関投資家エンゲージメント', 'period': '', 'parent_stream': 'RS4',
+     'description': '機関投資家によるエンゲージメント活動の動機付けを、リアルオプション分析により検討する。'},
+    {'id': 'RS9', 'title': 'Capacity Constraints', 'title_ja': 'キャパシティ制約', 'period': '', 'parent_stream': '',
+     'description': '生産能力の制約と投資ラグのもとでの投資意思決定と価値評価を、資本予算理論の拡張として分析する。'},
+    {'id': 'RS0', 'title': 'General Accounting Research', 'title_ja': 'その他の研究', 'period': '', 'parent_stream': '',
+     'description': '上記の研究ストリームに分類されない研究。'},
+]
+# 研究の展開順（Research Timeline に使用）
+STREAM_EVOLUTION = ['RS1', 'RS2', 'RS3', 'RS4', 'RS5', 'RS6', 'RS7', 'RS8', 'RS9']
+
+RESEARCH_INTERESTS = ['設備投資意思決定', 'キャパシティ制約', '人的資本投資', '組織経済学', '戦略的意思決定']
+
+PUBLICATIONS = []
+BOOKS = []
+WORKING_PAPERS = []
+CONFERENCE_PAPERS = []
+PRESENTATIONS = []
+
+GRANTS = [
+    {'scheme': '科研費（KAKENHI）', 'category': '', 'title': '人的資本投資に関する業績評価及び企業価値評価のためのリアルオプション法の応用研究',
+     'period_start': 2025, 'period_end': 2027, 'role': 'PI'},
+    {'scheme': '科研費（KAKENHI）', 'category': '', 'title': '機関投資家によるエンゲージメント活動の動機付けに関するリアルオプション分析',
+     'period_start': 2022, 'period_end': 2024, 'role': 'PI'},
+    {'scheme': '科研費（KAKENHI）', 'category': '', 'title': 'リアルオプション法の利益計画(CVP)及び株式価値評価(RIM)への応用研究',
+     'period_start': 2015, 'period_end': 2018, 'role': 'PI'},
+    {'scheme': '科研費（KAKENHI）', 'category': '', 'title': 'オプション理論を応用した原価態様の非対称性に基づくCVP分析の研究',
+     'period_start': 2012, 'period_end': 2015, 'role': 'PI'},
+]
+
+MEDIA = []
+REVIEWS = []
+TEACHING = []   # 例: {'title': '管理会計論', 'level': '学部', 'period': '2026年度〜'}
+SERVICE = []    # 例: {'title': '○○学会 理事', 'type': 'Professional Service', 'period': '2024–'}
+SOFTWARE = []
+DATASETS = []
+
+# ==========================================================================
+# 表示用テキスト
+# ==========================================================================
+RESEARCH_STATEMENT = [
+    '設備投資や人材育成は、意思決定から成果の実現までに時間を要し、既存の生産能力には上限がある。標準的な資本予算論が捨象してきたこの投資ラグとキャパシティ制約を、リアルオプション理論を用いて明示的に組み込み、投資のタイミング、人的資本投資の評価、それを支える管理会計システムの設計を理論的に分析している。',
+]
+
+# ホームの Research Statement に表示する研究課題（英語の問い, 日本語の説明, 関連ストリーム）
+RESEARCH_QUESTIONS = [
+    ('When should firms invest under uncertainty?',
+     '投資ラグ（time-to-build）と不可逆性をリアルオプション理論に組み込み、最適な投資時点と投資規模、企業価値への影響を分析する。',
+     ['RS4', 'RS5']),
+    ('How do capacity constraints shape decisions?',
+     '生産能力に上限があるとき、需要の不確実性が機会損失と遊休コストを生み、投資評価と原価構造の理解をどう変えるかを分析する。',
+     ['RS9', 'RS3']),
+    ('How should firms value human capital investment?',
+     '費用処理され貸借対照表に現れない教育訓練・人材育成を、将来の生産能力を形成する投資として資本予算の枠組みで評価する。',
+     ['RS7']),
+]
+
+STAGES = ['Research Idea', 'Theory Development', 'Working Paper', 'Journal Submission', 'Publication']
+
+STATUS_LABEL = {
+    'idea': ('Research Idea', '構想'),
+    'theory': ('Theory Development', '理論構築中'),
+    'wp': ('Working Paper', 'ワーキングペーパー'),
+    'review': ('Under Review', '査読中'),
+    'rr': ('Revise & Resubmit', '修正再投稿'),
+    'accepted': ('Accepted', '採択'),
+    'published': ('Published', '掲載'),
+}
+
+STATUS_STAGE = {'idea': 0, 'theory': 1, 'wp': 2, 'review': 3, 'rr': 3, 'accepted': 4, 'published': 4}
+
+
+# ブログ（学術コラム）。本文は src/posts/<slug>.html に置きます。
+POSTS = [
+    {'slug': 'time-to-build-capacity', 'date': '2026-12-02',
+     'title': '投資ラグとキャパシティ制約は資本予算をどう変えるか',
+     'desc': '建設期間と生産能力の上限という二つの現実的な制約が、正味現在価値法にもとづく標準的な投資評価にどのような修正を迫るのかを解説する。',
+     'tags': ['投資タイミング', 'キャパシティ制約']},
+    {'slug': 'human-capital-accounting', 'date': '2026-12-02',
+     'title': '人的資本投資はなぜ財務諸表に映らないのか',
+     'desc': '教育訓練などの人的資本投資が会計上費用として処理される理由と、それが投資意思決定と管理会計に与える含意を整理する。',
+     'tags': ['人的資本投資', '管理会計']},
+]
+
+# ==========================================================================
+# 旧スキーマ（LEGACY）— src/migrate.py が新スキーマへ自動変換します
+# ==========================================================================
+
+LEGACY_STREAMS = [
+    {
+        'id': 'timing', 'no': 1, 'title': '投資タイミング', 'en': 'Investment Timing',
+        'summary': '投資の意思決定から設備が稼働するまでの投資ラグ（time-to-build）を明示的に考慮し、不確実性下での最適な投資時点と投資規模を分析する。リアルオプション理論を基礎に、建設期間と不可逆性が投資の価値評価に与える影響を理論的に明らかにする。',
+        'questions': ['投資ラグは最適な投資閾値をどのように変化させるか', '段階的投資と一括投資の選択はどのように決まるか'],
+    },
+    {
+        'id': 'capacity', 'no': 2, 'title': 'キャパシティ制約', 'en': 'Capacity Constraints',
+        'summary': '生産能力に上限がある状況での投資・生産・価格の意思決定を扱う。需要の不確実性が生む機会損失と遊休コストのトレードオフを分析し、能力拡張投資の経済性評価と原価構造への含意を検討する。',
+        'questions': ['能力制約は投資の経済性評価をどのように歪めるか', '能力制約下の原価情報は意思決定にどう活用されるべきか'],
+    },
+    {
+        'id': 'human', 'no': 3, 'title': '人的資本投資', 'en': 'Human Capital Investment',
+        'summary': '教育訓練や人材育成への支出を将来の生産能力を形成する投資として捉える。会計上費用処理される人的資本投資の測定・評価方法と、資本予算への統合を検討する。',
+        'questions': ['人的資本投資の価値をどのように測定・開示すべきか'],
+    },
+    {
+        'id': 'mas', 'no': 4, 'title': '管理会計システム', 'en': 'Management Accounting Systems',
+        'summary': '設備投資や人的資本投資を支える予算編成、業績評価、権限委譲の仕組みを、組織経済学の視点から分析する。情報の非対称性とインセンティブの問題を考慮した管理会計システムの設計原理を明らかにする。',
+        'questions': ['資本予算の権限配分は投資の質にどう影響するか', '長期投資を促す業績評価指標はどのように設計できるか'],
+    },
+]
+
+LEGACY_RESEARCH_AREAS = [
+    ('設備投資意思決定', 'Capital Investment Decisions', '投資ラグと不可逆性を考慮した資本予算理論。リアルオプション・アプローチによる投資タイミングと投資規模の分析。'),
+    ('キャパシティ制約', 'Capacity Constraints', '生産能力の上限が投資・生産・価格決定に与える影響。能力拡張投資の評価と原価構造への含意。'),
+    ('人的資本投資', 'Human Capital Investment', '人材への投資を資本予算の枠組みに統合する理論。人的資本の測定・評価と開示。'),
+    ('管理会計システム', 'Management Accounting Systems', '予算編成・業績評価・権限委譲の設計。投資意思決定を支える情報システムとしての管理会計。'),
+    ('組織経済学', 'Organizational Economics', '情報の非対称性とインセンティブを考慮した組織設計。契約理論・エージェンシー理論の管理会計への応用。'),
+]
+
+LEGACY_PROJECTS = [
+    {'title': '資本予算に関する理論研究', 'en': 'Theoretical Work on Capital Budgeting',
+     'stream': 'timing', 'status': 'theory',
+     'desc': 'リアルオプション理論を用いて、不確実性のもとでの投資意思決定を分析する。'},
+    {'title': '人的資本投資に関する理論研究', 'en': 'Theoretical Work on Human Capital Investment',
+     'stream': 'human', 'status': 'theory',
+     'desc': '人的資本投資の評価方法を、資本予算の枠組みに沿って検討する。'},
+    {'title': '資本予算における権限配分と管理会計システム', 'en': 'Delegation in Capital Budgeting',
+     'stream': 'mas', 'status': 'idea',
+     'desc': '投資情報が分散する組織において、資本予算の権限配分と業績評価の設計が投資の質に与える影響を分析する。'},
+    {'title': '角度に基づく価格インパクト指標と危機時の暗号資産市場', 'en': 'An Angle-Based Measure of Price Impact in Cryptocurrency Markets during Crises',
+     'stream': 'other', 'status': 'wp',
+     'desc': '価格変化と取引量の関係を角度として表す指標θを提案し、平常時と危機局面における流動性の変化を検証する。'},
+]
+
+LEGACY_PAPERS = [
+    {
+        'id': 'sato-price-impact',
+        'kind': 'wp',
+        'authors': 'Sato, K.',
+        'year': 2026,
+        'title': 'An angle-based measure of price impact in cryptocurrency markets during crises',
+        'journal': '',
+        'volume': '', 'issue': '', 'pages': '',
+        'doi': '',
+        'pdf': '',
+        'status': 'wp',
+        'theme': '市場マイクロストラクチャ',
+        'keywords': ['Price impact', "Kyle's lambda", 'Liquidity', 'Cryptocurrency markets', 'Market microstructure', 'Financial crises'],
+        'abstract': 'This paper develops an angle-based measure of price impact, denoted by θ, and relates it to Kyle’s λ through a geometric representation of the price–volume relationship. Using cryptocurrency market data, it examines how price impact and liquidity conditions change across stable and crisis regimes.',
+        'abstract_ja': '価格変化と取引量の関係を幾何学的に表現し、角度として定義した価格インパクト指標θを提案して、Kyle の λ との関係を示す。暗号資産市場のデータを用いて、平常時と危機局面とで価格インパクトと流動性がどのように変化するかを検証する。',
+        'supplements': [('再現用パッケージ（Zenodo）', 'https://doi.org/10.5281/zenodo.20302119')],
+        'notes': '',
+        'data': '公開済み（Zenodo, DOI: 10.5281/zenodo.20302119）',
+        'selected': True,
+    },
+]
+
+LEGACY_IMPACT = {
+    'conference_talks': None,
+    'grants': None,      # 例: '科研費 若手研究 1件'
+    'career_years': None,  # 例: 10
+}
+
+LEGACY_NEWS = [
+    ('2026-12', 'お知らせ', '研究者ウェブサイトを公開しました。'),
+    ('2026-05', '研究データ', '“An Angle-Based Measure of Price Impact in Cryptocurrency Markets during Crises” の再現用パッケージを Zenodo で公開しました。'),
+    ('2026-05', 'Working Paper', '“An Angle-Based Measure of Price Impact in Cryptocurrency Markets during Crises” を SSRN でワーキングペーパーとして公開しました。'),
+]
+
+LEGACY_TEACHING = {
+    'courses': [],  # 例: [('管理会計論', '学部', '2026年度〜')]
+    'supervision': ['設備投資意思決定と資本予算', 'キャパシティ制約と原価管理', '人的資本投資の評価と開示', '管理会計システムと組織設計'],
+}
+
+LEGACY_CV = {
+    'education': [],       # 例: [('2015', '博士（経営学）', '○○大学')]
+    'employment': [('現在', '金沢大学')],
+    'grants': [],
+    'talks': [],
+    'teaching': [],
+    'awards': [],
+    'service': [],
+    'editorial': [],
+    'outreach': [],
+}
+
+
+# 金沢大学 研究者情報データベースの出力（原文のまま）。src/migrate.py が自動で解析・分類します。
+LEGACY_RESEARCHER_DB = {
+    'source': '金沢大学 研究者情報（データ更新日：2026年12月01日）',
+    'text': r'''研究者情報
+データ更新日：2026年12月01日
+佐藤　清和　（さとう きよかず）　教授　SATO Kiyokazu
+基本情報
+研究情報
+教育実績
+社会貢献実績
+専門分野
+財務会計、会計学
+
+専門分野キーワード
+会計学,リアルオプション理論,非営利組織体,財務諸表分析,財務会計論
+
+研究課題
+機関投資家によるエンゲージメント活動の動機付けに関するリアルオプション分析
+
+リアルオプションアプローチによる企業価値評価
+
+著書
+『キャッシュ・フロー情報－ブームの異現象を超えて－』　同文舘出版　2000/05　原著書　共著　佐藤 靖・佐藤 清和　4-495-16511-9
+『現代 国際会計』　税務経理協会　1996/06　原著書　共著　石川 昭ほか　4-419-02512-3
+論文
+An Angle-Based Measure of Price Impact in Cryptocurrency Markets during Crises　Kiyokazu Sato　SSRN：https://doi.org/10.2139/ssrn.6642685　2026/04/24　原著論文
+不確実性下における人的資本投資評価モデル―付加価値生産性に関するリアルオプション分析―　Sato Kiyokazu,佐藤 清和　金沢大学経済論集　44巻　1号　33頁　2024/03/27　
+会計情報空間における利速会計モデルの展開 ―企業運動方程式の定式化に関する試論―　佐藤清和　金沢大学経済論集　43巻　2号　23頁　2023/03　査読無　原著論文　
+残余利益オプションモデルによる株式価値評価 -残余利益評価に対する非線形確率手法の実装-　佐藤清和　佐賀大学経済論集　54巻　4号　163頁　2022/03　
+キャピタル・ダイナミックスによる株式価値評価　佐藤 清和,Sato Kiyokazu　金沢大学経済論集 = Kanazawa University economic review　41巻　2号　31頁　2021/03/31　原著論文　
+全て表示
+
+Mathematical Model Describing Design Processes of Fashion Apparels and Management of Fashion Apparel Stores　Advances in Intelligent Systems and Computing　1256 AISC巻　129頁　2020　研究論文（プロシーディング）
+残余利益モデルの理論的拡張 －デュポン分解による内生的資本コストの測定可能性－　佐藤清和　日本管理会計学会2019年次全国大会Proceedings　2019/08/29　査読無　研究論文（プロシーディング）
+「資本コストポテンシャル」によるROEの再評価ーROEは大きければ良いのか？ー　佐藤 清和,Sato Kiyokazu　金沢大学経済論集 = Kanazawa University economic review　39巻　2号　39頁　2019/03/29　査読無　原著論文　
+Accountability and Real Option: Equity Valuation based on Nonlinear Residual Income Model 　佐藤清和　日本会計研究学会2016年度全国大会Proceedings　2016/09/10　査読無　研究論文（プロシーディング）
+残余利益オプションモデルによるインターネット企業の株式評価　佐藤 清和　リアルオプションと戦略　8巻　3号　21頁　2016　査読無　原著論文　
+リアルオプション･アプローチによるＣＶＰ分析の理論的拡張　日本管理会計学会2015年度全国大会Proceedings　2015/08/30　査読無　研究論文（プロシーディング）
+経営者のリスク選好が反映された確率的CVP分析の検討　佐藤 清和　金沢大学経済論集　34巻　2号　189頁　2014/03　査読無　原著論文　研究論文（大学・研究所等紀要）　
+残余利益のリアルオプション的性質に基づく株式価値評価法　佐藤 清和　日本会計研究学会2015全国大会Proceedings　2015巻　1頁　2015　査読無　研究論文（学術雑誌）　
+リアルオプション・アプローチによるRIMの拡張　佐藤清和　日本会計研究学会2014年全国大会Proceedings　2014/09　査読無　原著論文　研究論文（プロシーディング）
+「入れ子」構造を有する残余利益に基づく企業価値評価モデル　佐藤清和　日本リアルオプション学会2014年研究報告大会；査読セッション　2014/11　査読有　原著論文
+財産・損益・収支のオプション価値　佐藤 清和　金沢大学経済論集　34巻　1号　87頁　2013/12　査読無　原著論文　研究論文（大学・研究所等紀要）　
+「確率的ＣＶＰ分析による株式価値評価モデル」　佐藤清和　日本リアルオプション学会2013年研究報告大会Proceedings　2013/11　査読無　原著論文　研究論文（プロシーディング）
+確率的CVP分析とオプション理論に基づく株式価値評価モデル (村上和光教授退職記念号)　佐藤 清和　金沢大学経済論集　33巻　2号　151頁　2013/03　査読無　原著論文　研究論文（大学・研究所等紀要）　
+マルチンゲール測度に基づくCVP分析の拡張可能性 : 佐藤[2010]・佐藤[2011]における問題点の検証と修正 (伍賀一道教授退職記念号)　佐藤 清和　金沢大学経済論集　33巻　1号　157頁　2012/12　査読無　研究論文（大学・研究所等紀要）　
+確率的CVP分析--離散時間モデル　佐藤 清和　金沢大学経済論集　31巻　2号　153頁　2011/03　査読無　研究論文（大学・研究所等紀要）　
+不確実性下におけるCVP分析の連続時間モデルへの拡張　佐藤 清和　金沢大学経済論集　30巻　2号　231頁　2010/02　査読無　研究論文（大学・研究所等紀要）　
+Theory of Force Accounting Applied to Detecting Earnings Management　2009/03　研究論文（その他学術会議資料等）
+Analysis on Earnings Management Using Real Option Approach　2008/05　原著論文　研究論文（その他学術会議資料等）
+「自治体病院における管理者の選任と採算性」　『社会関連会計研究』　19巻　23-37頁　2007/11　査読有　原著論文　研究論文（学術雑誌）
+自治体病院の採算性評価式--LIMによる社会的コストの推定　佐藤 清和　金沢大学経済論集　42巻　42号　63頁　2007/07　査読無　原著論文　研究論文（大学・研究所等紀要）　
+自治体病院における経営状況の分析--地方公営企業法の全部適用と経営状況との関連性　佐藤 清和　青森公立大学経営経済学研究　10巻　2号　75頁　2005/03　査読無　原著論文　研究論文（大学・研究所等紀要）　
+「非営利情報に基づく裁量的利益調整行動の分析」　『社会関連会計研究』　15巻　69-80頁　2004/11　原著論文　研究論文（学術雑誌）
+キャッシュ・フロー分岐点による利益調整行動の分析　佐藤 清和　會計　166巻　4号　507頁　2004/10　査読無　原著論文　
+Accrual-Based Risk Reduction - An Indicator to Identify Managers' Discretion Using a Break-Even Point of Cash Flows　佐藤 清和　青森公立大学経営経済学研究 = Aomori Public College Journal of Management & Economics　9巻　1号　51頁　2003/09/30　査読無　研究論文（大学・研究所等紀要）　
+裁量的会計発生高の「意味」と測定方法--キャッシュ・フロー分岐点に基づく裁量性の識別基準　佐藤 清和　研究年報経済学　63巻　4号　569頁　2002/02　査読無　原著論文　
+非営利組織体の運営成果の測定法　宮城 好郎,佐藤 清和　岩手県立大学社会福祉学部紀要　2巻　1号　11頁　1999/09　査読無　原著論文　研究論文（大学・研究所等紀要）　
+オプション価格式のCVP分析への応用--損益分岐点を権利行使価格とする業績予測モデル　佐藤 清和　青森公立大学経営経済学研究　4巻　2号　42頁　1999/03　査読無　研究論文（大学・研究所等紀要）　
+講演・口頭発表等
+リアルオプションアプローチによる⼈的資本投資の最適評価(会議名：日本リアルオプション学会研究報告大会（同志社大学）)(2024/12/01)
+不確実性下における人的資本投資評価モデル ―付加価値生産性に関するリアルオプション分析― (会議名：日本会計研究学会2024年次大会（早稲田大学）)(2024/08/27)
+会計情報空間と企業運動方程式 ―力学的アプローチ(会議名：日本会計研究学会2022年次全国大会（東京大学）)(2022/08/28)
+「資本コスト場」における財政状態予測モデル―企業運動方程式によるリアルオプション分析－, 佐藤清和, 高橋正人, 大谷毅 (会議名：日本リアルオプション学会研究発表大会)(2021/11/28)
+ファッション衣料設計における顧客部分集合把握の重要性-シミュレーション・モデルの構築-(会議名：日本感性工学会春季大会(Web))(2020)
+全て表示
+
+「会計場」における企業運動方程式(会議名：日本会計研究学会2021年全国大会)(2021)
+ファッション衣料設計における顧客部分集合把握の重要性-日本のファッション企業による中国市場進出失敗の分析-(会議名：日本感性工学会春季大会(Web))(2020)
+リアルオプション価値と資本コストポテンシャルによって調整された残余利益モデル(会議名：日本リアルオプション学会研究発表大会(Web))(2019)
+残余利益モデルの理論的拡張 －デュポン分解による内生的資本コストの測定可能性－(会議名：日本管理会計学会全国大会)(2019)
+ファッション衣料製品販売動向に基づく顧客集団の嗜好調査 -顧客行動空間把握のための実践活動-(会議名：日本感性工学会春季大会(Web))(2019)
+システム・ダイナミックスによる「のれん」評価-LVMHによるBVLGARI買収を事例として-(会議名：日本感性工学会春季大会(Web))(2019)
+ファッション衣料設計における行動空間認知の重要性-百貨店取引とSPA業態の比較を通しての考察-(会議名：日本感性工学会大会(Web))(2019)
+ファッション企業のテナント出店成否の条件(会議名：日本感性工学会大会(Web))(2019)
+コストポテンシャルを有する空間ベクトル場における ROE の再評価(会議名：日本リアルオプション学会研究発表大会)(2018)
+ROEは大きいほど良いのか？ -空間ベクトル場における利益変動モデルによる検討-(会議名：日本管理会計学会全国大会)(2018)
+動学的会計モデルによる株式価値の推定―システム・ダイナミックスによる株式価値評価－(会議名：日本会計研究学会全国大会)(2017)
+リアルオプションとアカウンティング・ダイナミックス(会議名：日本リアルオプション学会研究発表大会)(2017)
+アカウンタビリティーとリアルオプション(会議名：日本会計研究学会2016年度全国大会)(2016)
+リアルオプション･アプローチによるＣＶＰ分析の理論的拡張(会議名：日本管理会計学会2015年度全国大会)(2015)
+残余利益モデルで推定する株式のリアルオプション価値(会議名：日本リアルオプション学会研究発表大会)(2015)
+リアルオプション・アプローチによる企業価値評価法 ―売上高の不確実性・原価態様の非対称性・端末価値の推定―(会議名：日本管理会計学会全国大会)(2014)
+残余利益のリアルオプション的性質に基づく株式価値評価法(会議名：日本会計研究学会全国大会)(2015)
+リアルオプション・アプローチによるRIMの拡張(会議名：日本会計研究学会2014年全国大会)(2014)
+Stock Valuation Model based on Stochastic CVP analysis(会議名：日本リアルオプション学会研究発表大会)(2013)
+経営者のリスク選好を反映した短期利益計画に関する考察(会議名：日本管理会計学会 全国大会)(2013)
+「入れ子」構造を有する残余利益に基づく企業価値評価モデル(会議名：日本リアルオプション学会研究報告大会)(2014)
+マルチンゲール測度に基づく確率的CVP分析の拡張(会議名：日本管理会計学会関西・中部部会)(2012)
+「確率的CVP分析」と「オプション理論」に基づく株式価値評価モデル(会議名：日本会計研究学会全国大会)(2012)
+「売上高の不確実性」と「原価態様の非対称性」 に基づくＣＶＰ分析(会議名：日本管理会計学会全国大会)(2011)
+不確実性下のＣＶＰ分析 －確率過程の導入－(会議名：日本管理会計学会全国大会)(2010)
+自治体病院の価値評価式 ―LIMによる社会的コストの推定―(会議名：日本管理会計学会全国大会)(2007)
+自治体病院における管理者の選任と採算性(会議名：日本社会関連会計学会全国大会)(2006)
+その他（報告書など）
+田村威文著『ニュートン力学で考える企業会計』　佐藤清和　『産業経理』　85巻　4号　80-81頁　2026　⑫書評・文献紹介等
+力学と会計学（1）構造と動態　佐藤清和　企業会計 2025年11月号　2025/10/03　⑨総説・解説（商業誌）
+力学と会計学（2）量子力学の知見　佐藤清和　企業会計 2025年12月号　2025/11/04　⑨総説・解説（商業誌）
+編集後記　佐藤 清和　リアルオプションと戦略　10巻　2号　55頁　2018　査読無
+リアルオプションと三式簿記　佐藤 清和　リアルオプションと戦略　9巻　3号　1頁　2017　査読無
+芸術・フィールドワーク
+特許
+共同研究希望テーマ
+科研費
+○基盤研究(C)（一般）「人的資本投資に関する業績評価及び企業価値評価のためのリアルオプション法の応用研究」(2025-2027)　代表者
+○基盤研究(C)（一般）「機関投資家によるエンゲージメント活動の動機付けに関するリアルオプション分析」(2022-2024)　代表者
+○基盤研究(C)「リアルオプション法の利益計画(CVP)及び株式価値評価(RIM)への応用研究」(2015-2018)　代表者
+○基盤研究(C)「オプション理論を応用した原価態様の非対称性に基づくＣＶＰ分析の研究」(2012-2015)　代表者
+
+競争的資金・寄付金等
+共同研究・受託研究実績
+A-STEP採択課題''',
+}

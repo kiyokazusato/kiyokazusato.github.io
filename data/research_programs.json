@@ -1,0 +1,98 @@
+[
+  {
+    "id": "PROJ2026_002",
+    "title": "資本予算に関する理論研究",
+    "title_en": "Theoretical Work on Capital Budgeting",
+    "description": "リアルオプション理論を用いて、不確実性のもとでの投資意思決定を分析する。",
+    "status": "Theory Development",
+    "research_stream": "RS0",
+    "status_code": "theory",
+    "legacy_stream": "timing",
+    "migrated_from": "LEGACY_PROJECTS[0]",
+    "secondary_streams": [],
+    "stream_keywords": [],
+    "stream_basis": "fallback"
+  },
+  {
+    "id": "PROJ2026_001",
+    "title": "人的資本投資に関する理論研究",
+    "title_en": "Theoretical Work on Human Capital Investment",
+    "description": "人的資本投資の評価方法を、資本予算の枠組みに沿って検討する。",
+    "status": "Theory Development",
+    "research_stream": "RS7",
+    "status_code": "theory",
+    "legacy_stream": "human",
+    "migrated_from": "LEGACY_PROJECTS[1]",
+    "secondary_streams": [],
+    "stream_keywords": [
+      "人的資本"
+    ],
+    "stream_basis": "title keywords"
+  },
+  {
+    "id": "PROJ2026_004",
+    "title": "資本予算における権限配分と管理会計システム",
+    "title_en": "Delegation in Capital Budgeting",
+    "description": "投資情報が分散する組織において、資本予算の権限配分と業績評価の設計が投資の質に与える影響を分析する。",
+    "status": "Research Idea",
+    "research_stream": "RS0",
+    "status_code": "idea",
+    "legacy_stream": "mas",
+    "migrated_from": "LEGACY_PROJECTS[2]",
+    "secondary_streams": [],
+    "stream_keywords": [],
+    "stream_basis": "fallback"
+  },
+  {
+    "id": "PROJ2026_003",
+    "title": "角度に基づく価格インパクト指標と危機時の暗号資産市場",
+    "title_en": "An Angle-Based Measure of Price Impact in Cryptocurrency Markets during Crises",
+    "description": "価格変化と取引量の関係を角度として表す指標θを提案し、平常時と危機局面における流動性の変化を検証する。",
+    "status": "Working Paper",
+    "research_stream": "RS0",
+    "status_code": "wp",
+    "legacy_stream": "other",
+    "migrated_from": "LEGACY_PROJECTS[3]",
+    "secondary_streams": [],
+    "stream_keywords": [],
+    "stream_basis": "fallback"
+  },
+  {
+    "id": "PROJ2026_006",
+    "title": "機関投資家によるエンゲージメント活動の動機付けに関するリアルオプション分析",
+    "title_en": "",
+    "description": "",
+    "status": "研究課題",
+    "research_stream": "RS8",
+    "source": "機関投資家によるエンゲージメント活動の動機付けに関するリアルオプション分析",
+    "category_basis": "節見出し「研究課題」",
+    "migrated_from": "LEGACY_RESEARCHER_DB[研究課題][0]",
+    "secondary_streams": [
+      "RS4"
+    ],
+    "stream_keywords": [
+      "機関投資家",
+      "リアルオプション"
+    ],
+    "stream_basis": "title keywords"
+  },
+  {
+    "id": "PROJ2026_005",
+    "title": "リアルオプションアプローチによる企業価値評価",
+    "title_en": "",
+    "description": "",
+    "status": "研究課題",
+    "research_stream": "RS5",
+    "source": "リアルオプションアプローチによる企業価値評価",
+    "category_basis": "節見出し「研究課題」",
+    "migrated_from": "LEGACY_RESEARCHER_DB[研究課題][1]",
+    "secondary_streams": [
+      "RS4"
+    ],
+    "stream_keywords": [
+      "リアルオプション",
+      "企業価値評価"
+    ],
+    "stream_basis": "title keywords"
+  }
+]

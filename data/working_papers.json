@@ -1,0 +1,53 @@
+[
+  {
+    "id": "WP2026_001",
+    "title": "An angle-based measure of price impact in cryptocurrency markets during crises",
+    "authors": [
+      "Sato, K."
+    ],
+    "year": 2026,
+    "repository": "SSRN",
+    "doi": "10.2139/ssrn.6642685",
+    "url": "https://doi.org/10.2139/ssrn.6642685",
+    "status": "Working Paper",
+    "research_stream": "RS0",
+    "abstract": "This paper develops an angle-based measure of price impact, denoted by θ, and relates it to Kyle’s λ through a geometric representation of the price–volume relationship. Using cryptocurrency market data, it examines how price impact and liquidity conditions change across stable and crisis regimes.",
+    "abstract_ja": "価格変化と取引量の関係を幾何学的に表現し、角度として定義した価格インパクト指標θを提案して、Kyle の λ との関係を示す。暗号資産市場のデータを用いて、平常時と危機局面とで価格インパクトと流動性がどのように変化するかを検証する。",
+    "keywords": [
+      "Price impact",
+      "Kyle's lambda",
+      "Liquidity",
+      "Cryptocurrency markets",
+      "Market microstructure",
+      "Financial crises"
+    ],
+    "pdf": "",
+    "supplements": [
+      {
+        "label": "再現用パッケージ（Zenodo）",
+        "url": "https://doi.org/10.5281/zenodo.20302119"
+      }
+    ],
+    "notes": "",
+    "data_availability": "公開済み（Zenodo, DOI: 10.5281/zenodo.20302119）",
+    "topic": "市場マイクロストラクチャ",
+    "selected": true,
+    "legacy_id": "sato-price-impact",
+    "legacy_status": "wp",
+    "submitted_to": "",
+    "migrated_from": "LEGACY_PAPERS[0]",
+    "language": "en",
+    "source": "An Angle-Based Measure of Price Impact in Cryptocurrency Markets during Crises　Kiyokazu Sato　SSRN：https://doi.org/10.2139/ssrn.6642685　2026/04/24　原著論文",
+    "category_basis": "項目「SSRN」",
+    "published_date": "2026-04-24",
+    "merged_from": [
+      "LEGACY_RESEARCHER_DB[論文][0]"
+    ],
+    "secondary_streams": [],
+    "stream_keywords": [],
+    "stream_basis": "fallback",
+    "datasets": [
+      "DATA2026_001"
+    ]
+  }
+]

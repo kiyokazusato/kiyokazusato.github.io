@@ -1,0 +1,23 @@
+[
+  {
+    "id": "NEWS2026_003",
+    "date": "2026-12",
+    "category": "お知らせ",
+    "text": "研究者ウェブサイトを公開しました。",
+    "migrated_from": "LEGACY_NEWS[0]"
+  },
+  {
+    "id": "NEWS2026_001",
+    "date": "2026-05",
+    "category": "研究データ",
+    "text": "“An Angle-Based Measure of Price Impact in Cryptocurrency Markets during Crises” の再現用パッケージを Zenodo で公開しました。",
+    "migrated_from": "LEGACY_NEWS[1]"
+  },
+  {
+    "id": "NEWS2026_002",
+    "date": "2026-05",
+    "category": "Working Paper",
+    "text": "“An Angle-Based Measure of Price Impact in Cryptocurrency Markets during Crises” を SSRN でワーキングペーパーとして公開しました。",
+    "migrated_from": "LEGACY_NEWS[2]"
+  }
+]

@@ -1,0 +1,103 @@
+[
+  {
+    "id": "GRANT2025_001",
+    "scheme": "科研費（KAKENHI）",
+    "category": "基盤研究(C)（一般）",
+    "title": "人的資本投資に関する業績評価及び企業価値評価のためのリアルオプション法の応用研究",
+    "period_start": 2025,
+    "period_end": 2027,
+    "role": "PI",
+    "status": "Active",
+    "research_stream": "RS7",
+    "migrated_from": "GRANTS[0]",
+    "source": "○基盤研究(C)（一般）「人的資本投資に関する業績評価及び企業価値評価のためのリアルオプション法の応用研究」(2025-2027)　代表者",
+    "category_basis": "種別「科研費」",
+    "merged_from": [
+      "LEGACY_RESEARCHER_DB[科研費][0]"
+    ],
+    "secondary_streams": [
+      "RS5",
+      "RS4"
+    ],
+    "stream_keywords": [
+      "人的資本",
+      "企業価値評価",
+      "リアルオプション"
+    ],
+    "stream_basis": "title keywords"
+  },
+  {
+    "id": "GRANT2022_001",
+    "scheme": "科研費（KAKENHI）",
+    "category": "基盤研究(C)（一般）",
+    "title": "機関投資家によるエンゲージメント活動の動機付けに関するリアルオプション分析",
+    "period_start": 2022,
+    "period_end": 2024,
+    "role": "PI",
+    "status": "Completed",
+    "research_stream": "RS8",
+    "migrated_from": "GRANTS[1]",
+    "source": "○基盤研究(C)（一般）「機関投資家によるエンゲージメント活動の動機付けに関するリアルオプション分析」(2022-2024)　代表者",
+    "category_basis": "種別「科研費」",
+    "merged_from": [
+      "LEGACY_RESEARCHER_DB[科研費][1]"
+    ],
+    "secondary_streams": [
+      "RS4"
+    ],
+    "stream_keywords": [
+      "機関投資家",
+      "リアルオプション"
+    ],
+    "stream_basis": "title keywords"
+  },
+  {
+    "id": "GRANT2015_001",
+    "scheme": "科研費（KAKENHI）",
+    "category": "基盤研究(C)",
+    "title": "リアルオプション法の利益計画(CVP)及び株式価値評価(RIM)への応用研究",
+    "period_start": 2015,
+    "period_end": 2018,
+    "role": "PI",
+    "status": "Completed",
+    "research_stream": "RS3",
+    "migrated_from": "GRANTS[2]",
+    "source": "○基盤研究(C)「リアルオプション法の利益計画(CVP)及び株式価値評価(RIM)への応用研究」(2015-2018)　代表者",
+    "category_basis": "種別「科研費」",
+    "merged_from": [
+      "LEGACY_RESEARCHER_DB[科研費][2]"
+    ],
+    "secondary_streams": [
+      "RS4",
+      "RS5"
+    ],
+    "stream_keywords": [
+      "リアルオプション",
+      "CVP",
+      "株式価値評価"
+    ],
+    "stream_basis": "title keywords"
+  },
+  {
+    "id": "GRANT2012_001",
+    "scheme": "科研費（KAKENHI）",
+    "category": "基盤研究(C)",
+    "title": "オプション理論を応用した原価態様の非対称性に基づくCVP分析の研究",
+    "period_start": 2012,
+    "period_end": 2015,
+    "role": "PI",
+    "status": "Completed",
+    "research_stream": "RS3",
+    "migrated_from": "GRANTS[3]",
+    "source": "○基盤研究(C)「オプション理論を応用した原価態様の非対称性に基づくＣＶＰ分析の研究」(2012-2015)　代表者",
+    "category_basis": "種別「科研費」",
+    "merged_from": [
+      "LEGACY_RESEARCHER_DB[科研費][3]"
+    ],
+    "secondary_streams": [],
+    "stream_keywords": [
+      "CVP"
+    ],
+    "stream_basis": "title keywords"
+  }
+]

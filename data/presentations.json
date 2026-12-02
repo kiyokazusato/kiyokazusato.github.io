@@ -1,0 +1,668 @@
+[
+  {
+    "id": "PRES2024_002",
+    "title": "リアルオプションアプローチによる人的資本投資の最適評価",
+    "conference": "日本リアルオプション学会研究報告大会",
+    "venue": "同志社大学",
+    "date": "2024-12-01",
+    "invited": false,
+    "research_stream": "RS7",
+    "year": 2024,
+    "language": "ja",
+    "source": "リアルオプションアプローチによる⼈的資本投資の最適評価(会議名：日本リアルオプション学会研究報告大会（同志社大学）)(2024/12/01)",
+    "category_basis": "種別「口頭発表」",
+    "authors": [],
+    "migrated_from": "LEGACY_RESEARCHER_DB[講演・口頭発表等][0]",
+    "secondary_streams": [
+      "RS4"
+    ],
+    "stream_keywords": [
+      "リアルオプション",
+      "人的資本"
+    ],
+    "stream_basis": "title keywords"
+  },
+  {
+    "id": "PRES2024_001",
+    "title": "不確実性下における人的資本投資評価モデル ―付加価値生産性に関するリアルオプション分析―",
+    "conference": "日本会計研究学会2024年次大会",
+    "venue": "早稲田大学",
+    "date": "2024-08-27",
+    "invited": false,
+    "research_stream": "RS7",
+    "year": 2024,
+    "language": "ja",
+    "source": "不確実性下における人的資本投資評価モデル ―付加価値生産性に関するリアルオプション分析― (会議名：日本会計研究学会2024年次大会（早稲田大学）)(2024/08/27)",
+    "category_basis": "種別「口頭発表」",
+    "authors": [],
+    "migrated_from": "LEGACY_RESEARCHER_DB[講演・口頭発表等][1]",
+    "secondary_streams": [
+      "RS4"
+    ],
+    "stream_keywords": [
+      "人的資本",
+      "リアルオプション"
+    ],
+    "stream_basis": "title keywords"
+  },
+  {
+    "id": "PRES2022_001",
+    "title": "会計情報空間と企業運動方程式 ―力学的アプローチ",
+    "conference": "日本会計研究学会2022年次全国大会",
+    "venue": "東京大学",
+    "date": "2022-08-28",
+    "invited": false,
+    "research_stream": "RS6",
+    "year": 2022,
+    "language": "ja",
+    "source": "会計情報空間と企業運動方程式 ―力学的アプローチ(会議名：日本会計研究学会2022年次全国大会（東京大学）)(2022/08/28)",
+    "category_basis": "種別「口頭発表」",
+    "authors": [],
+    "migrated_from": "LEGACY_RESEARCHER_DB[講演・口頭発表等][2]",
+    "secondary_streams": [],
+    "stream_keywords": [
+      "企業運動方程式"
+    ],
+    "stream_basis": "title keywords"
+  },
+  {
+    "id": "PRES2021_002",
+    "title": "「資本コスト場」における財政状態予測モデル―企業運動方程式によるリアルオプション分析－",
+    "conference": "日本リアルオプション学会研究発表大会",
+    "venue": "",
+    "date": "2021-11-28",
+    "invited": false,
+    "research_stream": "RS6",
+    "year": 2021,
+    "language": "ja",
+    "source": "「資本コスト場」における財政状態予測モデル―企業運動方程式によるリアルオプション分析－, 佐藤清和, 高橋正人, 大谷毅 (会議名：日本リアルオプション学会研究発表大会)(2021/11/28)",
+    "category_basis": "種別「口頭発表」",
+    "authors": [
+      "佐藤清和",
+      "高橋正人",
+      "大谷毅"
+    ],
+    "migrated_from": "LEGACY_RESEARCHER_DB[講演・口頭発表等][3]",
+    "secondary_streams": [
+      "RS4"
+    ],
+    "stream_keywords": [
+      "企業運動方程式",
+      "リアルオプション"
+    ],
+    "stream_basis": "title keywords"
+  },
+  {
+    "id": "PRES2020_001",
+    "title": "ファッション衣料設計における顧客部分集合把握の重要性-シミュレーション・モデルの構築-",
+    "conference": "日本感性工学会春季大会",
+    "venue": "Web",
+    "date": "2020",
+    "invited": false,
+    "research_stream": "RS0",
+    "year": 2020,
+    "language": "ja",
+    "source": "ファッション衣料設計における顧客部分集合把握の重要性-シミュレーション・モデルの構築-(会議名：日本感性工学会春季大会(Web))(2020)",
+    "category_basis": "種別「口頭発表」",
+    "authors": [],
+    "migrated_from": "LEGACY_RESEARCHER_DB[講演・口頭発表等][4]",
+    "secondary_streams": [],
+    "stream_keywords": [],
+    "stream_basis": "fallback"
+  },
+  {
+    "id": "PRES2021_001",
+    "title": "「会計場」における企業運動方程式",
+    "conference": "日本会計研究学会2021年全国大会",
+    "venue": "",
+    "date": "2021",
+    "invited": false,
+    "research_stream": "RS6",
+    "year": 2021,
+    "language": "ja",
+    "source": "「会計場」における企業運動方程式(会議名：日本会計研究学会2021年全国大会)(2021)",
+    "category_basis": "種別「口頭発表」",
+    "authors": [],
+    "migrated_from": "LEGACY_RESEARCHER_DB[講演・口頭発表等][5]",
+    "secondary_streams": [],
+    "stream_keywords": [
+      "会計場"
+    ],
+    "stream_basis": "title keywords"
+  },
+  {
+    "id": "PRES2020_002",
+    "title": "ファッション衣料設計における顧客部分集合把握の重要性-日本のファッション企業による中国市場進出失敗の分析-",
+    "conference": "日本感性工学会春季大会",
+    "venue": "Web",
+    "date": "2020",
+    "invited": false,
+    "research_stream": "RS0",
+    "year": 2020,
+    "language": "ja",
+    "source": "ファッション衣料設計における顧客部分集合把握の重要性-日本のファッション企業による中国市場進出失敗の分析-(会議名：日本感性工学会春季大会(Web))(2020)",
+    "category_basis": "種別「口頭発表」",
+    "authors": [],
+    "migrated_from": "LEGACY_RESEARCHER_DB[講演・口頭発表等][6]",
+    "secondary_streams": [],
+    "stream_keywords": [],
+    "stream_basis": "fallback"
+  },
+  {
+    "id": "PRES2019_005",
+    "title": "リアルオプション価値と資本コストポテンシャルによって調整された残余利益モデル",
+    "conference": "日本リアルオプション学会研究発表大会",
+    "venue": "Web",
+    "date": "2019",
+    "invited": false,
+    "research_stream": "RS6",
+    "year": 2019,
+    "language": "ja",
+    "source": "リアルオプション価値と資本コストポテンシャルによって調整された残余利益モデル(会議名：日本リアルオプション学会研究発表大会(Web))(2019)",
+    "category_basis": "種別「口頭発表」",
+    "authors": [],
+    "migrated_from": "LEGACY_RESEARCHER_DB[講演・口頭発表等][7]",
+    "secondary_streams": [
+      "RS4",
+      "RS5"
+    ],
+    "stream_keywords": [
+      "リアルオプション",
+      "資本コストポテンシャル",
+      "残余利益"
+    ],
+    "stream_basis": "title keywords"
+  },
+  {
+    "id": "PRES2019_006",
+    "title": "残余利益モデルの理論的拡張 －デュポン分解による内生的資本コストの測定可能性－",
+    "conference": "日本管理会計学会全国大会",
+    "venue": "",
+    "date": "2019",
+    "invited": false,
+    "research_stream": "RS5",
+    "year": 2019,
+    "language": "ja",
+    "source": "残余利益モデルの理論的拡張 －デュポン分解による内生的資本コストの測定可能性－(会議名：日本管理会計学会全国大会)(2019)",
+    "category_basis": "種別「口頭発表」",
+    "authors": [],
+    "migrated_from": "LEGACY_RESEARCHER_DB[講演・口頭発表等][8]",
+    "secondary_streams": [],
+    "stream_keywords": [
+      "残余利益"
+    ],
+    "stream_basis": "title keywords"
+  },
+  {
+    "id": "PRES2019_003",
+    "title": "ファッション衣料製品販売動向に基づく顧客集団の嗜好調査 -顧客行動空間把握のための実践活動-",
+    "conference": "日本感性工学会春季大会",
+    "venue": "Web",
+    "date": "2019",
+    "invited": false,
+    "research_stream": "RS0",
+    "year": 2019,
+    "language": "ja",
+    "source": "ファッション衣料製品販売動向に基づく顧客集団の嗜好調査 -顧客行動空間把握のための実践活動-(会議名：日本感性工学会春季大会(Web))(2019)",
+    "category_basis": "種別「口頭発表」",
+    "authors": [],
+    "migrated_from": "LEGACY_RESEARCHER_DB[講演・口頭発表等][9]",
+    "secondary_streams": [],
+    "stream_keywords": [],
+    "stream_basis": "fallback"
+  },
+  {
+    "id": "PRES2019_001",
+    "title": "システム・ダイナミックスによる「のれん」評価-LVMHによるBVLGARI買収を事例として-",
+    "conference": "日本感性工学会春季大会",
+    "venue": "Web",
+    "date": "2019",
+    "invited": false,
+    "research_stream": "RS6",
+    "year": 2019,
+    "language": "ja",
+    "source": "システム・ダイナミックスによる「のれん」評価-LVMHによるBVLGARI買収を事例として-(会議名：日本感性工学会春季大会(Web))(2019)",
+    "category_basis": "種別「口頭発表」",
+    "authors": [],
+    "migrated_from": "LEGACY_RESEARCHER_DB[講演・口頭発表等][10]",
+    "secondary_streams": [],
+    "stream_keywords": [
+      "ダイナミックス"
+    ],
+    "stream_basis": "title keywords"
+  },
+  {
+    "id": "PRES2019_004",
+    "title": "ファッション衣料設計における行動空間認知の重要性-百貨店取引とSPA業態の比較を通しての考察-",
+    "conference": "日本感性工学会大会",
+    "venue": "Web",
+    "date": "2019",
+    "invited": false,
+    "research_stream": "RS0",
+    "year": 2019,
+    "language": "ja",
+    "source": "ファッション衣料設計における行動空間認知の重要性-百貨店取引とSPA業態の比較を通しての考察-(会議名：日本感性工学会大会(Web))(2019)",
+    "category_basis": "種別「口頭発表」",
+    "authors": [],
+    "migrated_from": "LEGACY_RESEARCHER_DB[講演・口頭発表等][11]",
+    "secondary_streams": [],
+    "stream_keywords": [],
+    "stream_basis": "fallback"
+  },
+  {
+    "id": "PRES2019_002",
+    "title": "ファッション企業のテナント出店成否の条件",
+    "conference": "日本感性工学会大会",
+    "venue": "Web",
+    "date": "2019",
+    "invited": false,
+    "research_stream": "RS0",
+    "year": 2019,
+    "language": "ja",
+    "source": "ファッション企業のテナント出店成否の条件(会議名：日本感性工学会大会(Web))(2019)",
+    "category_basis": "種別「口頭発表」",
+    "authors": [],
+    "migrated_from": "LEGACY_RESEARCHER_DB[講演・口頭発表等][12]",
+    "secondary_streams": [],
+    "stream_keywords": [],
+    "stream_basis": "fallback"
+  },
+  {
+    "id": "PRES2018_002",
+    "title": "コストポテンシャルを有する空間ベクトル場における ROE の再評価",
+    "conference": "日本リアルオプション学会研究発表大会",
+    "venue": "",
+    "date": "2018",
+    "invited": false,
+    "research_stream": "RS0",
+    "year": 2018,
+    "language": "ja",
+    "source": "コストポテンシャルを有する空間ベクトル場における ROE の再評価(会議名：日本リアルオプション学会研究発表大会)(2018)",
+    "category_basis": "種別「口頭発表」",
+    "authors": [],
+    "migrated_from": "LEGACY_RESEARCHER_DB[講演・口頭発表等][13]",
+    "secondary_streams": [],
+    "stream_keywords": [],
+    "stream_basis": "fallback"
+  },
+  {
+    "id": "PRES2018_001",
+    "title": "ROEは大きいほど良いのか？ -空間ベクトル場における利益変動モデルによる検討-",
+    "conference": "日本管理会計学会全国大会",
+    "venue": "",
+    "date": "2018",
+    "invited": false,
+    "research_stream": "RS0",
+    "year": 2018,
+    "language": "ja",
+    "source": "ROEは大きいほど良いのか？ -空間ベクトル場における利益変動モデルによる検討-(会議名：日本管理会計学会全国大会)(2018)",
+    "category_basis": "種別「口頭発表」",
+    "authors": [],
+    "migrated_from": "LEGACY_RESEARCHER_DB[講演・口頭発表等][14]",
+    "secondary_streams": [],
+    "stream_keywords": [],
+    "stream_basis": "fallback"
+  },
+  {
+    "id": "PRES2017_002",
+    "title": "動学的会計モデルによる株式価値の推定―システム・ダイナミックスによる株式価値評価－",
+    "conference": "日本会計研究学会全国大会",
+    "venue": "",
+    "date": "2017",
+    "invited": false,
+    "research_stream": "RS6",
+    "year": 2017,
+    "language": "ja",
+    "source": "動学的会計モデルによる株式価値の推定―システム・ダイナミックスによる株式価値評価－(会議名：日本会計研究学会全国大会)(2017)",
+    "category_basis": "種別「口頭発表」",
+    "authors": [],
+    "migrated_from": "LEGACY_RESEARCHER_DB[講演・口頭発表等][15]",
+    "secondary_streams": [
+      "RS5"
+    ],
+    "stream_keywords": [
+      "ダイナミックス",
+      "株式価値評価"
+    ],
+    "stream_basis": "title keywords"
+  },
+  {
+    "id": "PRES2017_001",
+    "title": "リアルオプションとアカウンティング・ダイナミックス",
+    "conference": "日本リアルオプション学会研究発表大会",
+    "venue": "",
+    "date": "2017",
+    "invited": false,
+    "research_stream": "RS6",
+    "year": 2017,
+    "language": "ja",
+    "source": "リアルオプションとアカウンティング・ダイナミックス(会議名：日本リアルオプション学会研究発表大会)(2017)",
+    "category_basis": "種別「口頭発表」",
+    "authors": [],
+    "migrated_from": "LEGACY_RESEARCHER_DB[講演・口頭発表等][16]",
+    "secondary_streams": [
+      "RS4"
+    ],
+    "stream_keywords": [
+      "リアルオプション",
+      "ダイナミックス"
+    ],
+    "stream_basis": "title keywords"
+  },
+  {
+    "id": "PRES2016_001",
+    "title": "アカウンタビリティーとリアルオプション",
+    "conference": "日本会計研究学会2016年度全国大会",
+    "venue": "",
+    "date": "2016",
+    "invited": false,
+    "research_stream": "RS4",
+    "year": 2016,
+    "language": "ja",
+    "source": "アカウンタビリティーとリアルオプション(会議名：日本会計研究学会2016年度全国大会)(2016)",
+    "category_basis": "種別「口頭発表」",
+    "authors": [],
+    "migrated_from": "LEGACY_RESEARCHER_DB[講演・口頭発表等][17]",
+    "secondary_streams": [],
+    "stream_keywords": [
+      "リアルオプション"
+    ],
+    "stream_basis": "title keywords"
+  },
+  {
+    "id": "PRES2015_001",
+    "title": "リアルオプション･アプローチによるＣＶＰ分析の理論的拡張",
+    "conference": "日本管理会計学会2015年度全国大会",
+    "venue": "",
+    "date": "2015",
+    "invited": false,
+    "research_stream": "RS3",
+    "year": 2015,
+    "language": "ja",
+    "source": "リアルオプション･アプローチによるＣＶＰ分析の理論的拡張(会議名：日本管理会計学会2015年度全国大会)(2015)",
+    "category_basis": "種別「口頭発表」",
+    "authors": [],
+    "migrated_from": "LEGACY_RESEARCHER_DB[講演・口頭発表等][18]",
+    "secondary_streams": [
+      "RS4"
+    ],
+    "stream_keywords": [
+      "リアルオプション",
+      "CVP"
+    ],
+    "stream_basis": "title keywords"
+  },
+  {
+    "id": "PRES2015_003",
+    "title": "残余利益モデルで推定する株式のリアルオプション価値",
+    "conference": "日本リアルオプション学会研究発表大会",
+    "venue": "",
+    "date": "2015",
+    "invited": false,
+    "research_stream": "RS5",
+    "year": 2015,
+    "language": "ja",
+    "source": "残余利益モデルで推定する株式のリアルオプション価値(会議名：日本リアルオプション学会研究発表大会)(2015)",
+    "category_basis": "種別「口頭発表」",
+    "authors": [],
+    "migrated_from": "LEGACY_RESEARCHER_DB[講演・口頭発表等][19]",
+    "secondary_streams": [
+      "RS4"
+    ],
+    "stream_keywords": [
+      "残余利益",
+      "リアルオプション"
+    ],
+    "stream_basis": "title keywords"
+  },
+  {
+    "id": "PRES2014_002",
+    "title": "リアルオプション・アプローチによる企業価値評価法 ―売上高の不確実性・原価態様の非対称性・端末価値の推定―",
+    "conference": "日本管理会計学会全国大会",
+    "venue": "",
+    "date": "2014",
+    "invited": false,
+    "research_stream": "RS5",
+    "year": 2014,
+    "language": "ja",
+    "source": "リアルオプション・アプローチによる企業価値評価法 ―売上高の不確実性・原価態様の非対称性・端末価値の推定―(会議名：日本管理会計学会全国大会)(2014)",
+    "category_basis": "種別「口頭発表」",
+    "authors": [],
+    "migrated_from": "LEGACY_RESEARCHER_DB[講演・口頭発表等][20]",
+    "secondary_streams": [
+      "RS4"
+    ],
+    "stream_keywords": [
+      "リアルオプション",
+      "企業価値評価"
+    ],
+    "stream_basis": "title keywords"
+  },
+  {
+    "id": "PRES2015_002",
+    "title": "残余利益のリアルオプション的性質に基づく株式価値評価法",
+    "conference": "日本会計研究学会全国大会",
+    "venue": "",
+    "date": "2015",
+    "invited": false,
+    "research_stream": "RS5",
+    "year": 2015,
+    "language": "ja",
+    "source": "残余利益のリアルオプション的性質に基づく株式価値評価法(会議名：日本会計研究学会全国大会)(2015)",
+    "category_basis": "種別「口頭発表」",
+    "authors": [],
+    "migrated_from": "LEGACY_RESEARCHER_DB[講演・口頭発表等][21]",
+    "secondary_streams": [
+      "RS4"
+    ],
+    "stream_keywords": [
+      "残余利益",
+      "リアルオプション"
+    ],
+    "stream_basis": "title keywords"
+  },
+  {
+    "id": "PRES2014_001",
+    "title": "リアルオプション・アプローチによるRIMの拡張",
+    "conference": "日本会計研究学会2014年全国大会",
+    "venue": "",
+    "date": "2014",
+    "invited": false,
+    "research_stream": "RS5",
+    "year": 2014,
+    "language": "ja",
+    "source": "リアルオプション・アプローチによるRIMの拡張(会議名：日本会計研究学会2014年全国大会)(2014)",
+    "category_basis": "種別「口頭発表」",
+    "authors": [],
+    "migrated_from": "LEGACY_RESEARCHER_DB[講演・口頭発表等][22]",
+    "secondary_streams": [
+      "RS4"
+    ],
+    "stream_keywords": [
+      "リアルオプション",
+      "RIM"
+    ],
+    "stream_basis": "title keywords"
+  },
+  {
+    "id": "PRES2013_001",
+    "title": "Stock Valuation Model based on Stochastic CVP analysis",
+    "conference": "日本リアルオプション学会研究発表大会",
+    "venue": "",
+    "date": "2013",
+    "invited": false,
+    "research_stream": "RS3",
+    "year": 2013,
+    "language": "en",
+    "source": "Stock Valuation Model based on Stochastic CVP analysis(会議名：日本リアルオプション学会研究発表大会)(2013)",
+    "category_basis": "種別「口頭発表」",
+    "authors": [],
+    "migrated_from": "LEGACY_RESEARCHER_DB[講演・口頭発表等][23]",
+    "secondary_streams": [],
+    "stream_keywords": [
+      "CVP"
+    ],
+    "stream_basis": "title keywords"
+  },
+  {
+    "id": "PRES2013_002",
+    "title": "経営者のリスク選好を反映した短期利益計画に関する考察",
+    "conference": "日本管理会計学会 全国大会",
+    "venue": "",
+    "date": "2013",
+    "invited": false,
+    "research_stream": "RS0",
+    "year": 2013,
+    "language": "ja",
+    "source": "経営者のリスク選好を反映した短期利益計画に関する考察(会議名：日本管理会計学会 全国大会)(2013)",
+    "category_basis": "種別「口頭発表」",
+    "authors": [],
+    "migrated_from": "LEGACY_RESEARCHER_DB[講演・口頭発表等][24]",
+    "secondary_streams": [],
+    "stream_keywords": [],
+    "stream_basis": "fallback"
+  },
+  {
+    "id": "PRES2014_003",
+    "title": "「入れ子」構造を有する残余利益に基づく企業価値評価モデル",
+    "conference": "日本リアルオプション学会研究報告大会",
+    "venue": "",
+    "date": "2014",
+    "invited": false,
+    "research_stream": "RS5",
+    "year": 2014,
+    "language": "ja",
+    "source": "「入れ子」構造を有する残余利益に基づく企業価値評価モデル(会議名：日本リアルオプション学会研究報告大会)(2014)",
+    "category_basis": "種別「口頭発表」",
+    "authors": [],
+    "migrated_from": "LEGACY_RESEARCHER_DB[講演・口頭発表等][25]",
+    "secondary_streams": [],
+    "stream_keywords": [
+      "残余利益"
+    ],
+    "stream_basis": "title keywords"
+  },
+  {
+    "id": "PRES2012_001",
+    "title": "マルチンゲール測度に基づく確率的CVP分析の拡張",
+    "conference": "日本管理会計学会関西・中部部会",
+    "venue": "",
+    "date": "2012",
+    "invited": false,
+    "research_stream": "RS3",
+    "year": 2012,
+    "language": "ja",
+    "source": "マルチンゲール測度に基づく確率的CVP分析の拡張(会議名：日本管理会計学会関西・中部部会)(2012)",
+    "category_basis": "種別「口頭発表」",
+    "authors": [],
+    "migrated_from": "LEGACY_RESEARCHER_DB[講演・口頭発表等][26]",
+    "secondary_streams": [],
+    "stream_keywords": [
+      "CVP"
+    ],
+    "stream_basis": "title keywords"
+  },
+  {
+    "id": "PRES2012_002",
+    "title": "「確率的CVP分析」と「オプション理論」に基づく株式価値評価モデル",
+    "conference": "日本会計研究学会全国大会",
+    "venue": "",
+    "date": "2012",
+    "invited": false,
+    "research_stream": "RS3",
+    "year": 2012,
+    "language": "ja",
+    "source": "「確率的CVP分析」と「オプション理論」に基づく株式価値評価モデル(会議名：日本会計研究学会全国大会)(2012)",
+    "category_basis": "種別「口頭発表」",
+    "authors": [],
+    "migrated_from": "LEGACY_RESEARCHER_DB[講演・口頭発表等][27]",
+    "secondary_streams": [
+      "RS5"
+    ],
+    "stream_keywords": [
+      "CVP",
+      "株式価値評価"
+    ],
+    "stream_basis": "title keywords"
+  },
+  {
+    "id": "PRES2011_001",
+    "title": "「売上高の不確実性」と「原価態様の非対称性」 に基づくＣＶＰ分析",
+    "conference": "日本管理会計学会全国大会",
+    "venue": "",
+    "date": "2011",
+    "invited": false,
+    "research_stream": "RS3",
+    "year": 2011,
+    "language": "ja",
+    "source": "「売上高の不確実性」と「原価態様の非対称性」 に基づくＣＶＰ分析(会議名：日本管理会計学会全国大会)(2011)",
+    "category_basis": "種別「口頭発表」",
+    "authors": [],
+    "migrated_from": "LEGACY_RESEARCHER_DB[講演・口頭発表等][28]",
+    "secondary_streams": [],
+    "stream_keywords": [
+      "CVP"
+    ],
+    "stream_basis": "title keywords"
+  },
+  {
+    "id": "PRES2010_001",
+    "title": "不確実性下のＣＶＰ分析 －確率過程の導入－",
+    "conference": "日本管理会計学会全国大会",
+    "venue": "",
+    "date": "2010",
+    "invited": false,
+    "research_stream": "RS3",
+    "year": 2010,
+    "language": "ja",
+    "source": "不確実性下のＣＶＰ分析 －確率過程の導入－(会議名：日本管理会計学会全国大会)(2010)",
+    "category_basis": "種別「口頭発表」",
+    "authors": [],
+    "migrated_from": "LEGACY_RESEARCHER_DB[講演・口頭発表等][29]",
+    "secondary_streams": [],
+    "stream_keywords": [
+      "CVP"
+    ],
+    "stream_basis": "title keywords"
+  },
+  {
+    "id": "PRES2007_001",
+    "title": "自治体病院の価値評価式 ―LIMによる社会的コストの推定―",
+    "conference": "日本管理会計学会全国大会",
+    "venue": "",
+    "date": "2007",
+    "invited": false,
+    "research_stream": "RS2",
+    "year": 2007,
+    "language": "ja",
+    "source": "自治体病院の価値評価式 ―LIMによる社会的コストの推定―(会議名：日本管理会計学会全国大会)(2007)",
+    "category_basis": "種別「口頭発表」",
+    "authors": [],
+    "migrated_from": "LEGACY_RESEARCHER_DB[講演・口頭発表等][30]",
+    "secondary_streams": [],
+    "stream_keywords": [
+      "自治体病院"
+    ],
+    "stream_basis": "title keywords"
+  },
+  {
+    "id": "PRES2006_001",
+    "title": "自治体病院における管理者の選任と採算性",
+    "conference": "日本社会関連会計学会全国大会",
+    "venue": "",
+    "date": "2006",
+    "invited": false,
+    "research_stream": "RS2",
+    "year": 2006,
+    "language": "ja",
+    "source": "自治体病院における管理者の選任と採算性(会議名：日本社会関連会計学会全国大会)(2006)",
+    "category_basis": "種別「口頭発表」",
+    "authors": [],
+    "migrated_from": "LEGACY_RESEARCHER_DB[講演・口頭発表等][31]",
+    "secondary_streams": [],
+    "stream_keywords": [
+      "自治体病院"
+    ],
+    "stream_basis": "title keywords"
+  }
+]

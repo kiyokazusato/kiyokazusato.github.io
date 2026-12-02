@@ -1,0 +1,231 @@
+[
+  {
+    "id": "CONF2020_001",
+    "title": "Mathematical Model Describing Design Processes of Fashion Apparels and Management of Fashion Apparel Stores",
+    "conference": "Advances in Intelligent Systems and Computing",
+    "year": 2020,
+    "peer_reviewed": false,
+    "research_stream": "RS0",
+    "language": "en",
+    "source": "Mathematical Model Describing Design Processes of Fashion Apparels and Management of Fashion Apparel Stores　Advances in Intelligent Systems and Computing　1256 AISC巻　129頁　2020　研究論文（プロシーディング）",
+    "category_basis": "種別「プロシーディング」",
+    "authors": [],
+    "authors_missing": true,
+    "peer_review_status": "unknown",
+    "published_date": "2020",
+    "volume": "1256 AISC",
+    "pages": "129",
+    "type_tags": [
+      "研究論文（プロシーディング）"
+    ],
+    "migrated_from": "LEGACY_RESEARCHER_DB[論文][5]",
+    "secondary_streams": [],
+    "stream_keywords": [],
+    "stream_basis": "fallback"
+  },
+  {
+    "id": "CONF2019_001",
+    "title": "残余利益モデルの理論的拡張 －デュポン分解による内生的資本コストの測定可能性－",
+    "conference": "日本管理会計学会2019年次全国大会Proceedings",
+    "year": 2019,
+    "peer_reviewed": false,
+    "research_stream": "RS5",
+    "language": "ja",
+    "source": "残余利益モデルの理論的拡張 －デュポン分解による内生的資本コストの測定可能性－　佐藤清和　日本管理会計学会2019年次全国大会Proceedings　2019/08/29　査読無　研究論文（プロシーディング）",
+    "category_basis": "種別「プロシーディング」",
+    "authors": [
+      "佐藤清和"
+    ],
+    "peer_review_status": "査読無",
+    "published_date": "2019-08-29",
+    "volume": "",
+    "pages": "",
+    "type_tags": [
+      "研究論文（プロシーディング）"
+    ],
+    "migrated_from": "LEGACY_RESEARCHER_DB[論文][6]",
+    "secondary_streams": [],
+    "stream_keywords": [
+      "残余利益"
+    ],
+    "stream_basis": "title keywords"
+  },
+  {
+    "id": "CONF2016_001",
+    "title": "Accountability and Real Option: Equity Valuation based on Nonlinear Residual Income Model",
+    "conference": "日本会計研究学会2016年度全国大会Proceedings",
+    "year": 2016,
+    "peer_reviewed": false,
+    "research_stream": "RS5",
+    "language": "en",
+    "source": "Accountability and Real Option: Equity Valuation based on Nonlinear Residual Income Model 　佐藤清和　日本会計研究学会2016年度全国大会Proceedings　2016/09/10　査読無　研究論文（プロシーディング）",
+    "category_basis": "種別「プロシーディング」",
+    "authors": [
+      "Sato, K."
+    ],
+    "peer_review_status": "査読無",
+    "published_date": "2016-09-10",
+    "volume": "",
+    "pages": "",
+    "type_tags": [
+      "研究論文（プロシーディング）"
+    ],
+    "migrated_from": "LEGACY_RESEARCHER_DB[論文][8]",
+    "secondary_streams": [
+      "RS4"
+    ],
+    "stream_keywords": [
+      "Real Option",
+      "Residual Income"
+    ],
+    "stream_basis": "title keywords"
+  },
+  {
+    "id": "CONF2015_001",
+    "title": "リアルオプション･アプローチによるＣＶＰ分析の理論的拡張",
+    "conference": "日本管理会計学会2015年度全国大会Proceedings",
+    "year": 2015,
+    "peer_reviewed": false,
+    "research_stream": "RS3",
+    "language": "ja",
+    "source": "リアルオプション･アプローチによるＣＶＰ分析の理論的拡張　日本管理会計学会2015年度全国大会Proceedings　2015/08/30　査読無　研究論文（プロシーディング）",
+    "category_basis": "種別「プロシーディング」",
+    "authors": [],
+    "authors_missing": true,
+    "peer_review_status": "査読無",
+    "published_date": "2015-08-30",
+    "volume": "",
+    "pages": "",
+    "type_tags": [
+      "研究論文（プロシーディング）"
+    ],
+    "migrated_from": "LEGACY_RESEARCHER_DB[論文][10]",
+    "secondary_streams": [
+      "RS4"
+    ],
+    "stream_keywords": [
+      "リアルオプション",
+      "CVP"
+    ],
+    "stream_basis": "title keywords"
+  },
+  {
+    "id": "CONF2015_002",
+    "title": "残余利益のリアルオプション的性質に基づく株式価値評価法",
+    "conference": "日本会計研究学会2015全国大会Proceedings",
+    "year": 2015,
+    "peer_reviewed": false,
+    "research_stream": "RS5",
+    "language": "ja",
+    "source": "残余利益のリアルオプション的性質に基づく株式価値評価法　佐藤 清和　日本会計研究学会2015全国大会Proceedings　2015巻　1頁　2015　査読無　研究論文（学術雑誌）",
+    "category_basis": "項目「Proceedings」",
+    "authors": [
+      "佐藤清和"
+    ],
+    "peer_review_status": "査読無",
+    "published_date": "2015",
+    "volume": "2015",
+    "pages": "1",
+    "type_tags": [
+      "研究論文（学術雑誌）"
+    ],
+    "migrated_from": "LEGACY_RESEARCHER_DB[論文][12]",
+    "secondary_streams": [
+      "RS4"
+    ],
+    "stream_keywords": [
+      "残余利益",
+      "リアルオプション"
+    ],
+    "stream_basis": "title keywords"
+  },
+  {
+    "id": "CONF2014_001",
+    "title": "リアルオプション・アプローチによるRIMの拡張",
+    "conference": "日本会計研究学会2014年全国大会Proceedings",
+    "year": 2014,
+    "peer_reviewed": false,
+    "research_stream": "RS5",
+    "language": "ja",
+    "source": "リアルオプション・アプローチによるRIMの拡張　佐藤清和　日本会計研究学会2014年全国大会Proceedings　2014/09　査読無　原著論文　研究論文（プロシーディング）",
+    "category_basis": "種別「プロシーディング」",
+    "authors": [
+      "佐藤清和"
+    ],
+    "peer_review_status": "査読無",
+    "published_date": "2014-09",
+    "volume": "",
+    "pages": "",
+    "type_tags": [
+      "原著論文",
+      "研究論文（プロシーディング）"
+    ],
+    "migrated_from": "LEGACY_RESEARCHER_DB[論文][13]",
+    "secondary_streams": [
+      "RS4"
+    ],
+    "stream_keywords": [
+      "リアルオプション",
+      "RIM"
+    ],
+    "stream_basis": "title keywords"
+  },
+  {
+    "id": "CONF2014_002",
+    "title": "「入れ子」構造を有する残余利益に基づく企業価値評価モデル",
+    "conference": "日本リアルオプション学会2014年研究報告大会；査読セッション",
+    "year": 2014,
+    "peer_reviewed": true,
+    "research_stream": "RS5",
+    "language": "ja",
+    "source": "「入れ子」構造を有する残余利益に基づく企業価値評価モデル　佐藤清和　日本リアルオプション学会2014年研究報告大会；査読セッション　2014/11　査読有　原著論文",
+    "category_basis": "項目「研究報告大会」",
+    "authors": [
+      "佐藤清和"
+    ],
+    "peer_review_status": "査読有",
+    "published_date": "2014-11",
+    "volume": "",
+    "pages": "",
+    "type_tags": [
+      "原著論文"
+    ],
+    "migrated_from": "LEGACY_RESEARCHER_DB[論文][14]",
+    "secondary_streams": [],
+    "stream_keywords": [
+      "残余利益"
+    ],
+    "stream_basis": "title keywords"
+  },
+  {
+    "id": "CONF2013_001",
+    "title": "確率的ＣＶＰ分析による株式価値評価モデル",
+    "conference": "日本リアルオプション学会2013年研究報告大会Proceedings",
+    "year": 2013,
+    "peer_reviewed": false,
+    "research_stream": "RS3",
+    "language": "ja",
+    "source": "「確率的ＣＶＰ分析による株式価値評価モデル」　佐藤清和　日本リアルオプション学会2013年研究報告大会Proceedings　2013/11　査読無　原著論文　研究論文（プロシーディング）",
+    "category_basis": "種別「プロシーディング」",
+    "authors": [
+      "佐藤清和"
+    ],
+    "peer_review_status": "査読無",
+    "published_date": "2013-11",
+    "volume": "",
+    "pages": "",
+    "type_tags": [
+      "原著論文",
+      "研究論文（プロシーディング）"
+    ],
+    "migrated_from": "LEGACY_RESEARCHER_DB[論文][16]",
+    "secondary_streams": [
+      "RS5"
+    ],
+    "stream_keywords": [
+      "CVP",
+      "株式価値評価"
+    ],
+    "stream_basis": "title keywords"
+  }
+]

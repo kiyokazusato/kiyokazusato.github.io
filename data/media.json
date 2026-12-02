@@ -1,0 +1,74 @@
+[
+  {
+    "id": "MEDIA2025_001",
+    "title": "力学と会計学（1）構造と動態",
+    "outlet": "企業会計",
+    "type": "⑨総説・解説（商業誌）",
+    "year": 2025,
+    "language": "ja",
+    "source": "力学と会計学（1）構造と動態　佐藤清和　企業会計 2025年11月号　2025/10/03　⑨総説・解説（商業誌）",
+    "category_basis": "種別「解説」",
+    "authors": [
+      "佐藤清和"
+    ],
+    "issue": "2025年11月号",
+    "volume": "",
+    "pages": "",
+    "published_date": "2025-10-03",
+    "migrated_from": "LEGACY_RESEARCHER_DB[その他（報告書など）][1]"
+  },
+  {
+    "id": "MEDIA2025_002",
+    "title": "力学と会計学（2）量子力学の知見",
+    "outlet": "企業会計",
+    "type": "⑨総説・解説（商業誌）",
+    "year": 2025,
+    "language": "ja",
+    "source": "力学と会計学（2）量子力学の知見　佐藤清和　企業会計 2025年12月号　2025/11/04　⑨総説・解説（商業誌）",
+    "category_basis": "種別「解説」",
+    "authors": [
+      "佐藤清和"
+    ],
+    "issue": "2025年12月号",
+    "volume": "",
+    "pages": "",
+    "published_date": "2025-11-04",
+    "migrated_from": "LEGACY_RESEARCHER_DB[その他（報告書など）][2]"
+  },
+  {
+    "id": "MEDIA2018_001",
+    "title": "編集後記",
+    "outlet": "リアルオプションと戦略",
+    "type": "",
+    "year": 2018,
+    "language": "ja",
+    "source": "編集後記　佐藤 清和　リアルオプションと戦略　10巻　2号　55頁　2018　査読無",
+    "category_basis": "節見出し「その他（報告書など）」",
+    "authors": [
+      "佐藤清和"
+    ],
+    "issue": "2",
+    "volume": "10",
+    "pages": "55",
+    "published_date": "2018",
+    "migrated_from": "LEGACY_RESEARCHER_DB[その他（報告書など）][3]"
+  },
+  {
+    "id": "MEDIA2017_001",
+    "title": "リアルオプションと三式簿記",
+    "outlet": "リアルオプションと戦略",
+    "type": "",
+    "year": 2017,
+    "language": "ja",
+    "source": "リアルオプションと三式簿記　佐藤 清和　リアルオプションと戦略　9巻　3号　1頁　2017　査読無",
+    "category_basis": "節見出し「その他（報告書など）」",
+    "authors": [
+      "佐藤清和"
+    ],
+    "issue": "3",
+    "volume": "9",
+    "pages": "1",
+    "published_date": "2017",
+    "migrated_from": "LEGACY_RESEARCHER_DB[その他（報告書など）][4]"
+  }
+]

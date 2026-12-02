@@ -1,0 +1,406 @@
+[
+  {
+    "id": "RS1",
+    "title": "Earnings Management",
+    "title_ja": "利益調整",
+    "period": "2002–2009",
+    "parent_stream": "",
+    "description": "経営者による裁量的な会計選択と利益調整行動を対象に、裁量的会計発生高の測定とその決定要因を分析する。",
+    "period_source": "computed from linked records",
+    "records": {
+      "PUBLICATIONS": [
+        "PUB2009_001",
+        "PUB2008_001",
+        "PUB2004_001",
+        "PUB2002_001"
+      ]
+    },
+    "related_records": {
+      "PUBLICATIONS": [
+        "PUB2004_002"
+      ]
+    },
+    "evolution_order": 1,
+    "legacy_topics": []
+  },
+  {
+    "id": "RS2",
+    "title": "Nonprofit Accounting",
+    "title_ja": "非営利組織会計",
+    "period": "1999–2007",
+    "parent_stream": "",
+    "description": "自治体病院をはじめとする非営利組織の会計情報と業績評価のあり方を検討する。",
+    "period_source": "computed from linked records",
+    "records": {
+      "PUBLICATIONS": [
+        "PUB2007_001",
+        "PUB2007_002",
+        "PUB2005_001",
+        "PUB2004_002",
+        "PUB1999_002"
+      ],
+      "PRESENTATIONS": [
+        "PRES2007_001",
+        "PRES2006_001"
+      ]
+    },
+    "related_records": {},
+    "evolution_order": 2,
+    "legacy_topics": []
+  },
+  {
+    "id": "RS3",
+    "title": "CVP Analysis",
+    "title_ja": "CVP分析",
+    "period": "1999–2018",
+    "parent_stream": "",
+    "description": "原価・営業量・利益の関係にもとづく利益計画の理論を、原価態様の非対称性やオプション理論の観点から拡張する。",
+    "period_source": "computed from linked records",
+    "records": {
+      "CONFERENCE_PAPERS": [
+        "CONF2015_001",
+        "CONF2013_001"
+      ],
+      "PUBLICATIONS": [
+        "PUB2014_001",
+        "PUB2013_001",
+        "PUB2012_001",
+        "PUB2011_001",
+        "PUB2010_001",
+        "PUB1999_001"
+      ],
+      "PRESENTATIONS": [
+        "PRES2015_001",
+        "PRES2013_001",
+        "PRES2012_001",
+        "PRES2012_002",
+        "PRES2011_001",
+        "PRES2010_001"
+      ],
+      "GRANTS": [
+        "GRANT2015_001",
+        "GRANT2012_001"
+      ]
+    },
+    "related_records": {},
+    "evolution_order": 3,
+    "legacy_topics": []
+  },
+  {
+    "id": "RS4",
+    "title": "Real Options",
+    "title_ja": "リアルオプション",
+    "period": "2008–2027",
+    "parent_stream": "",
+    "description": "オプション理論を企業の投資・経営意思決定と会計に応用する。利益計画、企業価値評価、人的資本投資、機関投資家行動の分析に共通する方法論的基盤。",
+    "period_source": "computed from linked records",
+    "records": {
+      "PUBLICATIONS": [
+        "PUB2013_002"
+      ],
+      "PRESENTATIONS": [
+        "PRES2016_001"
+      ]
+    },
+    "related_records": {
+      "CONFERENCE_PAPERS": [
+        "CONF2016_001",
+        "CONF2015_001",
+        "CONF2015_002",
+        "CONF2014_001"
+      ],
+      "PUBLICATIONS": [
+        "PUB2024_001",
+        "PUB2008_001"
+      ],
+      "PRESENTATIONS": [
+        "PRES2024_002",
+        "PRES2024_001",
+        "PRES2021_002",
+        "PRES2019_005",
+        "PRES2017_001",
+        "PRES2015_001",
+        "PRES2015_003",
+        "PRES2014_002",
+        "PRES2015_002",
+        "PRES2014_001"
+      ],
+      "GRANTS": [
+        "GRANT2025_001",
+        "GRANT2022_001",
+        "GRANT2015_001"
+      ],
+      "RESEARCH_PROGRAMS": [
+        "PROJ2026_006",
+        "PROJ2026_005"
+      ]
+    },
+    "evolution_order": 4,
+    "legacy_topics": []
+  },
+  {
+    "id": "RS5",
+    "title": "Residual Income Valuation",
+    "title_ja": "残余利益モデルによる企業価値評価",
+    "period": "2012–2027",
+    "parent_stream": "RS4",
+    "description": "残余利益モデル（RIM）による株式価値評価を、リアルオプション法と統合して拡張する。",
+    "period_source": "computed from linked records",
+    "records": {
+      "CONFERENCE_PAPERS": [
+        "CONF2019_001",
+        "CONF2016_001",
+        "CONF2015_002",
+        "CONF2014_001",
+        "CONF2014_002"
+      ],
+      "PUBLICATIONS": [
+        "PUB2022_001",
+        "PUB2016_001"
+      ],
+      "PRESENTATIONS": [
+        "PRES2019_006",
+        "PRES2015_003",
+        "PRES2014_002",
+        "PRES2015_002",
+        "PRES2014_001",
+        "PRES2014_003"
+      ],
+      "RESEARCH_PROGRAMS": [
+        "PROJ2026_005"
+      ]
+    },
+    "related_records": {
+      "CONFERENCE_PAPERS": [
+        "CONF2013_001"
+      ],
+      "PUBLICATIONS": [
+        "PUB2021_001",
+        "PUB2013_001"
+      ],
+      "PRESENTATIONS": [
+        "PRES2019_005",
+        "PRES2017_002",
+        "PRES2012_002"
+      ],
+      "GRANTS": [
+        "GRANT2025_001",
+        "GRANT2015_001"
+      ]
+    },
+    "evolution_order": 5,
+    "legacy_topics": []
+  },
+  {
+    "id": "RS6",
+    "title": "Accounting Dynamics",
+    "title_ja": "会計ダイナミクス",
+    "period": "2017–2023",
+    "parent_stream": "",
+    "description": "企業運動方程式、会計場、資本コストポテンシャルなどの概念を用いて、会計数値の時間的変化を動学的に記述する理論を構築する。",
+    "period_source": "computed from linked records",
+    "records": {
+      "PUBLICATIONS": [
+        "PUB2023_001",
+        "PUB2021_001",
+        "PUB2019_001"
+      ],
+      "PRESENTATIONS": [
+        "PRES2022_001",
+        "PRES2021_002",
+        "PRES2021_001",
+        "PRES2019_005",
+        "PRES2019_001",
+        "PRES2017_002",
+        "PRES2017_001"
+      ]
+    },
+    "related_records": {},
+    "evolution_order": 6,
+    "legacy_topics": []
+  },
+  {
+    "id": "RS7",
+    "title": "Human Capital Investment",
+    "title_ja": "人的資本投資",
+    "period": "2024–2027",
+    "parent_stream": "RS4",
+    "description": "人的資本投資の業績評価と企業価値評価に、リアルオプション法を応用する。",
+    "period_source": "computed from linked records",
+    "records": {
+      "PUBLICATIONS": [
+        "PUB2024_001"
+      ],
+      "PRESENTATIONS": [
+        "PRES2024_002",
+        "PRES2024_001"
+      ],
+      "GRANTS": [
+        "GRANT2025_001"
+      ],
+      "RESEARCH_PROGRAMS": [
+        "PROJ2026_001"
+      ]
+    },
+    "related_records": {},
+    "evolution_order": 7,
+    "legacy_topics": [
+      {
+        "source": "LEGACY_STREAMS[2]",
+        "title": "人的資本投資",
+        "en": "Human Capital Investment",
+        "mapped_to": "RS7",
+        "summary": "教育訓練や人材育成への支出を将来の生産能力を形成する投資として捉える。会計上費用処理される人的資本投資の測定・評価方法と、資本予算への統合を検討する。",
+        "questions": [
+          "人的資本投資の価値をどのように測定・開示すべきか"
+        ]
+      },
+      {
+        "source": "LEGACY_STREAMS[3]",
+        "title": "管理会計システム",
+        "en": "Management Accounting Systems",
+        "mapped_to": "RS7",
+        "summary": "設備投資や人的資本投資を支える予算編成、業績評価、権限委譲の仕組みを、組織経済学の視点から分析する。情報の非対称性とインセンティブの問題を考慮した管理会計システムの設計原理を明らかにする。",
+        "questions": [
+          "資本予算の権限配分は投資の質にどう影響するか",
+          "長期投資を促す業績評価指標はどのように設計できるか"
+        ]
+      },
+      {
+        "source": "LEGACY_RESEARCH_AREAS[2]",
+        "title": "人的資本投資",
+        "en": "Human Capital Investment",
+        "mapped_to": "RS7",
+        "summary": "人材への投資を資本予算の枠組みに統合する理論。人的資本の測定・評価と開示。",
+        "questions": []
+      }
+    ]
+  },
+  {
+    "id": "RS8",
+    "title": "Institutional Investor Engagement",
+    "title_ja": "機関投資家エンゲージメント",
+    "period": "2022–2024",
+    "parent_stream": "RS4",
+    "description": "機関投資家によるエンゲージメント活動の動機付けを、リアルオプション分析により検討する。",
+    "period_source": "computed from linked records",
+    "records": {
+      "GRANTS": [
+        "GRANT2022_001"
+      ],
+      "RESEARCH_PROGRAMS": [
+        "PROJ2026_006"
+      ]
+    },
+    "related_records": {},
+    "evolution_order": 8,
+    "legacy_topics": []
+  },
+  {
+    "id": "RS9",
+    "title": "Capacity Constraints",
+    "title_ja": "キャパシティ制約",
+    "period": "",
+    "parent_stream": "",
+    "description": "生産能力の制約と投資ラグのもとでの投資意思決定と価値評価を、資本予算理論の拡張として分析する。",
+    "period_source": "",
+    "records": {},
+    "related_records": {},
+    "evolution_order": 9,
+    "legacy_topics": [
+      {
+        "source": "LEGACY_STREAMS[0]",
+        "title": "投資タイミング",
+        "en": "Investment Timing",
+        "mapped_to": "RS9",
+        "summary": "投資の意思決定から設備が稼働するまでの投資ラグ（time-to-build）を明示的に考慮し、不確実性下での最適な投資時点と投資規模を分析する。リアルオプション理論を基礎に、建設期間と不可逆性が投資の価値評価に与える影響を理論的に明らかにする。",
+        "questions": [
+          "投資ラグは最適な投資閾値をどのように変化させるか",
+          "段階的投資と一括投資の選択はどのように決まるか"
+        ]
+      },
+      {
+        "source": "LEGACY_STREAMS[1]",
+        "title": "キャパシティ制約",
+        "en": "Capacity Constraints",
+        "mapped_to": "RS9",
+        "summary": "生産能力に上限がある状況での投資・生産・価格の意思決定を扱う。需要の不確実性が生む機会損失と遊休コストのトレードオフを分析し、能力拡張投資の経済性評価と原価構造への含意を検討する。",
+        "questions": [
+          "能力制約は投資の経済性評価をどのように歪めるか",
+          "能力制約下の原価情報は意思決定にどう活用されるべきか"
+        ]
+      },
+      {
+        "source": "LEGACY_RESEARCH_AREAS[0]",
+        "title": "設備投資意思決定",
+        "en": "Capital Investment Decisions",
+        "mapped_to": "RS9",
+        "summary": "投資ラグと不可逆性を考慮した資本予算理論。リアルオプション・アプローチによる投資タイミングと投資規模の分析。",
+        "questions": []
+      },
+      {
+        "source": "LEGACY_RESEARCH_AREAS[1]",
+        "title": "キャパシティ制約",
+        "en": "Capacity Constraints",
+        "mapped_to": "RS9",
+        "summary": "生産能力の上限が投資・生産・価格決定に与える影響。能力拡張投資の評価と原価構造への含意。",
+        "questions": []
+      }
+    ]
+  },
+  {
+    "id": "RS0",
+    "title": "General Accounting Research",
+    "title_ja": "その他の研究",
+    "period": "2003–2026",
+    "parent_stream": "",
+    "description": "上記の研究ストリームに分類されない研究。",
+    "period_source": "computed from linked records",
+    "records": {
+      "CONFERENCE_PAPERS": [
+        "CONF2020_001"
+      ],
+      "PUBLICATIONS": [
+        "PUB2003_001"
+      ],
+      "PRESENTATIONS": [
+        "PRES2020_001",
+        "PRES2020_002",
+        "PRES2019_003",
+        "PRES2019_004",
+        "PRES2019_002",
+        "PRES2018_002",
+        "PRES2018_001",
+        "PRES2013_002"
+      ],
+      "RESEARCH_PROGRAMS": [
+        "PROJ2026_002",
+        "PROJ2026_004",
+        "PROJ2026_003"
+      ],
+      "WORKING_PAPERS": [
+        "WP2026_001"
+      ]
+    },
+    "related_records": {},
+    "evolution_order": null,
+    "legacy_topics": [
+      {
+        "source": "LEGACY_RESEARCH_AREAS[3]",
+        "title": "管理会計システム",
+        "en": "Management Accounting Systems",
+        "mapped_to": "RS0",
+        "summary": "予算編成・業績評価・権限委譲の設計。投資意思決定を支える情報システムとしての管理会計。",
+        "questions": []
+      },
+      {
+        "source": "LEGACY_RESEARCH_AREAS[4]",
+        "title": "組織経済学",
+        "en": "Organizational Economics",
+        "mapped_to": "RS0",
+        "summary": "情報の非対称性とインセンティブを考慮した組織設計。契約理論・エージェンシー理論の管理会計への応用。",
+        "questions": []
+      }
+    ]
+  }
+]

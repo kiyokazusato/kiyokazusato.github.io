@@ -1,0 +1,73 @@
+{
+  "name_ja": "佐藤 清和",
+  "name_en": "Kiyokazu Sato",
+  "name_kana": "さとう きよかず",
+  "position": "Professor",
+  "position_ja": "教授",
+  "specializations": [
+    "Financial Accounting",
+    "Accounting Theory",
+    "Real Options",
+    "Business Valuation"
+  ],
+  "keywords": [
+    "Accounting",
+    "Real Options",
+    "Human Capital Investment",
+    "Residual Income Model",
+    "Accounting Dynamics"
+  ],
+  "employment": [
+    {
+      "period": "現在",
+      "detail": [
+        "金沢大学"
+      ]
+    }
+  ],
+  "supervision": [
+    "設備投資意思決定と資本予算",
+    "キャパシティ制約と原価管理",
+    "人的資本投資の評価と開示",
+    "管理会計システムと組織設計"
+  ],
+  "impact_overrides": {
+    "conference_talks": null,
+    "grants": null,
+    "career_years": null
+  },
+  "specializations_ja": [
+    "財務会計",
+    "会計学"
+  ],
+  "keywords_ja": [
+    "会計学",
+    "リアルオプション理論",
+    "非営利組織体",
+    "財務諸表分析",
+    "財務会計論"
+  ],
+  "affiliation": "金沢大学",
+  "affiliation_en": "Kanazawa University",
+  "affiliation_url": "https://www.kanazawa-u.ac.jp/",
+  "email": "kiyosato@staff.kanazawa-u.ac.jp",
+  "research_interests": [
+    "設備投資意思決定",
+    "キャパシティ制約",
+    "人的資本投資",
+    "組織経済学",
+    "戦略的意思決定"
+  ],
+  "links": [
+    {
+      "name": "KAKEN",
+      "url": "https://nrid.nii.ac.jp/ja/nrid/1000040258819"
+    },
+    {
+      "name": "GitHub",
+      "url": "https://github.com/kiyokazusato"
+    }
+  ],
+  "identity": "投資タイミング・キャパシティ制約・人的資本投資の研究",
+  "mission": "キャパシティ制約および人的資本投資を考慮した資本予算理論の構築と検証を通じて、管理会計・組織経済学・戦略的意思決定研究の発展に貢献することを目指している。"
+}

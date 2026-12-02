@@ -1,0 +1,42 @@
+[
+  {
+    "id": "BOOK2000_001",
+    "title": "キャッシュ・フロー情報－ブームの異現象を超えて－",
+    "authors": [
+      "佐藤靖",
+      "佐藤清和"
+    ],
+    "publisher": "同文舘出版",
+    "isbn": "4-495-16511-9",
+    "year": 2000,
+    "language": "ja",
+    "source": "『キャッシュ・フロー情報－ブームの異現象を超えて－』　同文舘出版　2000/05　原著書　共著　佐藤 靖・佐藤 清和　4-495-16511-9",
+    "category_basis": "項目「出版」",
+    "published_date": "2000-05",
+    "type_tags": [
+      "原著書",
+      "共著"
+    ],
+    "migrated_from": "LEGACY_RESEARCHER_DB[著書][0]"
+  },
+  {
+    "id": "BOOK1996_001",
+    "title": "現代 国際会計",
+    "authors": [
+      "石川昭",
+      "ほか"
+    ],
+    "publisher": "税務経理協会",
+    "isbn": "4-419-02512-3",
+    "year": 1996,
+    "language": "ja",
+    "source": "『現代 国際会計』　税務経理協会　1996/06　原著書　共著　石川 昭ほか　4-419-02512-3",
+    "category_basis": "項目「ISBN」",
+    "published_date": "1996-06",
+    "type_tags": [
+      "原著書",
+      "共著"
+    ],
+    "migrated_from": "LEGACY_RESEARCHER_DB[著書][1]"
+  }
+]

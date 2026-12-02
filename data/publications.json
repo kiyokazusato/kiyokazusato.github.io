@@ -1,0 +1,822 @@
+[
+  {
+    "id": "PUB2024_001",
+    "category": "University Bulletin",
+    "title": "不確実性下における人的資本投資評価モデル―付加価値生産性に関するリアルオプション分析―",
+    "authors": [
+      "佐藤清和"
+    ],
+    "year": 2024,
+    "published_date": "2024-03-27",
+    "journal": "金沢大学経済論集",
+    "volume": "44",
+    "issue": "1",
+    "pages": "33",
+    "language": "ja",
+    "peer_reviewed": false,
+    "doi": "",
+    "url": "",
+    "abstract": "",
+    "keywords": [],
+    "research_stream": "RS7",
+    "funding": [],
+    "open_access": false,
+    "source": "不確実性下における人的資本投資評価モデル―付加価値生産性に関するリアルオプション分析―　Sato Kiyokazu,佐藤 清和　金沢大学経済論集　44巻　1号　33頁　2024/03/27",
+    "category_basis": "節見出し「論文」",
+    "peer_review_status": "unknown",
+    "type_tags": [],
+    "migrated_from": "LEGACY_RESEARCHER_DB[論文][1]",
+    "secondary_streams": [
+      "RS4"
+    ],
+    "stream_keywords": [
+      "人的資本",
+      "リアルオプション"
+    ],
+    "stream_basis": "title keywords"
+  },
+  {
+    "id": "PUB2023_001",
+    "category": "University Bulletin",
+    "title": "会計情報空間における利速会計モデルの展開 ―企業運動方程式の定式化に関する試論―",
+    "authors": [
+      "佐藤清和"
+    ],
+    "year": 2023,
+    "published_date": "2023-03",
+    "journal": "金沢大学経済論集",
+    "volume": "43",
+    "issue": "2",
+    "pages": "23",
+    "language": "ja",
+    "peer_reviewed": false,
+    "doi": "",
+    "url": "",
+    "abstract": "",
+    "keywords": [],
+    "research_stream": "RS6",
+    "funding": [],
+    "open_access": false,
+    "source": "会計情報空間における利速会計モデルの展開 ―企業運動方程式の定式化に関する試論―　佐藤清和　金沢大学経済論集　43巻　2号　23頁　2023/03　査読無　原著論文",
+    "category_basis": "節見出し「論文」",
+    "peer_review_status": "査読無",
+    "type_tags": [
+      "原著論文"
+    ],
+    "migrated_from": "LEGACY_RESEARCHER_DB[論文][2]",
+    "secondary_streams": [],
+    "stream_keywords": [
+      "企業運動方程式"
+    ],
+    "stream_basis": "title keywords"
+  },
+  {
+    "id": "PUB2022_001",
+    "category": "University Bulletin",
+    "title": "残余利益オプションモデルによる株式価値評価 -残余利益評価に対する非線形確率手法の実装-",
+    "authors": [
+      "佐藤清和"
+    ],
+    "year": 2022,
+    "published_date": "2022-03",
+    "journal": "佐賀大学経済論集",
+    "volume": "54",
+    "issue": "4",
+    "pages": "163",
+    "language": "ja",
+    "peer_reviewed": false,
+    "doi": "",
+    "url": "",
+    "abstract": "",
+    "keywords": [],
+    "research_stream": "RS5",
+    "funding": [],
+    "open_access": false,
+    "source": "残余利益オプションモデルによる株式価値評価 -残余利益評価に対する非線形確率手法の実装-　佐藤清和　佐賀大学経済論集　54巻　4号　163頁　2022/03",
+    "category_basis": "節見出し「論文」",
+    "peer_review_status": "unknown",
+    "type_tags": [],
+    "migrated_from": "LEGACY_RESEARCHER_DB[論文][3]",
+    "secondary_streams": [],
+    "stream_keywords": [
+      "残余利益"
+    ],
+    "stream_basis": "title keywords"
+  },
+  {
+    "id": "PUB2021_001",
+    "category": "University Bulletin",
+    "title": "キャピタル・ダイナミックスによる株式価値評価",
+    "authors": [
+      "佐藤清和"
+    ],
+    "year": 2021,
+    "published_date": "2021-03-31",
+    "journal": "金沢大学経済論集",
+    "volume": "41",
+    "issue": "2",
+    "pages": "31",
+    "language": "ja",
+    "peer_reviewed": false,
+    "doi": "",
+    "url": "",
+    "abstract": "",
+    "keywords": [],
+    "research_stream": "RS6",
+    "funding": [],
+    "open_access": false,
+    "source": "キャピタル・ダイナミックスによる株式価値評価　佐藤 清和,Sato Kiyokazu　金沢大学経済論集 = Kanazawa University economic review　41巻　2号　31頁　2021/03/31　原著論文",
+    "category_basis": "節見出し「論文」",
+    "peer_review_status": "unknown",
+    "type_tags": [
+      "原著論文"
+    ],
+    "migrated_from": "LEGACY_RESEARCHER_DB[論文][4]",
+    "secondary_streams": [
+      "RS5"
+    ],
+    "stream_keywords": [
+      "ダイナミックス",
+      "株式価値評価"
+    ],
+    "stream_basis": "title keywords"
+  },
+  {
+    "id": "PUB2019_001",
+    "category": "University Bulletin",
+    "title": "「資本コストポテンシャル」によるROEの再評価ーROEは大きければ良いのか？ー",
+    "authors": [
+      "佐藤清和"
+    ],
+    "year": 2019,
+    "published_date": "2019-03-29",
+    "journal": "金沢大学経済論集",
+    "volume": "39",
+    "issue": "2",
+    "pages": "39",
+    "language": "ja",
+    "peer_reviewed": false,
+    "doi": "",
+    "url": "",
+    "abstract": "",
+    "keywords": [],
+    "research_stream": "RS6",
+    "funding": [],
+    "open_access": false,
+    "source": "「資本コストポテンシャル」によるROEの再評価ーROEは大きければ良いのか？ー　佐藤 清和,Sato Kiyokazu　金沢大学経済論集 = Kanazawa University economic review　39巻　2号　39頁　2019/03/29　査読無　原著論文",
+    "category_basis": "節見出し「論文」",
+    "peer_review_status": "査読無",
+    "type_tags": [
+      "原著論文"
+    ],
+    "migrated_from": "LEGACY_RESEARCHER_DB[論文][7]",
+    "secondary_streams": [],
+    "stream_keywords": [
+      "資本コストポテンシャル"
+    ],
+    "stream_basis": "title keywords"
+  },
+  {
+    "id": "PUB2016_001",
+    "category": "Journal Article",
+    "title": "残余利益オプションモデルによるインターネット企業の株式評価",
+    "authors": [
+      "佐藤清和"
+    ],
+    "year": 2016,
+    "published_date": "2016",
+    "journal": "リアルオプションと戦略",
+    "volume": "8",
+    "issue": "3",
+    "pages": "21",
+    "language": "ja",
+    "peer_reviewed": false,
+    "doi": "",
+    "url": "",
+    "abstract": "",
+    "keywords": [],
+    "research_stream": "RS5",
+    "funding": [],
+    "open_access": false,
+    "source": "残余利益オプションモデルによるインターネット企業の株式評価　佐藤 清和　リアルオプションと戦略　8巻　3号　21頁　2016　査読無　原著論文",
+    "category_basis": "節見出し「論文」",
+    "peer_review_status": "査読無",
+    "type_tags": [
+      "原著論文"
+    ],
+    "migrated_from": "LEGACY_RESEARCHER_DB[論文][9]",
+    "secondary_streams": [],
+    "stream_keywords": [
+      "残余利益"
+    ],
+    "stream_basis": "title keywords"
+  },
+  {
+    "id": "PUB2014_001",
+    "category": "University Bulletin",
+    "title": "経営者のリスク選好が反映された確率的CVP分析の検討",
+    "authors": [
+      "佐藤清和"
+    ],
+    "year": 2014,
+    "published_date": "2014-03",
+    "journal": "金沢大学経済論集",
+    "volume": "34",
+    "issue": "2",
+    "pages": "189",
+    "language": "ja",
+    "peer_reviewed": false,
+    "doi": "",
+    "url": "",
+    "abstract": "",
+    "keywords": [],
+    "research_stream": "RS3",
+    "funding": [],
+    "open_access": false,
+    "source": "経営者のリスク選好が反映された確率的CVP分析の検討　佐藤 清和　金沢大学経済論集　34巻　2号　189頁　2014/03　査読無　原著論文　研究論文（大学・研究所等紀要）",
+    "category_basis": "節見出し「論文」",
+    "peer_review_status": "査読無",
+    "type_tags": [
+      "原著論文",
+      "研究論文（大学・研究所等紀要）"
+    ],
+    "migrated_from": "LEGACY_RESEARCHER_DB[論文][11]",
+    "secondary_streams": [],
+    "stream_keywords": [
+      "CVP"
+    ],
+    "stream_basis": "title keywords"
+  },
+  {
+    "id": "PUB2013_002",
+    "category": "University Bulletin",
+    "title": "財産・損益・収支のオプション価値",
+    "authors": [
+      "佐藤清和"
+    ],
+    "year": 2013,
+    "published_date": "2013-12",
+    "journal": "金沢大学経済論集",
+    "volume": "34",
+    "issue": "1",
+    "pages": "87",
+    "language": "ja",
+    "peer_reviewed": false,
+    "doi": "",
+    "url": "",
+    "abstract": "",
+    "keywords": [],
+    "research_stream": "RS4",
+    "funding": [],
+    "open_access": false,
+    "source": "財産・損益・収支のオプション価値　佐藤 清和　金沢大学経済論集　34巻　1号　87頁　2013/12　査読無　原著論文　研究論文（大学・研究所等紀要）",
+    "category_basis": "節見出し「論文」",
+    "peer_review_status": "査読無",
+    "type_tags": [
+      "原著論文",
+      "研究論文（大学・研究所等紀要）"
+    ],
+    "migrated_from": "LEGACY_RESEARCHER_DB[論文][15]",
+    "secondary_streams": [],
+    "stream_keywords": [
+      "オプション価値"
+    ],
+    "stream_basis": "title keywords"
+  },
+  {
+    "id": "PUB2013_001",
+    "category": "University Bulletin",
+    "title": "確率的CVP分析とオプション理論に基づく株式価値評価モデル (村上和光教授退職記念号)",
+    "authors": [
+      "佐藤清和"
+    ],
+    "year": 2013,
+    "published_date": "2013-03",
+    "journal": "金沢大学経済論集",
+    "volume": "33",
+    "issue": "2",
+    "pages": "151",
+    "language": "ja",
+    "peer_reviewed": false,
+    "doi": "",
+    "url": "",
+    "abstract": "",
+    "keywords": [],
+    "research_stream": "RS3",
+    "funding": [],
+    "open_access": false,
+    "source": "確率的CVP分析とオプション理論に基づく株式価値評価モデル (村上和光教授退職記念号)　佐藤 清和　金沢大学経済論集　33巻　2号　151頁　2013/03　査読無　原著論文　研究論文（大学・研究所等紀要）",
+    "category_basis": "節見出し「論文」",
+    "peer_review_status": "査読無",
+    "type_tags": [
+      "原著論文",
+      "研究論文（大学・研究所等紀要）"
+    ],
+    "migrated_from": "LEGACY_RESEARCHER_DB[論文][17]",
+    "secondary_streams": [
+      "RS5"
+    ],
+    "stream_keywords": [
+      "CVP",
+      "株式価値評価"
+    ],
+    "stream_basis": "title keywords"
+  },
+  {
+    "id": "PUB2012_001",
+    "category": "University Bulletin",
+    "title": "マルチンゲール測度に基づくCVP分析の拡張可能性 : 佐藤[2010]・佐藤[2011]における問題点の検証と修正 (伍賀一道教授退職記念号)",
+    "authors": [
+      "佐藤清和"
+    ],
+    "year": 2012,
+    "published_date": "2012-12",
+    "journal": "金沢大学経済論集",
+    "volume": "33",
+    "issue": "1",
+    "pages": "157",
+    "language": "ja",
+    "peer_reviewed": false,
+    "doi": "",
+    "url": "",
+    "abstract": "",
+    "keywords": [],
+    "research_stream": "RS3",
+    "funding": [],
+    "open_access": false,
+    "source": "マルチンゲール測度に基づくCVP分析の拡張可能性 : 佐藤[2010]・佐藤[2011]における問題点の検証と修正 (伍賀一道教授退職記念号)　佐藤 清和　金沢大学経済論集　33巻　1号　157頁　2012/12　査読無　研究論文（大学・研究所等紀要）",
+    "category_basis": "節見出し「論文」",
+    "peer_review_status": "査読無",
+    "type_tags": [
+      "研究論文（大学・研究所等紀要）"
+    ],
+    "migrated_from": "LEGACY_RESEARCHER_DB[論文][18]",
+    "secondary_streams": [],
+    "stream_keywords": [
+      "CVP"
+    ],
+    "stream_basis": "title keywords"
+  },
+  {
+    "id": "PUB2011_001",
+    "category": "University Bulletin",
+    "title": "確率的CVP分析--離散時間モデル",
+    "authors": [
+      "佐藤清和"
+    ],
+    "year": 2011,
+    "published_date": "2011-03",
+    "journal": "金沢大学経済論集",
+    "volume": "31",
+    "issue": "2",
+    "pages": "153",
+    "language": "ja",
+    "peer_reviewed": false,
+    "doi": "",
+    "url": "",
+    "abstract": "",
+    "keywords": [],
+    "research_stream": "RS3",
+    "funding": [],
+    "open_access": false,
+    "source": "確率的CVP分析--離散時間モデル　佐藤 清和　金沢大学経済論集　31巻　2号　153頁　2011/03　査読無　研究論文（大学・研究所等紀要）",
+    "category_basis": "節見出し「論文」",
+    "peer_review_status": "査読無",
+    "type_tags": [
+      "研究論文（大学・研究所等紀要）"
+    ],
+    "migrated_from": "LEGACY_RESEARCHER_DB[論文][19]",
+    "secondary_streams": [],
+    "stream_keywords": [
+      "CVP"
+    ],
+    "stream_basis": "title keywords"
+  },
+  {
+    "id": "PUB2010_001",
+    "category": "University Bulletin",
+    "title": "不確実性下におけるCVP分析の連続時間モデルへの拡張",
+    "authors": [
+      "佐藤清和"
+    ],
+    "year": 2010,
+    "published_date": "2010-02",
+    "journal": "金沢大学経済論集",
+    "volume": "30",
+    "issue": "2",
+    "pages": "231",
+    "language": "ja",
+    "peer_reviewed": false,
+    "doi": "",
+    "url": "",
+    "abstract": "",
+    "keywords": [],
+    "research_stream": "RS3",
+    "funding": [],
+    "open_access": false,
+    "source": "不確実性下におけるCVP分析の連続時間モデルへの拡張　佐藤 清和　金沢大学経済論集　30巻　2号　231頁　2010/02　査読無　研究論文（大学・研究所等紀要）",
+    "category_basis": "節見出し「論文」",
+    "peer_review_status": "査読無",
+    "type_tags": [
+      "研究論文（大学・研究所等紀要）"
+    ],
+    "migrated_from": "LEGACY_RESEARCHER_DB[論文][20]",
+    "secondary_streams": [],
+    "stream_keywords": [
+      "CVP"
+    ],
+    "stream_basis": "title keywords"
+  },
+  {
+    "id": "PUB2009_001",
+    "category": "Conference Material",
+    "title": "Theory of Force Accounting Applied to Detecting Earnings Management",
+    "authors": [],
+    "year": 2009,
+    "published_date": "2009-03",
+    "journal": "",
+    "volume": "",
+    "issue": "",
+    "pages": "",
+    "language": "en",
+    "peer_reviewed": false,
+    "doi": "",
+    "url": "",
+    "abstract": "",
+    "keywords": [],
+    "research_stream": "RS1",
+    "funding": [],
+    "open_access": false,
+    "source": "Theory of Force Accounting Applied to Detecting Earnings Management　2009/03　研究論文（その他学術会議資料等）",
+    "category_basis": "節見出し「論文」",
+    "authors_missing": true,
+    "peer_review_status": "unknown",
+    "type_tags": [
+      "研究論文（その他学術会議資料等）"
+    ],
+    "migrated_from": "LEGACY_RESEARCHER_DB[論文][21]",
+    "secondary_streams": [],
+    "stream_keywords": [
+      "Earnings Management"
+    ],
+    "stream_basis": "title keywords"
+  },
+  {
+    "id": "PUB2008_001",
+    "category": "Conference Material",
+    "title": "Analysis on Earnings Management Using Real Option Approach",
+    "authors": [],
+    "year": 2008,
+    "published_date": "2008-05",
+    "journal": "",
+    "volume": "",
+    "issue": "",
+    "pages": "",
+    "language": "en",
+    "peer_reviewed": false,
+    "doi": "",
+    "url": "",
+    "abstract": "",
+    "keywords": [],
+    "research_stream": "RS1",
+    "funding": [],
+    "open_access": false,
+    "source": "Analysis on Earnings Management Using Real Option Approach　2008/05　原著論文　研究論文（その他学術会議資料等）",
+    "category_basis": "節見出し「論文」",
+    "authors_missing": true,
+    "peer_review_status": "unknown",
+    "type_tags": [
+      "原著論文",
+      "研究論文（その他学術会議資料等）"
+    ],
+    "migrated_from": "LEGACY_RESEARCHER_DB[論文][22]",
+    "secondary_streams": [
+      "RS4"
+    ],
+    "stream_keywords": [
+      "Earnings Management",
+      "Real Option"
+    ],
+    "stream_basis": "title keywords"
+  },
+  {
+    "id": "PUB2007_001",
+    "category": "Journal Article",
+    "title": "自治体病院における管理者の選任と採算性",
+    "authors": [],
+    "year": 2007,
+    "published_date": "2007-11",
+    "journal": "社会関連会計研究",
+    "volume": "19",
+    "issue": "",
+    "pages": "23-37",
+    "language": "ja",
+    "peer_reviewed": true,
+    "doi": "",
+    "url": "",
+    "abstract": "",
+    "keywords": [],
+    "research_stream": "RS2",
+    "funding": [],
+    "open_access": false,
+    "source": "「自治体病院における管理者の選任と採算性」　『社会関連会計研究』　19巻　23-37頁　2007/11　査読有　原著論文　研究論文（学術雑誌）",
+    "category_basis": "節見出し「論文」",
+    "authors_missing": true,
+    "peer_review_status": "査読有",
+    "type_tags": [
+      "原著論文",
+      "研究論文（学術雑誌）"
+    ],
+    "migrated_from": "LEGACY_RESEARCHER_DB[論文][23]",
+    "secondary_streams": [],
+    "stream_keywords": [
+      "自治体病院"
+    ],
+    "stream_basis": "title keywords"
+  },
+  {
+    "id": "PUB2007_002",
+    "category": "University Bulletin",
+    "title": "自治体病院の採算性評価式--LIMによる社会的コストの推定",
+    "authors": [
+      "佐藤清和"
+    ],
+    "year": 2007,
+    "published_date": "2007-07",
+    "journal": "金沢大学経済論集",
+    "volume": "42",
+    "issue": "42",
+    "pages": "63",
+    "language": "ja",
+    "peer_reviewed": false,
+    "doi": "",
+    "url": "",
+    "abstract": "",
+    "keywords": [],
+    "research_stream": "RS2",
+    "funding": [],
+    "open_access": false,
+    "source": "自治体病院の採算性評価式--LIMによる社会的コストの推定　佐藤 清和　金沢大学経済論集　42巻　42号　63頁　2007/07　査読無　原著論文　研究論文（大学・研究所等紀要）",
+    "category_basis": "節見出し「論文」",
+    "peer_review_status": "査読無",
+    "type_tags": [
+      "原著論文",
+      "研究論文（大学・研究所等紀要）"
+    ],
+    "migrated_from": "LEGACY_RESEARCHER_DB[論文][24]",
+    "secondary_streams": [],
+    "stream_keywords": [
+      "自治体病院"
+    ],
+    "stream_basis": "title keywords"
+  },
+  {
+    "id": "PUB2005_001",
+    "category": "University Bulletin",
+    "title": "自治体病院における経営状況の分析--地方公営企業法の全部適用と経営状況との関連性",
+    "authors": [
+      "佐藤清和"
+    ],
+    "year": 2005,
+    "published_date": "2005-03",
+    "journal": "青森公立大学経営経済学研究",
+    "volume": "10",
+    "issue": "2",
+    "pages": "75",
+    "language": "ja",
+    "peer_reviewed": false,
+    "doi": "",
+    "url": "",
+    "abstract": "",
+    "keywords": [],
+    "research_stream": "RS2",
+    "funding": [],
+    "open_access": false,
+    "source": "自治体病院における経営状況の分析--地方公営企業法の全部適用と経営状況との関連性　佐藤 清和　青森公立大学経営経済学研究　10巻　2号　75頁　2005/03　査読無　原著論文　研究論文（大学・研究所等紀要）",
+    "category_basis": "節見出し「論文」",
+    "peer_review_status": "査読無",
+    "type_tags": [
+      "原著論文",
+      "研究論文（大学・研究所等紀要）"
+    ],
+    "migrated_from": "LEGACY_RESEARCHER_DB[論文][25]",
+    "secondary_streams": [],
+    "stream_keywords": [
+      "自治体病院"
+    ],
+    "stream_basis": "title keywords"
+  },
+  {
+    "id": "PUB2004_002",
+    "category": "Journal Article",
+    "title": "非営利情報に基づく裁量的利益調整行動の分析",
+    "authors": [],
+    "year": 2004,
+    "published_date": "2004-11",
+    "journal": "社会関連会計研究",
+    "volume": "15",
+    "issue": "",
+    "pages": "69-80",
+    "language": "ja",
+    "peer_reviewed": false,
+    "doi": "",
+    "url": "",
+    "abstract": "",
+    "keywords": [],
+    "research_stream": "RS2",
+    "funding": [],
+    "open_access": false,
+    "source": "「非営利情報に基づく裁量的利益調整行動の分析」　『社会関連会計研究』　15巻　69-80頁　2004/11　原著論文　研究論文（学術雑誌）",
+    "category_basis": "節見出し「論文」",
+    "authors_missing": true,
+    "peer_review_status": "unknown",
+    "type_tags": [
+      "原著論文",
+      "研究論文（学術雑誌）"
+    ],
+    "migrated_from": "LEGACY_RESEARCHER_DB[論文][26]",
+    "secondary_streams": [
+      "RS1"
+    ],
+    "stream_keywords": [
+      "非営利",
+      "利益調整"
+    ],
+    "stream_basis": "title keywords"
+  },
+  {
+    "id": "PUB2004_001",
+    "category": "Journal Article",
+    "title": "キャッシュ・フロー分岐点による利益調整行動の分析",
+    "authors": [
+      "佐藤清和"
+    ],
+    "year": 2004,
+    "published_date": "2004-10",
+    "journal": "會計",
+    "volume": "166",
+    "issue": "4",
+    "pages": "507",
+    "language": "ja",
+    "peer_reviewed": false,
+    "doi": "",
+    "url": "",
+    "abstract": "",
+    "keywords": [],
+    "research_stream": "RS1",
+    "funding": [],
+    "open_access": false,
+    "source": "キャッシュ・フロー分岐点による利益調整行動の分析　佐藤 清和　會計　166巻　4号　507頁　2004/10　査読無　原著論文",
+    "category_basis": "節見出し「論文」",
+    "peer_review_status": "査読無",
+    "type_tags": [
+      "原著論文"
+    ],
+    "migrated_from": "LEGACY_RESEARCHER_DB[論文][27]",
+    "secondary_streams": [],
+    "stream_keywords": [
+      "利益調整"
+    ],
+    "stream_basis": "title keywords"
+  },
+  {
+    "id": "PUB2003_001",
+    "category": "University Bulletin",
+    "title": "Accrual-Based Risk Reduction - An Indicator to Identify Managers' Discretion Using a Break-Even Point of Cash Flows",
+    "authors": [
+      "Sato, K."
+    ],
+    "year": 2003,
+    "published_date": "2003-09-30",
+    "journal": "青森公立大学経営経済学研究",
+    "volume": "9",
+    "issue": "1",
+    "pages": "51",
+    "language": "en",
+    "peer_reviewed": false,
+    "doi": "",
+    "url": "",
+    "abstract": "",
+    "keywords": [],
+    "research_stream": "RS0",
+    "funding": [],
+    "open_access": false,
+    "source": "Accrual-Based Risk Reduction - An Indicator to Identify Managers' Discretion Using a Break-Even Point of Cash Flows　佐藤 清和　青森公立大学経営経済学研究 = Aomori Public College Journal of Management & Economics　9巻　1号　51頁　2003/09/30　査読無　研究論文（大学・研究所等紀要）",
+    "category_basis": "節見出し「論文」",
+    "peer_review_status": "査読無",
+    "type_tags": [
+      "研究論文（大学・研究所等紀要）"
+    ],
+    "migrated_from": "LEGACY_RESEARCHER_DB[論文][28]",
+    "secondary_streams": [],
+    "stream_keywords": [],
+    "stream_basis": "fallback"
+  },
+  {
+    "id": "PUB2002_001",
+    "category": "University Bulletin",
+    "title": "裁量的会計発生高の「意味」と測定方法--キャッシュ・フロー分岐点に基づく裁量性の識別基準",
+    "authors": [
+      "佐藤清和"
+    ],
+    "year": 2002,
+    "published_date": "2002-02",
+    "journal": "研究年報経済学",
+    "volume": "63",
+    "issue": "4",
+    "pages": "569",
+    "language": "ja",
+    "peer_reviewed": false,
+    "doi": "",
+    "url": "",
+    "abstract": "",
+    "keywords": [],
+    "research_stream": "RS1",
+    "funding": [],
+    "open_access": false,
+    "source": "裁量的会計発生高の「意味」と測定方法--キャッシュ・フロー分岐点に基づく裁量性の識別基準　佐藤 清和　研究年報経済学　63巻　4号　569頁　2002/02　査読無　原著論文",
+    "category_basis": "節見出し「論文」",
+    "peer_review_status": "査読無",
+    "type_tags": [
+      "原著論文"
+    ],
+    "migrated_from": "LEGACY_RESEARCHER_DB[論文][29]",
+    "secondary_streams": [],
+    "stream_keywords": [
+      "裁量的会計発生高"
+    ],
+    "stream_basis": "title keywords"
+  },
+  {
+    "id": "PUB1999_002",
+    "category": "University Bulletin",
+    "title": "非営利組織体の運営成果の測定法",
+    "authors": [
+      "宮城好郎",
+      "佐藤清和"
+    ],
+    "year": 1999,
+    "published_date": "1999-09",
+    "journal": "岩手県立大学社会福祉学部紀要",
+    "volume": "2",
+    "issue": "1",
+    "pages": "11",
+    "language": "ja",
+    "peer_reviewed": false,
+    "doi": "",
+    "url": "",
+    "abstract": "",
+    "keywords": [],
+    "research_stream": "RS2",
+    "funding": [],
+    "open_access": false,
+    "source": "非営利組織体の運営成果の測定法　宮城 好郎,佐藤 清和　岩手県立大学社会福祉学部紀要　2巻　1号　11頁　1999/09　査読無　原著論文　研究論文（大学・研究所等紀要）",
+    "category_basis": "節見出し「論文」",
+    "peer_review_status": "査読無",
+    "type_tags": [
+      "原著論文",
+      "研究論文（大学・研究所等紀要）"
+    ],
+    "migrated_from": "LEGACY_RESEARCHER_DB[論文][30]",
+    "secondary_streams": [],
+    "stream_keywords": [
+      "非営利"
+    ],
+    "stream_basis": "title keywords"
+  },
+  {
+    "id": "PUB1999_001",
+    "category": "University Bulletin",
+    "title": "オプション価格式のCVP分析への応用--損益分岐点を権利行使価格とする業績予測モデル",
+    "authors": [
+      "佐藤清和"
+    ],
+    "year": 1999,
+    "published_date": "1999-03",
+    "journal": "青森公立大学経営経済学研究",
+    "volume": "4",
+    "issue": "2",
+    "pages": "42",
+    "language": "ja",
+    "peer_reviewed": false,
+    "doi": "",
+    "url": "",
+    "abstract": "",
+    "keywords": [],
+    "research_stream": "RS3",
+    "funding": [],
+    "open_access": false,
+    "source": "オプション価格式のCVP分析への応用--損益分岐点を権利行使価格とする業績予測モデル　佐藤 清和　青森公立大学経営経済学研究　4巻　2号　42頁　1999/03　査読無　研究論文（大学・研究所等紀要）",
+    "category_basis": "節見出し「論文」",
+    "peer_review_status": "査読無",
+    "type_tags": [
+      "研究論文（大学・研究所等紀要）"
+    ],
+    "migrated_from": "LEGACY_RESEARCHER_DB[論文][31]",
+    "secondary_streams": [],
+    "stream_keywords": [
+      "CVP"
+    ],
+    "stream_basis": "title keywords"
+  }
+]

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>佐藤 清和 Research Column</title>
+    <link>https://kiyokazusato.github.io/blog/</link>
+    <description>佐藤 清和（Kiyokazu Sato）による学術コラム</description>
+    <language>ja</language>
+    <atom:link href="https://kiyokazusato.github.io/blog/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>投資ラグとキャパシティ制約は資本予算をどう変えるか</title>
+      <link>https://kiyokazusato.github.io/blog/time-to-build-capacity.html</link>
+      <guid>https://kiyokazusato.github.io/blog/time-to-build-capacity.html</guid>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 +0900</pubDate>
+      <description>建設期間と生産能力の上限という二つの現実的な制約が、正味現在価値法にもとづく標準的な投資評価にどのような修正を迫るのかを解説する。</description>
+    </item>
+    <item>
+      <title>人的資本投資はなぜ財務諸表に映らないのか</title>
+      <link>https://kiyokazusato.github.io/blog/human-capital-accounting.html</link>
+      <guid>https://kiyokazusato.github.io/blog/human-capital-accounting.html</guid>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 +0900</pubDate>
+      <description>教育訓練などの人的資本投資が会計上費用として処理される理由と、それが投資意思決定と管理会計に与える含意を整理する。</description>
+    </item>
+  </channel>
+</rss>
