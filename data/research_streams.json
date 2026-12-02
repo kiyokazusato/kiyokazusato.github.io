@@ -69,6 +69,10 @@
         "PRES2011_001",
         "PRES2010_001"
       ],
+      "GRANTS": [
+        "GRANT2015_001",
+        "GRANT2012_001"
+      ],
       "PUBLICATIONS": [
         "PUB2014_001",
         "PUB2013_001",
@@ -76,10 +80,6 @@
         "PUB2011_001",
         "PUB2010_001",
         "PUB1999_001"
-      ],
-      "GRANTS": [
-        "GRANT2015_001",
-        "GRANT2012_001"
       ]
     },
     "related_records": {},
@@ -103,6 +103,10 @@
       ]
     },
     "related_records": {
+      "RESEARCH_PROGRAMS": [
+        "PROJ2026_006",
+        "PROJ2026_005"
+      ],
       "CONFERENCE_PAPERS": [
         "CONF2016_001",
         "CONF2015_001",
@@ -121,18 +125,14 @@
         "PRES2015_002",
         "PRES2014_001"
       ],
-      "PUBLICATIONS": [
-        "PUB2024_001",
-        "PUB2008_001"
-      ],
-      "RESEARCH_PROGRAMS": [
-        "PROJ2026_006",
-        "PROJ2026_005"
-      ],
       "GRANTS": [
         "GRANT2025_001",
         "GRANT2022_001",
         "GRANT2015_001"
+      ],
+      "PUBLICATIONS": [
+        "PUB2024_001",
+        "PUB2008_001"
       ]
     },
     "evolution_order": 4,
@@ -147,6 +147,9 @@
     "description": "残余利益モデル（RIM）による株式価値評価を、リアルオプション法と統合して拡張する。",
     "period_source": "computed from linked records",
     "records": {
+      "RESEARCH_PROGRAMS": [
+        "PROJ2026_005"
+      ],
       "CONFERENCE_PAPERS": [
         "CONF2019_001",
         "CONF2016_001",
@@ -165,9 +168,6 @@
       "PUBLICATIONS": [
         "PUB2022_001",
         "PUB2016_001"
-      ],
-      "RESEARCH_PROGRAMS": [
-        "PROJ2026_005"
       ]
     },
     "related_records": {
@@ -179,13 +179,13 @@
         "PRES2017_002",
         "PRES2012_002"
       ],
-      "PUBLICATIONS": [
-        "PUB2021_001",
-        "PUB2013_001"
-      ],
       "GRANTS": [
         "GRANT2025_001",
         "GRANT2015_001"
+      ],
+      "PUBLICATIONS": [
+        "PUB2021_001",
+        "PUB2013_001"
       ]
     },
     "evolution_order": 5,
@@ -228,18 +228,18 @@
     "description": "人的資本投資の業績評価と企業価値評価に、リアルオプション法を応用する。",
     "period_source": "computed from linked records",
     "records": {
+      "RESEARCH_PROGRAMS": [
+        "PROJ2026_001"
+      ],
       "PRESENTATIONS": [
         "PRES2024_002",
         "PRES2024_001"
       ],
-      "PUBLICATIONS": [
-        "PUB2024_001"
-      ],
-      "RESEARCH_PROGRAMS": [
-        "PROJ2026_001"
-      ],
       "GRANTS": [
         "GRANT2025_001"
+      ],
+      "PUBLICATIONS": [
+        "PUB2024_001"
       ]
     },
     "related_records": {},
@@ -357,6 +357,14 @@
     "description": "上記の研究ストリームに分類されない研究。",
     "period_source": "computed from linked records",
     "records": {
+      "RESEARCH_PROGRAMS": [
+        "PROJ2026_002",
+        "PROJ2026_004",
+        "PROJ2026_003"
+      ],
+      "WORKING_PAPERS": [
+        "WP2026_001"
+      ],
       "CONFERENCE_PAPERS": [
         "CONF2020_001"
       ],
@@ -372,14 +380,6 @@
       ],
       "PUBLICATIONS": [
         "PUB2003_001"
-      ],
-      "RESEARCH_PROGRAMS": [
-        "PROJ2026_002",
-        "PROJ2026_004",
-        "PROJ2026_003"
-      ],
-      "WORKING_PAPERS": [
-        "WP2026_001"
       ]
     },
     "related_records": {},

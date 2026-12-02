@@ -236,14 +236,14 @@
 | --- | --- | --- | --- | --- | --- |
 | RS1 | Earnings Management（利益調整） | 2002–2009 | computed from linked records | PUB2009_001, PUB2008_001, PUB2004_001, PUB2002_001 | PUB2004_002 |
 | RS2 | Nonprofit Accounting（非営利組織会計） | 1999–2007 | computed from linked records | PRES2007_001, PRES2006_001, PUB2007_001, PUB2007_002, PUB2005_001, PUB2004_002, PUB1999_002 | — |
-| RS3 | CVP Analysis（CVP分析） | 1999–2018 | computed from linked records | CONF2015_001, CONF2013_001, PRES2015_001, PRES2013_001, PRES2012_001, PRES2012_002, PRES2011_001, PRES2010_001, PUB2014_001, PUB2013_001, PUB2012_001, PUB2011_001, PUB2010_001, PUB1999_001, GRANT2015_001, GRANT2012_001 | — |
-| RS4 | Real Options（リアルオプション） | 2008–2027 | computed from linked records | PRES2016_001, PUB2013_002 | CONF2016_001, CONF2015_001, CONF2015_002, CONF2014_001, PRES2024_002, PRES2024_001, PRES2021_002, PRES2019_005, PRES2017_001, PRES2015_001, PRES2015_003, PRES2014_002, PRES2015_002, PRES2014_001, PUB2024_001, PUB2008_001, PROJ2026_006, PROJ2026_005, GRANT2025_001, GRANT2022_001, GRANT2015_001 |
-| RS5 | Residual Income Valuation（残余利益モデルによる企業価値評価） | 2012–2027 | computed from linked records | CONF2019_001, CONF2016_001, CONF2015_002, CONF2014_001, CONF2014_002, PRES2019_006, PRES2015_003, PRES2014_002, PRES2015_002, PRES2014_001, PRES2014_003, PUB2022_001, PUB2016_001, PROJ2026_005 | CONF2013_001, PRES2019_005, PRES2017_002, PRES2012_002, PUB2021_001, PUB2013_001, GRANT2025_001, GRANT2015_001 |
+| RS3 | CVP Analysis（CVP分析） | 1999–2018 | computed from linked records | CONF2015_001, CONF2013_001, PRES2015_001, PRES2013_001, PRES2012_001, PRES2012_002, PRES2011_001, PRES2010_001, GRANT2015_001, GRANT2012_001, PUB2014_001, PUB2013_001, PUB2012_001, PUB2011_001, PUB2010_001, PUB1999_001 | — |
+| RS4 | Real Options（リアルオプション） | 2008–2027 | computed from linked records | PRES2016_001, PUB2013_002 | PROJ2026_006, PROJ2026_005, CONF2016_001, CONF2015_001, CONF2015_002, CONF2014_001, PRES2024_002, PRES2024_001, PRES2021_002, PRES2019_005, PRES2017_001, PRES2015_001, PRES2015_003, PRES2014_002, PRES2015_002, PRES2014_001, GRANT2025_001, GRANT2022_001, GRANT2015_001, PUB2024_001, PUB2008_001 |
+| RS5 | Residual Income Valuation（残余利益モデルによる企業価値評価） | 2012–2027 | computed from linked records | PROJ2026_005, CONF2019_001, CONF2016_001, CONF2015_002, CONF2014_001, CONF2014_002, PRES2019_006, PRES2015_003, PRES2014_002, PRES2015_002, PRES2014_001, PRES2014_003, PUB2022_001, PUB2016_001 | CONF2013_001, PRES2019_005, PRES2017_002, PRES2012_002, GRANT2025_001, GRANT2015_001, PUB2021_001, PUB2013_001 |
 | RS6 | Accounting Dynamics（会計ダイナミクス） | 2017–2023 | computed from linked records | PRES2022_001, PRES2021_002, PRES2021_001, PRES2019_005, PRES2019_001, PRES2017_002, PRES2017_001, PUB2023_001, PUB2021_001, PUB2019_001 | — |
-| RS7 | Human Capital Investment（人的資本投資） | 2024–2027 | computed from linked records | PRES2024_002, PRES2024_001, PUB2024_001, PROJ2026_001, GRANT2025_001 | — |
+| RS7 | Human Capital Investment（人的資本投資） | 2024–2027 | computed from linked records | PROJ2026_001, PRES2024_002, PRES2024_001, GRANT2025_001, PUB2024_001 | — |
 | RS8 | Institutional Investor Engagement（機関投資家エンゲージメント） | 2022–2024 | computed from linked records | PROJ2026_006, GRANT2022_001 | — |
 | RS9 | Capacity Constraints（キャパシティ制約） | — | 関連レコードなし | — | — |
-| RS0 | General Accounting Research（その他の研究） | 2003–2026 | computed from linked records | CONF2020_001, PRES2020_001, PRES2020_002, PRES2019_003, PRES2019_004, PRES2019_002, PRES2018_002, PRES2018_001, PRES2013_002, PUB2003_001, PROJ2026_002, PROJ2026_004, PROJ2026_003, WP2026_001 | — |
+| RS0 | General Accounting Research（その他の研究） | 2003–2026 | computed from linked records | PROJ2026_002, PROJ2026_004, PROJ2026_003, WP2026_001, CONF2020_001, PRES2020_001, PRES2020_002, PRES2019_003, PRES2019_004, PRES2019_002, PRES2018_002, PRES2018_001, PRES2013_002, PUB2003_001 | — |
 
 旧表示構造の対応付け:
 
@@ -366,6 +366,12 @@ URL・DOI・PDF のいずれもない論文系レコード:
 - `LEGACY_RESEARCHER_DB[科研費][1]`: GRANTS[1] と同一タイトルのため統合（補完した項目: category, source, category_basis）。
 - `LEGACY_RESEARCHER_DB[科研費][2]`: GRANTS[2] と同一タイトルのため統合（補完した項目: category, source, category_basis）。
 - `LEGACY_RESEARCHER_DB[科研費][3]`: GRANTS[3] と同一タイトルのため統合（補完した項目: category, source, category_basis）。
+- `LEGACY_PROJECTS[0]`: タイトルに研究ストリームのキーワードがないため RS0（General Accounting Research）に分類。
+- `LEGACY_PROJECTS[2]`: タイトルに研究ストリームのキーワードがないため RS0（General Accounting Research）に分類。
+- `LEGACY_PROJECTS[3]`: タイトルに研究ストリームのキーワードがないため RS0（General Accounting Research）に分類。
+- `LEGACY_RESEARCHER_DB[研究課題][0]`: 複数ストリームに該当（RS8, RS4）。主分類 RS8、副分類 RS4。
+- `LEGACY_RESEARCHER_DB[研究課題][1]`: 複数ストリームに該当（RS5, RS4）。主分類 RS5、副分類 RS4。
+- `LEGACY_PAPERS[0]`: タイトルに研究ストリームのキーワードがないため RS0（General Accounting Research）に分類。
 - `LEGACY_RESEARCHER_DB[論文][5]`: タイトルに研究ストリームのキーワードがないため RS0（General Accounting Research）に分類。
 - `LEGACY_RESEARCHER_DB[論文][8]`: 複数ストリームに該当（RS5, RS4）。主分類 RS5、副分類 RS4。
 - `LEGACY_RESEARCHER_DB[論文][10]`: 複数ストリームに該当（RS3, RS4）。主分類 RS3、副分類 RS4。
@@ -392,21 +398,15 @@ URL・DOI・PDF のいずれもない論文系レコード:
 - `LEGACY_RESEARCHER_DB[講演・口頭発表等][22]`: 複数ストリームに該当（RS5, RS4）。主分類 RS5、副分類 RS4。
 - `LEGACY_RESEARCHER_DB[講演・口頭発表等][24]`: タイトルに研究ストリームのキーワードがないため RS0（General Accounting Research）に分類。
 - `LEGACY_RESEARCHER_DB[講演・口頭発表等][27]`: 複数ストリームに該当（RS3, RS5）。主分類 RS3、副分類 RS5。
+- `GRANTS[0]`: 複数ストリームに該当（RS7, RS5, RS4）。主分類 RS7、副分類 RS5, RS4。
+- `GRANTS[1]`: 複数ストリームに該当（RS8, RS4）。主分類 RS8、副分類 RS4。
+- `GRANTS[2]`: 複数ストリームに該当（RS3, RS4, RS5）。主分類 RS3、副分類 RS4, RS5。
 - `LEGACY_RESEARCHER_DB[論文][1]`: 複数ストリームに該当（RS7, RS4）。主分類 RS7、副分類 RS4。
 - `LEGACY_RESEARCHER_DB[論文][4]`: 複数ストリームに該当（RS6, RS5）。主分類 RS6、副分類 RS5。
 - `LEGACY_RESEARCHER_DB[論文][17]`: 複数ストリームに該当（RS3, RS5）。主分類 RS3、副分類 RS5。
 - `LEGACY_RESEARCHER_DB[論文][22]`: 複数ストリームに該当（RS1, RS4）。主分類 RS1、副分類 RS4。
 - `LEGACY_RESEARCHER_DB[論文][26]`: 複数ストリームに該当（RS2, RS1）。主分類 RS2、副分類 RS1。
 - `LEGACY_RESEARCHER_DB[論文][28]`: タイトルに研究ストリームのキーワードがないため RS0（General Accounting Research）に分類。
-- `LEGACY_PROJECTS[0]`: タイトルに研究ストリームのキーワードがないため RS0（General Accounting Research）に分類。
-- `LEGACY_PROJECTS[2]`: タイトルに研究ストリームのキーワードがないため RS0（General Accounting Research）に分類。
-- `LEGACY_PROJECTS[3]`: タイトルに研究ストリームのキーワードがないため RS0（General Accounting Research）に分類。
-- `LEGACY_RESEARCHER_DB[研究課題][0]`: 複数ストリームに該当（RS8, RS4）。主分類 RS8、副分類 RS4。
-- `LEGACY_RESEARCHER_DB[研究課題][1]`: 複数ストリームに該当（RS5, RS4）。主分類 RS5、副分類 RS4。
-- `GRANTS[0]`: 複数ストリームに該当（RS7, RS5, RS4）。主分類 RS7、副分類 RS5, RS4。
-- `GRANTS[1]`: 複数ストリームに該当（RS8, RS4）。主分類 RS8、副分類 RS4。
-- `GRANTS[2]`: 複数ストリームに該当（RS3, RS4, RS5）。主分類 RS3、副分類 RS4, RS5。
-- `LEGACY_PAPERS[0]`: タイトルに研究ストリームのキーワードがないため RS0（General Accounting Research）に分類。
 
 ## Link Check
 

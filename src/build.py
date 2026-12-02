@@ -67,6 +67,7 @@ def head(title, desc, path, lds=(), og_type='website', robots='index, follow'):
   <meta name="description" content="{E(desc)}">
   <meta name="author" content="{NAME}（{NAME_EN}）">
   <meta name="robots" content="{robots}">
+  <meta name="google-site-verification" content="JE9LcCgO0HDv1C4Ue33xQShNCeOCR3ClZF7HazIJD5Q">
   <link rel="canonical" href="{url}">
   <meta name="theme-color" content="#FFFFFF">
   <meta property="og:type" content="{og_type}">
