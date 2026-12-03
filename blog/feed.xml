@@ -7,6 +7,20 @@
     <language>ja</language>
     <atom:link href="https://kiyokazusato.github.io/blog/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>NPVが負でも投資機会に価値はあるか：二項モデルで測る「待つことの価値」</title>
+      <link>https://kiyokazusato.github.io/blog/column-01-value-of-waiting.html</link>
+      <guid>https://kiyokazusato.github.io/blog/column-01-value-of-waiting.html</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0900</pubDate>
+      <description>投資を先送りできるとき、投資機会は一種のオプションとなる。NPVが負の設備投資案件を例に、二項モデルで待機オプションの価値を一歩ずつ計算する。</description>
+    </item>
+    <item>
+      <title>湊精工の技能研修：パイロットから始めるか、全社で一斉に行うか</title>
+      <link>https://kiyokazusato.github.io/blog/case-01-pilot-training.html</link>
+      <guid>https://kiyokazusato.github.io/blog/case-01-pilot-training.html</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0900</pubDate>
+      <description>顧客の自動化要求に備え、工場長は3億円の技能研修を検討する。NPVは負、研修費は即時費用処理、技能者は離職しうる。パイロット研修という選択肢をめぐる架空のケース。</description>
+    </item>
+    <item>
       <title>投資ラグとキャパシティ制約は資本予算をどう変えるか</title>
       <link>https://kiyokazusato.github.io/blog/time-to-build-capacity.html</link>
       <guid>https://kiyokazusato.github.io/blog/time-to-build-capacity.html</guid>

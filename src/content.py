@@ -135,7 +135,29 @@ STATUS_STAGE = {'idea': 0, 'theory': 1, 'wp': 2, 'review': 3, 'rr': 3, 'accepted
 
 
 # 研究ノート（Research Notes）。本文は src/posts/<slug>.html に置きます。
+# 週次連載（Research Notes 内のシリーズ）。POSTS の各項目に 'series' と 'no'（回数）を付けると連載として表示される。
+SERIES = {
+    'column': {'name': '学術コラム', 'en': 'Academic Column',
+               'lead': '財務会計・管理会計・ファイナンスの理論を、具体的な数値例とともに研究者・実務家に向けて解説する週次コラム。'},
+    'case': {'name': 'ナラティブケース', 'en': 'Narrative Case',
+             'lead': '架空の企業や人物の意思決定の物語をとおして、研究の問いと理論の使いどころを考える週次ケース。各回末に討議用の設問を付す。'},
+}
+
 POSTS = [
+    {'slug': 'column-01-value-of-waiting', 'date': '2026-12-04', 'series': 'column', 'no': 1,
+     'title': 'NPVが負でも投資機会に価値はあるか：二項モデルで測る「待つことの価値」',
+     'desc': '投資を先送りできるとき、投資機会は一種のオプションとなる。NPVが負の設備投資案件を例に、二項モデルで待機オプションの価値を一歩ずつ計算する。',
+     'tags': ['リアルオプション', '資本予算', '二項モデル'],
+     'takeaway_en': 'A negative NPV does not mean an investment should never be made; it means it should not be made now. The right to wait has value.',
+     'takeaway': 'NPVが負であることは「投資すべきでない」ではなく「今は投資すべきでない」ことを意味する。待つ権利には価値がある。',
+     'streams': ['RS4']},
+    {'slug': 'case-01-pilot-training', 'date': '2026-12-04', 'series': 'case', 'no': 1,
+     'title': '湊精工の技能研修：パイロットから始めるか、全社で一斉に行うか',
+     'desc': '顧客の自動化要求に備え、工場長は3億円の技能研修を検討する。NPVは負、研修費は即時費用処理、技能者は離職しうる。パイロット研修という選択肢をめぐる架空のケース。',
+     'tags': ['人的資本投資', 'リアルオプション', '業績評価'],
+     'takeaway_en': 'A pilot program is valuable not for its own returns but for the right it buys: the right to scale up, or to stop, once uncertainty is resolved.',
+     'takeaway': 'パイロット研修の価値は、それ自体の収益ではなく、不確実性が解消した後に「拡大するか、止めるか」を選べる権利にある。',
+     'streams': ['RS7', 'RS4']},
     {'slug': 'time-to-build-capacity', 'date': '2026-12-02',
      'title': '投資ラグとキャパシティ制約は資本予算をどう変えるか',
      'desc': '建設期間と生産能力の上限という二つの現実的な制約が、正味現在価値法にもとづく標準的な投資評価にどのような修正を迫るのかを解説する。',

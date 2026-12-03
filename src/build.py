@@ -11,7 +11,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import re
 
 import migrate
-from content import POSTS, RESEARCH_QUESTIONS, RESEARCH_STATEMENT, SITE, STAGES, STATUS_LABEL, STATUS_STAGE, STREAM_EVOLUTION
+from content import POSTS, SERIES, RESEARCH_QUESTIONS, RESEARCH_STATEMENT, SITE, STAGES, STATUS_LABEL, STATUS_STAGE, STREAM_EVOLUTION
 
 DATA = migrate.run(write=True)
 PROFILE = DATA['profile']
@@ -1213,15 +1213,82 @@ def related_html(p):
     return f'<section class="related-streams" aria-label="Related Research Streams"><p class="kt-h">Related Research Streams</p><ul>{li}</ul></section>'
 
 
+def series_label(p):
+    sr = SERIES.get(p.get('series'))
+    if not sr:
+        return ''
+    return f'<p class="series-label"><a href="/blog/{p["series"]}/">{E(sr["name"])}</a> 第{p["no"]}回</p>'
+
+
+def series_eyebrow(p):
+    sr = SERIES.get(p.get('series'))
+    if not sr:
+        return 'Research Notes · '
+    return f'{sr["en"]} No.{p["no"]} · 連載「{E(sr["name"])}」第{p["no"]}回 · '
+
+
+def series_overview():
+    cards = []
+    for key, sr in SERIES.items():
+        ps = sorted([p for p in POSTS if p.get('series') == key], key=lambda p: p['no'])
+        latest = f'<p class="series-latest">最新：<a href="/blog/{ps[-1]["slug"]}.html">第{ps[-1]["no"]}回　{E(ps[-1]["title"])}</a></p>' if ps else ''
+        cards.append(f'''      <div class="series-card">
+        <p class="kt-h">Weekly Series · {sr["en"]}</p>
+        <h2><a href="/blog/{key}/">{E(sr["name"])}</a></h2>
+        <p>{E(sr["lead"])}</p>
+        {latest}
+        <p class="series-count">全{len(ps)}回　<a class="text-link" href="/blog/{key}/">連載一覧</a></p>
+      </div>''')
+    return '    <section class="series-grid" aria-label="連載">\n' + '\n'.join(cards) + '\n    </section>'
+
+
+def series_nav(p, posts):
+    key = p.get('series')
+    if key not in SERIES:
+        return ''
+    ps = sorted([x for x in posts if x.get('series') == key], key=lambda x: x['no'])
+    i = ps.index(p)
+    prev = f'<a class="sn-prev" href="/blog/{ps[i-1]["slug"]}.html"><span>前の回（第{ps[i-1]["no"]}回）</span>{E(ps[i-1]["title"])}</a>' if i > 0 else '<span></span>'
+    nxt = f'<a class="sn-next" href="/blog/{ps[i+1]["slug"]}.html"><span>次の回（第{ps[i+1]["no"]}回）</span>{E(ps[i+1]["title"])}</a>' if i + 1 < len(ps) else '<span class="sn-next sn-soon"><span>次の回</span>来週掲載予定</span>'
+    return f'<nav class="series-nav" aria-label="連載ナビゲーション"><p class="kt-h">連載「{E(SERIES[key]["name"])}」</p><div>{prev}{nxt}</div><p class="sn-all"><a class="text-link" href="/blog/{key}/">連載一覧</a></p></nav>'
+
+
+def build_series_pages(posts):
+    for key, sr in SERIES.items():
+        ps = sorted([p for p in posts if p.get('series') == key], key=lambda p: p['no'], reverse=True)
+        items = ''.join(f'''      <li class="post-item">
+        <time datetime="{p['date']}">{ja_date(p['date'])}</time>
+        <div>
+          <p class="series-label">第{p["no"]}回</p><h2><a href="/blog/{p['slug']}.html">{E(p['title'])}</a></h2>
+          <p>{E(p['desc'])}</p>
+          <ul class="post-tags">{''.join(f'<li>{E(t)}</li>' for t in p['tags'])}</ul>
+        </div>
+      </li>
+''' for p in ps)
+        path = f'/blog/{key}/'
+        ld = {"@context": "https://schema.org", "@type": "CreativeWorkSeries", "name": sr['name'], "alternateName": sr['en'], "url": BASE + path,
+              "inLanguage": "ja", "author": AUTHOR_REF, "description": sr['lead']}
+        body = head(f"{sr['name']}（連載）", sr['lead'], path, [ld, crumbs_ld([('Home', '/'), ('Research Notes', '/blog/'), (sr['name'], path)])]) + header('blog') + page_header(
+            f"Weekly Series · {sr['en']}", E(sr['name']), E(sr['lead']) + '　毎週更新。', [('Home', '/'), ('Research Notes', '/blog/'), (E(sr['name']), path)]) + f'''<main id="main">
+  <div class="container" style="padding:3rem 1.5rem 4rem">
+    <ul class="post-list">
+{items}    </ul>
+    <p style="margin-top:2rem"><a class="text-link" href="/blog/">研究ノート一覧へ</a></p>
+  </div>
+</main>
+''' + footer()
+        page(f'blog/{key}/index.html', body)
+
+
 def build_blog():
     posts = sorted(POSTS, key=lambda p: p['date'], reverse=True)
     items = []
     for p in posts:
         tags = ''.join(f'<li>{E(t)}</li>' for t in p['tags'])
-        items.append(f'''      <li class="post-item">
+        items.append(f'''      <li class="post-item" data-series="{p.get('series', 'note')}">
         <time datetime="{p['date']}">{ja_date(p['date'])}</time>
         <div>
-          <h2><a href="/blog/{p['slug']}.html">{E(p['title'])}</a></h2>
+          {series_label(p)}<h2><a href="/blog/{p['slug']}.html">{E(p['title'])}</a></h2>
           <p>{E(p['desc'])}</p>
           <ul class="post-tags">{tags}</ul>
         </div>
@@ -1232,6 +1299,8 @@ def build_blog():
                 [blog_ld, crumbs_ld([('Home', '/'), ('Research Notes', '/blog/')])]) + header('blog') + page_header(
         'Research Notes', '研究ノート', '研究プログラムの理論的背景と知見を、研究者・実務家に向けて解説します。', [('Home', '/'), ('Research Notes', '/blog/')]) + f'''<main id="main">
   <div class="container" style="padding:3rem 1.5rem 4rem">
+{series_overview()}
+    <h2 class="series-h">すべての記事</h2>
     <ul class="post-list">
 {chr(10).join(items)}
     </ul>
@@ -1239,6 +1308,7 @@ def build_blog():
 </main>
 ''' + footer()
     page('blog/index.html', body)
+    build_series_pages(posts)
 
     for p in posts:
         path = f"/blog/{p['slug']}.html"
@@ -1253,7 +1323,7 @@ def build_blog():
     <header class="article-head">
       <div class="container">
         <nav class="breadcrumb" aria-label="パンくずリスト"><ol><li><a href="/">Home</a></li><li><a href="/blog/">Research Notes</a></li><li aria-current="page">{E(p['title'])}</li></ol></nav>
-        <p class="eyebrow">Research Notes · {tags}</p>
+        <p class="eyebrow">{series_eyebrow(p)}{tags}</p>
         <h1>{E(p['title'])}</h1>
         <p class="standfirst">{E(p['desc'])}</p>
         <p class="byline">{NAME}（{SITE['affiliation']}）｜ <time datetime="{p['date']}">{ja_date(p['date'])}</time></p>
@@ -1265,6 +1335,7 @@ def build_blog():
 {takeaway_html(p)}
 {content}
 {related_html(p)}
+{series_nav(p, posts)}
         </div>
         <div class="author-box">
           <p style="margin:0"><strong style="color:var(--ink)">{NAME}</strong>　{SITE['affiliation']}。{SITE['identity']}に取り組んでいる。</p>
@@ -1315,6 +1386,7 @@ def build_misc():
     urls = [('/', '1.0'), ('/research.html', '0.9'), ('/publications.html', '0.9'), ('/working-papers.html', '0.9'),
             ('/projects.html', '0.7'), ('/teaching.html', '0.6'), ('/cv.html', '0.8'), ('/blog/', '0.7'), ('/contact.html', '0.5')]
     urls += [(f"/blog/{p['slug']}.html", '0.6') for p in POSTS]
+    urls += [(f"/blog/{k}/", '0.6') for k in SERIES]
     sm = ''.join(f'  <url><loc>{BASE}{u}</loc><lastmod>{SITE["updated"]}</lastmod><priority>{pr}</priority></url>\n' for u, pr in urls)
     page('sitemap.xml', f'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n{sm}</urlset>\n')
     page('robots.txt', f'User-agent: *\nAllow: /\nDisallow: /src/\n\nSitemap: {BASE}/sitemap.xml\n')
