@@ -885,7 +885,6 @@ def build_home():
           <ul class="ph-areas">{areas}</ul>
         </div>
       </div>
-      {scale_metrics()}
     </div>
   </section>
 
