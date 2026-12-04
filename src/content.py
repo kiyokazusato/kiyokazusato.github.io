@@ -197,6 +197,28 @@ SERIES = {
 }
 
 POSTS = [
+    # 予約掲載：date が今日（日本時間）以前になった時点のビルドで公開される
+    {'slug': 'column-04-risk-neutral-waiting-cost', 'date': '2026-12-25', 'series': 'column', 'no': 4,
+     'title': 'リスク中立確率を読む（3）：待つコストδと、p*の使いどころ',
+     'desc': '待っているあいだに失う稼ぎδを入れると、リスク中立確率の基準線は1+rから1+r−δへ下がり、待つ価値は直線的に減る。リアルオプションでp*を使うときの注意とあわせて解説する。',
+     'tags': ['リスク中立確率', 'リアルオプション', '投資タイミング'],
+     'takeaway_en': 'A cost of waiting lowers the benchmark from 1 + r to 1 + r − δ, shrinking the risk-neutral weight and eroding the value of waiting.',
+     'takeaway': '待つコストδは、基準線を1+rから1+r−δへ引き下げ、リスク中立確率を縮めて、待つ価値を食いつぶす。',
+     'streams': ['RS4']},
+    {'slug': 'column-03-risk-neutral-geometry', 'date': '2026-12-18', 'series': 'column', 'no': 3,
+     'title': 'リスク中立確率を読む（2）：p*は「距離の比」である',
+     'desc': '下落率・預金の伸び・上昇率の三本の線を描くと、リスク中立確率は預金の線の位置を表す距離の比として目に見える。裁定が生じる条件と、権利の値段への応用を、動かせる計算機とともに示す。',
+     'tags': ['リスク中立確率', '二項モデル', '無裁定'],
+     'takeaway_en': 'The risk-neutral weight is a ratio of distances: where the riskless growth line 1 + r sits between the down line d and the up line u.',
+     'takeaway': 'リスク中立確率は、預金の伸び1+rが、下落率dと上昇率uの間のどこを通るかを表す「距離の比」である。',
+     'streams': ['RS4']},
+    {'slug': 'column-02-risk-neutral-arbitrage', 'date': '2026-12-11', 'series': 'column', 'no': 2,
+     'title': 'リスク中立確率を読む（1）：値段は予測ではなく裁定で決まる',
+     'desc': '期待値132の案件に、市場はなぜ132を払わないのか。銀行預金を物差しに、1年後の二つの値を平均すると今日の価格に戻る重みとして、リスク中立確率を一歩ずつ導く。',
+     'tags': ['リスク中立確率', '無裁定', '二項モデル'],
+     'takeaway_en': 'Real probabilities forecast what is likely to happen; the risk-neutral weight is what brings future values back to today\'s no-arbitrage price.',
+     'takeaway': '実確率は「何が起こりそうか」を予測し、リスク中立確率は将来の値を今日の無裁定価格に戻す「評価の重み」である。',
+     'streams': ['RS4']},
     {'slug': 'column-01-value-of-waiting', 'date': '2026-12-04', 'series': 'column', 'no': 1,
      'title': 'NPVが負でも投資機会に価値はあるか：二項モデルで測る「待つことの価値」',
      'desc': '投資を先送りできるとき、投資機会は一種のオプションとなる。NPVが負の設備投資案件を例に、二項モデルで待機オプションの価値を一歩ずつ計算する。',

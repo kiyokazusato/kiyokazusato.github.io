@@ -11,7 +11,11 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import re
 
 import migrate
-from content import MEMBERSHIPS, TEACHING_ADMIN, TEACHING_AWARDS, TEACHING_MATERIALS, TEACHING_PRACTICE, POSTS, SERIES, RESEARCH_QUESTIONS, RESEARCH_STATEMENT, SITE, STAGES, STATUS_LABEL, STATUS_STAGE, STREAM_EVOLUTION
+from content import POSTS as _ALL_POSTS, MEMBERSHIPS, TEACHING_ADMIN, TEACHING_AWARDS, TEACHING_MATERIALS, TEACHING_PRACTICE, POSTS, SERIES, RESEARCH_QUESTIONS, RESEARCH_STATEMENT, SITE, STAGES, STATUS_LABEL, STATUS_STAGE, STREAM_EVOLUTION
+
+# 予約掲載：date が今日（日本時間）より後の記事は公開しない。--preview を付けると予約記事も含めて生成する（確認用、コミットしないこと）。
+_TODAY_JST = datetime.now(timezone(timedelta(hours=9))).strftime('%Y-%m-%d')
+POSTS = [p for p in _ALL_POSTS if '--preview' in sys.argv or p['date'] <= _TODAY_JST]
 
 DATA = migrate.run(write=True)
 PROFILE = DATA['profile']
