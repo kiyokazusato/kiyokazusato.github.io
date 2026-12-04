@@ -1,1 +1,114 @@
-[]
+[
+  {
+    "id": "SERV2026_006",
+    "title": "日本リアルオプション学会 理事",
+    "type": "学会活動",
+    "period": "2022.4–2024.3",
+    "migrated_from": "SERVICE[0]"
+  },
+  {
+    "id": "SERV2026_007",
+    "title": "日本リアルオプション学会 評議員",
+    "type": "学会活動",
+    "period": "2019.4–2021.3",
+    "migrated_from": "SERVICE[1]"
+  },
+  {
+    "id": "SERV2026_013",
+    "title": "金沢市PFI事業検討委員会 委員長",
+    "type": "地域社会",
+    "period": "2026.4–現在",
+    "migrated_from": "SERVICE[2]"
+  },
+  {
+    "id": "SERV2026_015",
+    "title": "金沢市地球温暖化対策推進協議会 会長",
+    "type": "地域社会",
+    "period": "2019.4–2025.3",
+    "migrated_from": "SERVICE[3]"
+  },
+  {
+    "id": "SERV2026_014",
+    "title": "金沢市地球温暖化対策推進協議会 事業計画部会長",
+    "type": "地域社会",
+    "period": "2016.4–2019.3",
+    "migrated_from": "SERVICE[4]"
+  },
+  {
+    "id": "SERV2026_010",
+    "title": "金沢エコフェスタ開催業務委託業者選定委員会 委員長",
+    "type": "地域社会",
+    "period": "2017.4–2026.3",
+    "migrated_from": "SERVICE[5]"
+  },
+  {
+    "id": "SERV2026_001",
+    "title": "いいね金沢環境活動賞選考委員会 委員長",
+    "type": "地域社会",
+    "period": "2019.4–2026.3",
+    "migrated_from": "SERVICE[6]"
+  },
+  {
+    "id": "SERV2026_016",
+    "title": "金沢市道路灯及び公園灯LED化ESCO事業委託業者選定委員会 委員長",
+    "type": "地域社会",
+    "period": "2022.4–2022.8",
+    "migrated_from": "SERVICE[7]"
+  },
+  {
+    "id": "SERV2026_002",
+    "title": "「ゼロカーボンシティーかなざわ」発信業務委託業者選定委員会 委員長",
+    "type": "地域社会",
+    "period": "2021.4–2022.3",
+    "migrated_from": "SERVICE[8]"
+  },
+  {
+    "id": "SERV2026_008",
+    "title": "石川県環境衛生営業指導センター 石川県分野調整事業協議会 委員",
+    "type": "地域社会",
+    "period": "2020.9–2023.8",
+    "migrated_from": "SERVICE[9]"
+  },
+  {
+    "id": "SERV2026_011",
+    "title": "金沢エナジー株式会社 第三者モニター",
+    "type": "地域社会",
+    "period": "2020.4–現在",
+    "migrated_from": "SERVICE[10]"
+  },
+  {
+    "id": "SERV2026_009",
+    "title": "石川県経営天書塾（石川県商工労働部）運営委員",
+    "type": "地域社会",
+    "period": "2019.4–2021.3",
+    "migrated_from": "SERVICE[11]"
+  },
+  {
+    "id": "SERV2026_005",
+    "title": "小松市熱回収施設委員会 委員",
+    "type": "地域社会",
+    "period": "2013.7–2014.3",
+    "migrated_from": "SERVICE[12]"
+  },
+  {
+    "id": "SERV2026_004",
+    "title": "北陸未来共創フォーラム UIターン人材の活用・定着ワーキンググループ 座長",
+    "type": "産学連携・人材育成",
+    "period": "2024.4–現在",
+    "migrated_from": "SERVICE[13]"
+  },
+  {
+    "id": "SERV2026_003",
+    "title": "中小企業庁採択事業「共創型企業・人材展開プログラム」 実施責任者",
+    "type": "産学連携・人材育成",
+    "period": "2024.4–現在",
+    "migrated_from": "SERVICE[14]"
+  },
+  {
+    "id": "SERV2026_012",
+    "title": "金沢大学産学連携協力会 産学連携コーディネーター",
+    "type": "産学連携・人材育成",
+    "period": "2022.4–現在",
+    "migrated_from": "SERVICE[15]"
+  }
+]

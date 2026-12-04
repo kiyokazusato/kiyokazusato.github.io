@@ -11,7 +11,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import re
 
 import migrate
-from content import POSTS, SERIES, RESEARCH_QUESTIONS, RESEARCH_STATEMENT, SITE, STAGES, STATUS_LABEL, STATUS_STAGE, STREAM_EVOLUTION
+from content import MEMBERSHIPS, TEACHING_ADMIN, TEACHING_AWARDS, TEACHING_MATERIALS, TEACHING_PRACTICE, POSTS, SERIES, RESEARCH_QUESTIONS, RESEARCH_STATEMENT, SITE, STAGES, STATUS_LABEL, STATUS_STAGE, STREAM_EVOLUTION
 
 DATA = migrate.run(write=True)
 PROFILE = DATA['profile']
@@ -1075,13 +1075,36 @@ def build_projects():
 
 
 def build_teaching():
-    courses = simple_rows(R['TEACHING'], lambda t: f'<li><span class="y">{E(t.get("period", ""))}</span><span>{E(t["title"])}{("（" + E(t["level"]) + "）") if t.get("level") else ""}</span></li>')
+    def rows(recs, fmt=None):
+        fmt = fmt or (lambda r: f'<li><span class="y">{E(r.get("period", ""))}</span><span>{E(r["title"])}</span></li>')
+        return '<ul class="cv-rows">' + ''.join(fmt(r) for r in recs) + '</ul>'
+
+    def items(recs):
+        return '<dl class="tch-items">' + ''.join(
+            f'<div><dt><span class="y">{E(r["period"])}</span>{E(r["title"])}</dt><dd>{E(r.get("desc", ""))}</dd></div>' for r in recs) + '</dl>'
+
+    cur = [t for t in R['TEACHING'] if not t.get('past')]
+    past = [t for t in R['TEACHING'] if t.get('past')]
+    lv = lambda L: '、'.join(E(t['title']) for t in cur if t.get('level') == L)
+    courses = (f'<dl class="tch-courses"><div><dt>学類</dt><dd>{lv("学類")}</dd></div><div><dt>大学院</dt><dd>{lv("大学院")}</dd></div></dl>'
+               f'<p class="muted small-en" style="margin:.6rem 0 1.6rem">金沢大学（2006年4月–現在）</p>'
+               '<h3 class="tch-h">これまでの担当科目</h3>'
+               + rows(past, lambda t: f'<li><span class="y">{E(t["period"])}</span><span>{E(t["title"])}（{E(t["institution"])}）</span></li>'))
     sup = ''.join(f'<li>{E(t)}</li>' for t in PROFILE.get('supervision', []))
-    body = head('Teaching', f'{NAME}の教育活動。担当科目と研究指導テーマ。', '/teaching.html',
+    sv = lambda T: [r for r in R['SERVICE'] if r.get('type') == T]
+    mem = '、'.join(f'{E(n)}' for n, _ in MEMBERSHIPS)
+    society = (f'<p style="margin:0 0 1rem;color:var(--ink)">所属学会：{mem}</p>' + rows(sv('学会活動')))
+    body = head('Teaching & Service', f'{NAME}の教育活動と社会貢献。担当科目、教育方法の実践、教材、研究指導、教育運営、学会活動、地域社会・産学連携での活動。', '/teaching.html',
                 [crumbs_ld([('Home', '/'), ('Teaching', '/teaching.html')])]) + header('teaching') + page_header(
-        'Teaching', '教育', '担当科目と研究指導のテーマを掲載しています。', [('Home', '/'), ('Teaching', '/teaching.html')]) + f'''<main id="main">
-{section('courses', 'Courses', '担当科目', '        ' + courses, reveal=False)}
-{section('supervision', 'Supervision', '研究指導', f'        <div class="prose"><p>大学院生・博士課程進学希望者の研究指導では、以下のテーマを中心に扱います。理論モデルの構築と実証分析の双方に取り組む意欲のある方を歓迎します。</p><ul>{sup}</ul><p>研究指導に関するご相談は、<a href="/contact.html">お問い合わせ</a>よりご連絡ください。</p></div>', alt=True, reveal=False)}
+        'Teaching &amp; Service', '教育・社会貢献', '担当科目、教育方法の実践と教材、研究指導、教育運営、そして学会・地域社会・産学連携での活動を掲載しています。', [('Home', '/'), ('Teaching', '/teaching.html')]) + f'''<main id="main">
+{section('courses', '1 · Courses', '担当科目', courses, reveal=False)}
+{section('practice', '2 · Teaching Practice', '教育方法の実践', items(TEACHING_PRACTICE), alt=True, reveal=False)}
+{section('materials', '3 · Teaching Materials', '作成した教材', items(TEACHING_MATERIALS), reveal=False)}
+{section('supervision', '4 · Supervision', '研究指導', f'        <div class="prose"><p>大学院生・博士課程進学希望者の研究指導では、以下のテーマを中心に扱います。理論モデルの構築と実証分析の双方に取り組む意欲のある方を歓迎します。</p><ul>{sup}</ul><p>研究指導に関するご相談は、<a href="/contact.html">お問い合わせ</a>よりご連絡ください。</p></div>', alt=True, reveal=False)}
+{section('admin', '5 · Academic Administration', '教育運営', items(TEACHING_ADMIN) + '<h3 class="tch-h">教育に関する表彰</h3>' + rows(TEACHING_AWARDS), reveal=False)}
+{section('society', '6 · Academic Societies', '学会活動', society, alt=True, reveal=False)}
+{section('community', '7 · Community Service', '地域社会への貢献', rows(sv('地域社会')), lede='金沢市・石川県などの審議会・委員会での活動。', reveal=False)}
+{section('industry', '8 · Industry–Academia Collaboration', '産学連携・人材育成', rows(sv('産学連携・人材育成')), alt=True, reveal=False)}
 </main>
 ''' + footer()
     page('teaching.html', body)
@@ -1158,6 +1181,9 @@ def build_cv():
         ('ワーキングペーパー', 'Working Papers', olist('WORKING_PAPERS')),
         ('学会報告', 'Presentations', olist('PRESENTATIONS')),
         ('解説・書評', 'Articles & Reviews', olist('MEDIA', R['MEDIA'] + [dict(r, _rev=1) for r in R['REVIEWS']]) if (R['MEDIA'] or R['REVIEWS']) else '<p class="cv-tbd">該当なし</p>'),
+        ('担当科目', 'Teaching', '<ul class="cv-rows">' + ''.join(f'<li><span class="y">2006–現在</span><span>金沢大学 {L}：{"、".join(E(t["title"]) for t in R["TEACHING"] if t.get("level") == L and not t.get("past"))}</span></li>' for L in ('学類', '大学院')) + ''.join(f'<li><span class="y">{E(t["period"])}</span><span>{E(t["institution"])}：{E(t["title"])}</span></li>' for t in R['TEACHING'] if t.get('past')) + '</ul>'),
+        ('学会活動', 'Academic Service', '<p style="margin:0 0 .5rem;color:var(--ink)">所属学会：' + '、'.join(E(n) for n, _ in MEMBERSHIPS) + '</p>' + simple(serv('学会活動'))),
+        ('社会貢献', 'Public Service', simple(serv('地域社会') + serv('産学連携・人材育成'))),
     ]
     html_secs = '\n'.join(f'      <section class="cv-section"><h2>{ja}<span class="en">{en}</span></h2><div>{b}</div></section>' for ja, en, b in secs)
     pos = (' ' + PROFILE['position_ja']) if PROFILE.get('position_ja') else ''

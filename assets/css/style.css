@@ -685,3 +685,23 @@ i, em { font-style: italic; }
 .prose table.num th, .prose table.num td { border-bottom: 1px solid var(--rule); padding: .4rem .8rem; text-align: right; }
 .prose table.num th:first-child, .prose table.num td:first-child { text-align: left; }
 @media (max-width: 640px) { .series-grid, .series-nav > div { grid-template-columns: 1fr; } }
+
+/* Teaching & Service */
+.tch-courses { margin: 0; border-top: 1px solid var(--rule); }
+.tch-courses > div { display: grid; grid-template-columns: 110px 1fr; gap: 1.2rem; padding: .7rem 0; border-bottom: 1px solid var(--rule); }
+.tch-courses dt { color: var(--ink-3); font-size: .85rem; }
+.tch-courses dd { margin: 0; color: var(--ink); }
+.tch-h { font-family: var(--sans); font-size: .7rem; letter-spacing: .16em; color: var(--ink-3); margin: 1.8rem 0 .6rem; font-weight: 600; }
+.tch-items { margin: 0; }
+.tch-items > div { padding: .9rem 0; border-bottom: 1px solid var(--rule); }
+.tch-items > div:first-child { padding-top: 0; }
+.tch-items dt { color: var(--ink); font-weight: 600; }
+.tch-items dt .y { display: inline-block; min-width: 110px; margin-right: 1.2rem; color: var(--ink-3); font-weight: 400; font-variant-numeric: tabular-nums; font-size: .88rem; }
+.tch-items dd { margin: .3rem 0 0 calc(110px + 1.2rem); font-size: .92rem; color: var(--ink-2); }
+@media (max-width: 640px) { .tch-items dd { margin-left: 0; } .tch-courses > div { grid-template-columns: 1fr; gap: .2rem; } }
+.cv-rows li { grid-template-columns: 130px 1fr; }
+.cv-rows .y { white-space: nowrap; }
+.tch-items dt .y { min-width: 130px; }
+.tch-items dd { margin-left: calc(130px + 1.2rem); }
+@media (max-width: 760px) { .cv-rows li { grid-template-columns: 1fr; gap: .1rem; } }
+@media (max-width: 640px) { .tch-items dd { margin-left: 0; } }

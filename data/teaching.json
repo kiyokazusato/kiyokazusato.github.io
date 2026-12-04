@@ -1,1 +1,36 @@
-[]
+[
+  {
+    "id": "TEACH2026_003",
+    "title": "財務会計論、財務分析論、財務会計論演習、卒業研究",
+    "level": "学類",
+    "period": "2006–現在",
+    "institution": "金沢大学",
+    "migrated_from": "TEACHING[0]"
+  },
+  {
+    "id": "TEACH2026_002",
+    "title": "財務会計特論、財務分析論、財務会計論演習、財務分析論演習、異分野研究探査Ⅰ・Ⅱ",
+    "level": "大学院",
+    "period": "2006–現在",
+    "institution": "金沢大学",
+    "migrated_from": "TEACHING[1]"
+  },
+  {
+    "id": "TEACH2026_004",
+    "title": "財務分析論、財務会計特論",
+    "level": "青森公立大学",
+    "period": "1997–2006",
+    "institution": "青森公立大学",
+    "past": true,
+    "migrated_from": "TEACHING[2]"
+  },
+  {
+    "id": "TEACH2026_001",
+    "title": "簿記論、工業簿記",
+    "level": "酒田短期大学",
+    "period": "1992–1997",
+    "institution": "酒田短期大学",
+    "past": true,
+    "migrated_from": "TEACHING[3]"
+  }
+]
