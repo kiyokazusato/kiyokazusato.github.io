@@ -1105,7 +1105,7 @@ def build_teaching():
 {section('practice', '2 · Teaching Practice', '教育方法の実践', items(TEACHING_PRACTICE), alt=True, reveal=False)}
 {section('materials', '3 · Teaching Materials', '作成した教材', items(TEACHING_MATERIALS), reveal=False)}
 {section('supervision', '4 · Supervision', '研究指導', f'        <div class="prose"><p>大学院生・博士課程進学希望者の研究指導では、以下のテーマを中心に扱います。理論モデルの構築と実証分析の双方に取り組む意欲のある方を歓迎します。</p><ul>{sup}</ul><p>研究指導に関するご相談は、<a href="/contact.html">お問い合わせ</a>よりご連絡ください。</p></div>', alt=True, reveal=False)}
-{section('admin', '5 · Academic Administration', '教育運営', items(TEACHING_ADMIN) + '<h3 class="tch-h">教育に関する表彰</h3>' + rows(TEACHING_AWARDS), reveal=False)}
+{section('admin', '5 · Academic Administration', '教育運営', items(TEACHING_ADMIN) + ('<h3 class="tch-h">教育に関する表彰</h3>' + rows(TEACHING_AWARDS) if TEACHING_AWARDS else ''), reveal=False)}
 {section('society', '6 · Academic Societies', '学会活動', society, alt=True, reveal=False)}
 {section('community', '7 · Community Service', '地域社会への貢献', rows(sv('地域社会')), lede='金沢市・石川県などの審議会・委員会での活動。', reveal=False)}
 {section('industry', '8 · Industry–Academia Collaboration', '産学連携・人材育成', rows(sv('産学連携・人材育成')), alt=True, reveal=False)}
