@@ -17,7 +17,7 @@
 (function () {
   'use strict';
 
-  var GOATCOUNTER_CODE = '';  // 例：'kiyokazusato'
+  var GOATCOUNTER_CODE = 'kiyokazusato';
 
   if (!GOATCOUNTER_CODE) return;
   var host = location.hostname;
