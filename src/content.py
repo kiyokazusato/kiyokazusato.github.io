@@ -194,6 +194,13 @@ SERIES = {
 }
 
 POSTS = [
+    {'slug': 'case-02-bottleneck-order', 'date': '2026-12-07', 'series': 'case', 'no': 2,
+     'title': '朝凪化工の塗装ライン：満杯の工場に届いた特別注文',
+     'desc': '塗装ラインが満杯の樹脂成形品メーカーに、変動費を上回る価格の特別注文が届く。営業は受けろと言い、経理は全部原価割れだと言う。ボトルネックの機会原価から、受注価格の下限を考える架空のケース。',
+     'tags': ['キャパシティ制約', '機会原価', '業績評価'],
+     'takeaway_en': 'When capacity is full, the price floor is variable cost plus the contribution of whatever the new order pushes out — neither the variable cost alone nor an allocated full cost.',
+     'takeaway': '能力が満杯のとき、受注価格の下限は、変動費だけでも配賦後の全部原価でもなく、変動費に「押し出される製品の限界利益」を加えたものである。',
+     'streams': ['RS9', 'RS3']},
     # 予約掲載：date が今日（日本時間）以前になった時点のビルドで公開される
     {'slug': 'column-04-risk-neutral-waiting-cost', 'date': '2026-12-25', 'series': 'column', 'no': 4,
      'title': 'リスク中立確率を読む（3）：待つコストδと、p*の使いどころ',
