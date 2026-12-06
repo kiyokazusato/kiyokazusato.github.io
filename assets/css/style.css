@@ -358,6 +358,7 @@ i, em { font-style: italic; }
 .site-footer a { color: var(--ink-2); text-decoration: none; }
 .site-footer a:hover { color: var(--accent-ink); text-decoration: underline; }
 .footer-bottom { margin-top: 2.5rem; padding-top: 1.2rem; border-top: 1px solid var(--rule); display: flex; justify-content: space-between; flex-wrap: wrap; gap: .5rem; }
+.footer-bottom .analytics-note { flex-basis: 100%; font-size: .78rem; }
 @media (max-width: 760px) { .footer-grid { grid-template-columns: 1fr 1fr; } .footer-grid > :first-child { grid-column: 1 / -1; } }
 
 /* ==========================================================================
