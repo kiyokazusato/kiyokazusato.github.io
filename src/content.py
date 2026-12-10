@@ -194,6 +194,13 @@ SERIES = {
 }
 
 POSTS = [
+    {'slug': 'case-03-residual-income', 'date': '2026-12-11', 'series': 'case', 'no': 3,
+     'title': '白峰電装の事業部評価：ROIを下げる投資を、事業部長はなぜ断ったか',
+     'desc': 'NPVが正でIRRが15%の新ラインを、ROI25%の事業部長は承認しない。ROIから残余利益へ、定額法から年金法の償却へと物差しを替えながら、事業部の評価と全社の投資判断を一致させる方法を考える架空のケース。',
+     'tags': ['残余利益', '業績評価', '資本予算'],
+     'takeaway_en': 'A ratio measure makes managers reject projects that beat the cost of capital but not their own average; residual income fixes the hurdle, and annuity depreciation fixes the timing.',
+     'takeaway': 'ROIは、資本コストは上回るが事業部平均に届かない投資を退けさせる。残余利益は判断の基準を、年金法の償却は利益が現れる時期を、それぞれ正す。',
+     'streams': ['RS5', 'RS4']},
     {'slug': 'case-02-bottleneck-order', 'date': '2026-12-07', 'series': 'case', 'no': 2,
      'title': '朝凪化工の塗装ライン：満杯の工場に届いた特別注文',
      'desc': '塗装ラインが満杯の樹脂成形品メーカーに、変動費を上回る価格の特別注文が届く。営業は受けろと言い、経理は全部原価割れだと言う。ボトルネックの機会原価から、受注価格の下限を考える架空のケース。',

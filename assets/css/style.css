@@ -685,6 +685,7 @@ i, em { font-style: italic; }
 .prose table.num { border-collapse: collapse; font-variant-numeric: tabular-nums; font-size: .9rem; margin: 1rem 0; }
 .prose table.num th, .prose table.num td { border-bottom: 1px solid var(--rule); padding: .4rem .8rem; text-align: right; }
 .prose table.num th:first-child, .prose table.num td:first-child { text-align: left; }
+@media (max-width: 480px) { .prose table.num { font-size: .8rem; } .prose table.num th, .prose table.num td { padding: .35rem .35rem; } }
 @media (max-width: 640px) { .series-grid, .series-nav > div { grid-template-columns: 1fr; } }
 
 /* Teaching & Service */

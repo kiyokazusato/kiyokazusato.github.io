@@ -7,6 +7,20 @@
     <language>ja</language>
     <atom:link href="https://kiyokazusato.github.io/blog/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>白峰電装の事業部評価：ROIを下げる投資を、事業部長はなぜ断ったか</title>
+      <link>https://kiyokazusato.github.io/blog/case-03-residual-income.html</link>
+      <guid>https://kiyokazusato.github.io/blog/case-03-residual-income.html</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0900</pubDate>
+      <description>NPVが正でIRRが15%の新ラインを、ROI25%の事業部長は承認しない。ROIから残余利益へ、定額法から年金法の償却へと物差しを替えながら、事業部の評価と全社の投資判断を一致させる方法を考える架空のケース。</description>
+    </item>
+    <item>
+      <title>リスク中立確率を読む（1）：値段は予測ではなく裁定で決まる</title>
+      <link>https://kiyokazusato.github.io/blog/column-02-risk-neutral-arbitrage.html</link>
+      <guid>https://kiyokazusato.github.io/blog/column-02-risk-neutral-arbitrage.html</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0900</pubDate>
+      <description>期待値132の案件に、市場はなぜ132を払わないのか。銀行預金を物差しに、1年後の二つの値を平均すると今日の価格に戻る重みとして、リスク中立確率を一歩ずつ導く。</description>
+    </item>
+    <item>
       <title>朝凪化工の塗装ライン：満杯の工場に届いた特別注文</title>
       <link>https://kiyokazusato.github.io/blog/case-02-bottleneck-order.html</link>
       <guid>https://kiyokazusato.github.io/blog/case-02-bottleneck-order.html</guid>
