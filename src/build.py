@@ -11,11 +11,13 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import re
 
 import migrate
+import content as _content
 from content import POSTS as _ALL_POSTS, MEMBERSHIPS, TEACHING_ADMIN, TEACHING_AWARDS, TEACHING_MATERIALS, TEACHING_PRACTICE, POSTS, SERIES, RESEARCH_QUESTIONS, RESEARCH_STATEMENT, SITE, STAGES, STATUS_LABEL, STATUS_STAGE, STREAM_EVOLUTION
 
 # 予約掲載：date が今日（日本時間）より後の記事は公開しない。--preview を付けると予約記事も含めて生成する（確認用、コミットしないこと）。
 _TODAY_JST = datetime.now(timezone(timedelta(hours=9))).strftime('%Y-%m-%d')
 POSTS = [p for p in _ALL_POSTS if '--preview' in sys.argv or p['date'] <= _TODAY_JST]
+COMPANIONS = [c for c in getattr(_content, 'COMPANIONS', []) if '--preview' in sys.argv or c['date'] <= _TODAY_JST]
 
 DATA = migrate.run(write=True)
 PROFILE = DATA['profile']
@@ -1339,6 +1341,7 @@ def build_blog():
 ''' + footer()
     page('blog/index.html', body)
     build_series_pages(posts)
+    build_companions(posts)
 
     for p in posts:
         path = f"/blog/{p['slug']}.html"
@@ -1399,6 +1402,43 @@ def build_blog():
 {feed_items}  </channel>
 </rss>
 ''')
+
+
+def build_companions(posts):
+    """設問の解答例など、記事に付随するページ。一覧・連載ナビ・RSS・サイトマップには載せない。"""
+    by_slug = {p['slug']: p for p in posts}
+    for c in COMPANIONS:
+        parent = by_slug.get(c['parent'])
+        if not parent:
+            continue
+        path = f"/blog/{c['slug']}.html"
+        ppath = f"/blog/{parent['slug']}.html"
+        with open(os.path.join(ROOT, 'src', 'posts', c['slug'] + '.html'), encoding='utf-8') as f:
+            content = f.read()
+        ld = {"@context": "https://schema.org", "@type": "WebPage", "name": c['title'], "description": c['desc'],
+              "inLanguage": "ja", "author": AUTHOR_REF, "isPartOf": {"@type": "BlogPosting", "headline": parent['title'], "url": BASE + ppath}}
+        body = head(c['title'], c['desc'], path, [ld, crumbs_ld([('Home', '/'), ('Research Notes', '/blog/'), (parent['title'], ppath), ('解答例', path)])], og_type='article') + header('blog') + f'''<main id="main">
+  <article>
+    <header class="article-head">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="パンくずリスト"><ol><li><a href="/">Home</a></li><li><a href="/blog/">Research Notes</a></li><li><a href="{ppath}">{E(parent['title'])}</a></li><li aria-current="page">解答例</li></ol></nav>
+        <p class="eyebrow">{series_eyebrow(parent)}解答例</p>
+        <h1>{E(c['title'])}</h1>
+        <p class="standfirst">{E(c['desc'])}</p>
+        <p class="byline">{NAME}（{SITE['affiliation']}）｜ <time datetime="{c['date']}">{ja_date(c['date'])}</time></p>
+      </div>
+    </header>
+    <div class="article-body">
+      <div class="container">
+        <div class="prose">
+{content}
+        </div>
+      </div>
+    </div>
+  </article>
+</main>
+''' + footer()
+        page(f"blog/{c['slug']}.html", body)
 
 
 def build_misc():
