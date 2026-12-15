@@ -1269,7 +1269,7 @@ def series_overview():
         <h2><a href="/blog/{key}/">{E(sr["name"])}</a></h2>
         <p>{E(sr["lead"])}</p>
         {latest}
-        <p class="series-count">全{len(ps)}回　<a class="text-link" href="/blog/{key}/">連載一覧</a></p>
+        <p class="series-count">これまで{len(ps)}回　<a class="text-link" href="/blog/{key}/">連載一覧</a></p>
       </div>''')
     return '    <section class="series-grid" aria-label="連載">\n' + '\n'.join(cards) + '\n    </section>'
 
@@ -1281,7 +1281,12 @@ def series_nav(p, posts):
     ps = sorted([x for x in posts if x.get('series') == key], key=lambda x: x['no'])
     i = ps.index(p)
     prev = f'<a class="sn-prev" href="/blog/{ps[i-1]["slug"]}.html"><span>前の回（第{ps[i-1]["no"]}回）</span>{E(ps[i-1]["title"])}</a>' if i > 0 else '<span></span>'
-    nxt = f'<a class="sn-next" href="/blog/{ps[i+1]["slug"]}.html"><span>次の回（第{ps[i+1]["no"]}回）</span>{E(ps[i+1]["title"])}</a>' if i + 1 < len(ps) else '<span class="sn-next sn-soon"><span>次の回</span>来週掲載予定</span>'
+    if i + 1 < len(ps):
+        nxt = f'<a class="sn-next" href="/blog/{ps[i+1]["slug"]}.html"><span>次の回（第{ps[i+1]["no"]}回）</span>{E(ps[i+1]["title"])}</a>'
+    else:
+        # 予約済みの次回があれば掲載日を示し、なければ「準備中」とする（「来週」と書くと休載週や未予約と食い違う）
+        later = sorted([x for x in _ALL_POSTS if x.get('series') == key and x.get('no', 0) > p['no']], key=lambda x: x['no'])
+        nxt = f'<span class="sn-next sn-soon"><span>次の回</span>{ja_date(later[0]["date"])}掲載予定</span>' if later else '<span class="sn-next sn-soon"><span>次の回</span>準備中</span>'
     return f'<nav class="series-nav" aria-label="連載ナビゲーション"><p class="kt-h">連載「{E(SERIES[key]["name"])}」</p><div>{prev}{nxt}</div><p class="sn-all"><a class="text-link" href="/blog/{key}/">連載一覧</a></p></nav>'
 
 
