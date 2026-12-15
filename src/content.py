@@ -392,6 +392,30 @@ LEGACY_CV = {
 
 
 # 金沢大学 研究者情報データベースの出力（原文のまま）。src/migrate.py が自動で解析・分類します。
+# 業績のリンク（DOI があれば doi、無ければ機関リポジトリ等の URL）。ID は data/id_registry.json の業績ID。
+# 2026-12-15 各ページを開いて書誌と一致を確認したもの。未付与：PUB2009_001, PUB2008_001, PUB2004_001, PUB2002_001（正規ページ未確認）。
+PUBLICATION_LINKS = {
+    'PUB2024_001': {'doi': '10.24517/0002000550'},                              # 金沢大学経済論集 44(1)
+    'PUB2023_001': {'doi': '10.24517/00069143'},                                # 金沢大学経済論集 43(2)
+    'PUB2022_001': {'doi': '10.34551/0002000820'},                              # 佐賀大学経済論集 54(4)
+    'PUB2021_001': {'doi': '10.24517/00061723'},                                # 金沢大学経済論集 41(2)
+    'PUB2019_001': {'doi': '10.24517/00054848'},                                # 金沢大学経済論集 39(2)
+    'PUB2016_001': {'doi': '10.12949/cjaros.8.3_21'},                           # リアルオプションと戦略 8(3)、J-STAGE
+    'PUB2014_001': {'url': 'https://kanazawa-u.repo.nii.ac.jp/records/6271'},   # 金沢大学経済論集 34(2)、KURA
+    'PUB2013_002': {'url': 'https://kanazawa-u.repo.nii.ac.jp/records/6281'},   # 金沢大学経済論集 34(1)、KURA
+    'PUB2013_001': {'url': 'https://kanazawa-u.repo.nii.ac.jp/records/6292'},   # 金沢大学経済論集 33(2)、KURA
+    'PUB2012_001': {'url': 'https://kanazawa-u.repo.nii.ac.jp/records/6305'},   # 金沢大学経済論集 33(1)、KURA
+    'PUB2011_001': {'url': 'https://kanazawa-u.repo.nii.ac.jp/records/6332'},   # 金沢大学経済論集 31(2)、KURA
+    'PUB2010_001': {'url': 'https://kanazawa-u.repo.nii.ac.jp/records/6348'},   # 金沢大学経済論集 30(2)、KURA
+    'PUB2007_001': {'doi': '10.82721/jcsara.19.0_23'},                          # 社会関連会計研究 19、J-STAGE
+    'PUB2007_002': {'url': 'https://kanazawa-u.repo.nii.ac.jp/records/3226'},   # 金沢大学経済論集 42号、KURA
+    'PUB2005_001': {'url': 'https://nebuta.repo.nii.ac.jp/records/136'},        # 青森公立大学経営経済学研究 10(2)
+    'PUB2004_002': {'doi': '10.82721/jcsara.16.0_69'},                          # 社会関連会計研究（J-STAGE では16巻）
+    'PUB2003_001': {'url': 'https://nebuta.repo.nii.ac.jp/records/288'},        # 青森公立大学経営経済学研究 9(1)
+    'PUB1999_002': {'url': 'https://iwate-pu.repo.nii.ac.jp/records/617'},      # 岩手県立大学社会福祉学部紀要 2(1)
+    'PUB1999_001': {'url': 'https://nebuta.repo.nii.ac.jp/records/261'},        # 青森公立大学経営経済学研究 4(2)
+}
+
 LEGACY_RESEARCHER_DB = {
     'source': '金沢大学 研究者情報（データ更新日：2026年12月01日）',
     'text': r'''研究者情報

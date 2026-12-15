@@ -1,6 +1,6 @@
 # Migration Report
 
-- 生成日: 2026-12-04
+- 生成日: 2026-12-15
 - 入力: `src/content.py`（新スキーマのルート構造 + 旧スキーマ `LEGACY_*`）
 - 出力: `data/*.json`
 - 生成コマンド: `python3 src/build.py`（または `python3 src/migrate.py`）
@@ -11,9 +11,9 @@
 | --- | --- |
 | 移行カバレッジ 100% | PASS（112/112 = 100%） |
 | レコード欠落なし | PASS（欠落 0 件） |
-| URL の保持 | PASS（4/4 件） |
-| リンク切れなし（内部） | PASS（17 ページ・669 リンク中 0 件） |
-| リンク切れなし（データ中の外部 URL） | PASS（5 件中 0 件） |
+| URL の保持 | PASS（15/15 件） |
+| リンク切れなし（内部） | PASS（23 ページ・892 リンク中 0 件） |
+| リンク切れなし（データ中の外部 URL） | PASS（16 件中 0 件） |
 | 刊行年の欠落なし | PASS（0 件） |
 | ID の重複なし | PASS（105 件中 重複 0 件） |
 
@@ -276,14 +276,14 @@
 | --- | --- | --- | --- | --- | --- |
 | RS1 | Earnings Management（利益調整） | 2002–2009 | computed from linked records | PUB2009_001, PUB2008_001, PUB2004_001, PUB2002_001 | PUB2004_002 |
 | RS2 | Nonprofit Accounting（非営利組織会計） | 1999–2007 | computed from linked records | PRES2007_001, PRES2006_001, PUB2007_001, PUB2007_002, PUB2005_001, PUB2004_002, PUB1999_002 | — |
-| RS3 | CVP Analysis（CVP分析） | 1999–2018 | computed from linked records | PRES2015_001, PRES2013_001, PRES2012_001, PRES2012_002, PRES2011_001, PRES2010_001, CONF2015_001, CONF2013_001, GRANT2015_001, GRANT2012_001, PUB2014_001, PUB2013_001, PUB2012_001, PUB2011_001, PUB2010_001, PUB1999_001 | — |
-| RS4 | Real Options（リアルオプション） | 2008–2027 | computed from linked records | PRES2016_001, PUB2013_002 | PRES2024_002, PRES2024_001, PRES2021_002, PRES2019_005, PRES2017_001, PRES2015_001, PRES2015_003, PRES2014_002, PRES2015_002, PRES2014_001, CONF2016_001, CONF2015_001, CONF2015_002, CONF2014_001, PROJ2026_006, PROJ2026_005, GRANT2025_001, GRANT2022_001, GRANT2015_001, PUB2024_001, PUB2008_001 |
-| RS5 | Residual Income Valuation（残余利益モデルによる企業価値評価） | 2012–2027 | computed from linked records | PRES2019_006, PRES2015_003, PRES2014_002, PRES2015_002, PRES2014_001, PRES2014_003, CONF2019_001, CONF2016_001, CONF2015_002, CONF2014_001, CONF2014_002, PROJ2026_005, PUB2022_001, PUB2016_001 | PRES2019_005, PRES2017_002, PRES2012_002, CONF2013_001, GRANT2025_001, GRANT2015_001, PUB2021_001, PUB2013_001 |
+| RS3 | CVP Analysis（CVP分析） | 1999–2018 | computed from linked records | GRANT2015_001, GRANT2012_001, CONF2015_001, CONF2013_001, PRES2015_001, PRES2013_001, PRES2012_001, PRES2012_002, PRES2011_001, PRES2010_001, PUB2014_001, PUB2013_001, PUB2012_001, PUB2011_001, PUB2010_001, PUB1999_001 | — |
+| RS4 | Real Options（リアルオプション） | 2008–2027 | computed from linked records | PRES2016_001, PUB2013_002 | GRANT2025_001, GRANT2022_001, GRANT2015_001, CONF2016_001, CONF2015_001, CONF2015_002, CONF2014_001, PROJ2026_006, PROJ2026_005, PRES2024_002, PRES2024_001, PRES2021_002, PRES2019_005, PRES2017_001, PRES2015_001, PRES2015_003, PRES2014_002, PRES2015_002, PRES2014_001, PUB2024_001, PUB2008_001 |
+| RS5 | Residual Income Valuation（残余利益モデルによる企業価値評価） | 2012–2027 | computed from linked records | CONF2019_001, CONF2016_001, CONF2015_002, CONF2014_001, CONF2014_002, PROJ2026_005, PRES2019_006, PRES2015_003, PRES2014_002, PRES2015_002, PRES2014_001, PRES2014_003, PUB2022_001, PUB2016_001 | GRANT2025_001, GRANT2015_001, CONF2013_001, PRES2019_005, PRES2017_002, PRES2012_002, PUB2021_001, PUB2013_001 |
 | RS6 | Accounting Dynamics（会計ダイナミクス） | 2017–2023 | computed from linked records | PRES2022_001, PRES2021_002, PRES2021_001, PRES2019_005, PRES2019_001, PRES2017_002, PRES2017_001, PUB2023_001, PUB2021_001, PUB2019_001 | — |
-| RS7 | Human Capital Investment（人的資本投資） | 2024–2027 | computed from linked records | PRES2024_002, PRES2024_001, PROJ2026_001, GRANT2025_001, PUB2024_001 | — |
-| RS8 | Institutional Investor Engagement（機関投資家エンゲージメント） | 2022–2024 | computed from linked records | PROJ2026_006, GRANT2022_001 | — |
+| RS7 | Human Capital Investment（人的資本投資） | 2024–2027 | computed from linked records | GRANT2025_001, PROJ2026_001, PRES2024_002, PRES2024_001, PUB2024_001 | — |
+| RS8 | Institutional Investor Engagement（機関投資家エンゲージメント） | 2022–2024 | computed from linked records | GRANT2022_001, PROJ2026_006 | — |
 | RS9 | Capacity Constraints（キャパシティ制約） | — | 関連レコードなし | — | — |
-| RS0 | General Accounting Research（その他の研究） | 2003–2026 | computed from linked records | PRES2020_001, PRES2020_002, PRES2019_003, PRES2019_004, PRES2019_002, PRES2018_002, PRES2018_001, PRES2013_002, CONF2020_001, WP2026_001, PROJ2026_002, PROJ2026_004, PROJ2026_003, PUB2003_001 | — |
+| RS0 | General Accounting Research（その他の研究） | 2003–2026 | computed from linked records | CONF2020_001, PROJ2026_002, PROJ2026_004, PROJ2026_003, PRES2020_001, PRES2020_002, PRES2019_003, PRES2019_004, PRES2019_002, PRES2018_002, PRES2018_001, PRES2013_002, WP2026_001, PUB2003_001 | — |
 
 旧表示構造の対応付け:
 
@@ -342,29 +342,10 @@
 
 URL・DOI・PDF のいずれもない論文系レコード:
 
-- PUB2024_001（PUBLICATIONS）不確実性下における人的資本投資評価モデル―付加価値生産性に関するリアルオプション分析―
-- PUB2023_001（PUBLICATIONS）会計情報空間における利速会計モデルの展開 ―企業運動方程式の定式化に関する試論―
-- PUB2022_001（PUBLICATIONS）残余利益オプションモデルによる株式価値評価 -残余利益評価に対する非線形確率手法の実装-
-- PUB2021_001（PUBLICATIONS）キャピタル・ダイナミックスによる株式価値評価
-- PUB2019_001（PUBLICATIONS）「資本コストポテンシャル」によるROEの再評価ーROEは大きければ良いのか？ー
-- PUB2016_001（PUBLICATIONS）残余利益オプションモデルによるインターネット企業の株式評価
-- PUB2014_001（PUBLICATIONS）経営者のリスク選好が反映された確率的CVP分析の検討
-- PUB2013_002（PUBLICATIONS）財産・損益・収支のオプション価値
-- PUB2013_001（PUBLICATIONS）確率的CVP分析とオプション理論に基づく株式価値評価モデル (村上和光教授退職記念号)
-- PUB2012_001（PUBLICATIONS）マルチンゲール測度に基づくCVP分析の拡張可能性 : 佐藤[2010]・佐藤[2011]における問題点の検証と修正 (伍賀一道教授退職記念号)
-- PUB2011_001（PUBLICATIONS）確率的CVP分析--離散時間モデル
-- PUB2010_001（PUBLICATIONS）不確実性下におけるCVP分析の連続時間モデルへの拡張
 - PUB2009_001（PUBLICATIONS）Theory of Force Accounting Applied to Detecting Earnings Management
 - PUB2008_001（PUBLICATIONS）Analysis on Earnings Management Using Real Option Approach
-- PUB2007_001（PUBLICATIONS）自治体病院における管理者の選任と採算性
-- PUB2007_002（PUBLICATIONS）自治体病院の採算性評価式--LIMによる社会的コストの推定
-- PUB2005_001（PUBLICATIONS）自治体病院における経営状況の分析--地方公営企業法の全部適用と経営状況との関連性
-- PUB2004_002（PUBLICATIONS）非営利情報に基づく裁量的利益調整行動の分析
 - PUB2004_001（PUBLICATIONS）キャッシュ・フロー分岐点による利益調整行動の分析
-- PUB2003_001（PUBLICATIONS）Accrual-Based Risk Reduction - An Indicator to Identify Managers' Discretion Using a Break-Even Point of Cash Flows
 - PUB2002_001（PUBLICATIONS）裁量的会計発生高の「意味」と測定方法--キャッシュ・フロー分岐点に基づく裁量性の識別基準
-- PUB1999_002（PUBLICATIONS）非営利組織体の運営成果の測定法
-- PUB1999_001（PUBLICATIONS）オプション価格式のCVP分析への応用--損益分岐点を権利行使価格とする業績予測モデル
 - BOOK2000_001（BOOKS）キャッシュ・フロー情報－ブームの異現象を超えて－
 - BOOK1996_001（BOOKS）現代 国際会計
 - CONF2020_001（CONFERENCE_PAPERS）Mathematical Model Describing Design Processes of Fashion Apparels and Management of Fashion Apparel Stores
@@ -406,6 +387,20 @@ URL・DOI・PDF のいずれもない論文系レコード:
 - `LEGACY_RESEARCHER_DB[科研費][1]`: GRANTS[1] と同一タイトルのため統合（補完した項目: category, source, category_basis）。
 - `LEGACY_RESEARCHER_DB[科研費][2]`: GRANTS[2] と同一タイトルのため統合（補完した項目: category, source, category_basis）。
 - `LEGACY_RESEARCHER_DB[科研費][3]`: GRANTS[3] と同一タイトルのため統合（補完した項目: category, source, category_basis）。
+- `GRANTS[0]`: 複数ストリームに該当（RS7, RS5, RS4）。主分類 RS7、副分類 RS5, RS4。
+- `GRANTS[1]`: 複数ストリームに該当（RS8, RS4）。主分類 RS8、副分類 RS4。
+- `GRANTS[2]`: 複数ストリームに該当（RS3, RS4, RS5）。主分類 RS3、副分類 RS4, RS5。
+- `LEGACY_RESEARCHER_DB[論文][5]`: タイトルに研究ストリームのキーワードがないため RS0（General Accounting Research）に分類。
+- `LEGACY_RESEARCHER_DB[論文][8]`: 複数ストリームに該当（RS5, RS4）。主分類 RS5、副分類 RS4。
+- `LEGACY_RESEARCHER_DB[論文][10]`: 複数ストリームに該当（RS3, RS4）。主分類 RS3、副分類 RS4。
+- `LEGACY_RESEARCHER_DB[論文][12]`: 複数ストリームに該当（RS5, RS4）。主分類 RS5、副分類 RS4。
+- `LEGACY_RESEARCHER_DB[論文][13]`: 複数ストリームに該当（RS5, RS4）。主分類 RS5、副分類 RS4。
+- `LEGACY_RESEARCHER_DB[論文][16]`: 複数ストリームに該当（RS3, RS5）。主分類 RS3、副分類 RS5。
+- `LEGACY_PROJECTS[0]`: タイトルに研究ストリームのキーワードがないため RS0（General Accounting Research）に分類。
+- `LEGACY_PROJECTS[2]`: タイトルに研究ストリームのキーワードがないため RS0（General Accounting Research）に分類。
+- `LEGACY_PROJECTS[3]`: タイトルに研究ストリームのキーワードがないため RS0（General Accounting Research）に分類。
+- `LEGACY_RESEARCHER_DB[研究課題][0]`: 複数ストリームに該当（RS8, RS4）。主分類 RS8、副分類 RS4。
+- `LEGACY_RESEARCHER_DB[研究課題][1]`: 複数ストリームに該当（RS5, RS4）。主分類 RS5、副分類 RS4。
 - `LEGACY_RESEARCHER_DB[講演・口頭発表等][0]`: 複数ストリームに該当（RS7, RS4）。主分類 RS7、副分類 RS4。
 - `LEGACY_RESEARCHER_DB[講演・口頭発表等][1]`: 複数ストリームに該当（RS7, RS4）。主分類 RS7、副分類 RS4。
 - `LEGACY_RESEARCHER_DB[講演・口頭発表等][3]`: 複数ストリームに該当（RS6, RS4）。主分類 RS6、副分類 RS4。
@@ -426,21 +421,7 @@ URL・DOI・PDF のいずれもない論文系レコード:
 - `LEGACY_RESEARCHER_DB[講演・口頭発表等][22]`: 複数ストリームに該当（RS5, RS4）。主分類 RS5、副分類 RS4。
 - `LEGACY_RESEARCHER_DB[講演・口頭発表等][24]`: タイトルに研究ストリームのキーワードがないため RS0（General Accounting Research）に分類。
 - `LEGACY_RESEARCHER_DB[講演・口頭発表等][27]`: 複数ストリームに該当（RS3, RS5）。主分類 RS3、副分類 RS5。
-- `LEGACY_RESEARCHER_DB[論文][5]`: タイトルに研究ストリームのキーワードがないため RS0（General Accounting Research）に分類。
-- `LEGACY_RESEARCHER_DB[論文][8]`: 複数ストリームに該当（RS5, RS4）。主分類 RS5、副分類 RS4。
-- `LEGACY_RESEARCHER_DB[論文][10]`: 複数ストリームに該当（RS3, RS4）。主分類 RS3、副分類 RS4。
-- `LEGACY_RESEARCHER_DB[論文][12]`: 複数ストリームに該当（RS5, RS4）。主分類 RS5、副分類 RS4。
-- `LEGACY_RESEARCHER_DB[論文][13]`: 複数ストリームに該当（RS5, RS4）。主分類 RS5、副分類 RS4。
-- `LEGACY_RESEARCHER_DB[論文][16]`: 複数ストリームに該当（RS3, RS5）。主分類 RS3、副分類 RS5。
 - `LEGACY_PAPERS[0]`: タイトルに研究ストリームのキーワードがないため RS0（General Accounting Research）に分類。
-- `LEGACY_PROJECTS[0]`: タイトルに研究ストリームのキーワードがないため RS0（General Accounting Research）に分類。
-- `LEGACY_PROJECTS[2]`: タイトルに研究ストリームのキーワードがないため RS0（General Accounting Research）に分類。
-- `LEGACY_PROJECTS[3]`: タイトルに研究ストリームのキーワードがないため RS0（General Accounting Research）に分類。
-- `LEGACY_RESEARCHER_DB[研究課題][0]`: 複数ストリームに該当（RS8, RS4）。主分類 RS8、副分類 RS4。
-- `LEGACY_RESEARCHER_DB[研究課題][1]`: 複数ストリームに該当（RS5, RS4）。主分類 RS5、副分類 RS4。
-- `GRANTS[0]`: 複数ストリームに該当（RS7, RS5, RS4）。主分類 RS7、副分類 RS5, RS4。
-- `GRANTS[1]`: 複数ストリームに該当（RS8, RS4）。主分類 RS8、副分類 RS4。
-- `GRANTS[2]`: 複数ストリームに該当（RS3, RS4, RS5）。主分類 RS3、副分類 RS4, RS5。
 - `LEGACY_RESEARCHER_DB[論文][1]`: 複数ストリームに該当（RS7, RS4）。主分類 RS7、副分類 RS4。
 - `LEGACY_RESEARCHER_DB[論文][4]`: 複数ストリームに該当（RS6, RS5）。主分類 RS6、副分類 RS5。
 - `LEGACY_RESEARCHER_DB[論文][17]`: 複数ストリームに該当（RS3, RS5）。主分類 RS3、副分類 RS5。
@@ -450,11 +431,22 @@ URL・DOI・PDF のいずれもない論文系レコード:
 
 ## Link Check
 
-- 内部リンク: 669 件を検査、リンク切れ 0 件
-- データ中の外部 URL: 5 件
+- 内部リンク: 892 件を検査、リンク切れ 0 件
+- データ中の外部 URL: 16 件
   - https://doi.org/10.2139/ssrn.6642685 — not checked
   - https://doi.org/10.5281/zenodo.20302119 — not checked
   - https://github.com/kiyokazusato — not checked
+  - https://iwate-pu.repo.nii.ac.jp/records/617 — not checked
+  - https://kanazawa-u.repo.nii.ac.jp/records/3226 — not checked
+  - https://kanazawa-u.repo.nii.ac.jp/records/6271 — not checked
+  - https://kanazawa-u.repo.nii.ac.jp/records/6281 — not checked
+  - https://kanazawa-u.repo.nii.ac.jp/records/6292 — not checked
+  - https://kanazawa-u.repo.nii.ac.jp/records/6305 — not checked
+  - https://kanazawa-u.repo.nii.ac.jp/records/6332 — not checked
+  - https://kanazawa-u.repo.nii.ac.jp/records/6348 — not checked
+  - https://nebuta.repo.nii.ac.jp/records/136 — not checked
+  - https://nebuta.repo.nii.ac.jp/records/261 — not checked
+  - https://nebuta.repo.nii.ac.jp/records/288 — not checked
   - https://nrid.nii.ac.jp/ja/nrid/1000040258819 — not checked
   - https://www.kanazawa-u.ac.jp/ — not checked
 

@@ -699,6 +699,15 @@ class Migration:
             out.append(st)
         self.streams = out
 
+    # -- content.PUBLICATION_LINKS：業績IDごとの DOI・URL（研究者DBの出力に無いリンクを補う）
+    def apply_links(self):
+        links = getattr(C, 'PUBLICATION_LINKS', {})
+        for c in ALL:
+            for r in self.records[c]:
+                for k, v in links.get(r.get('id'), {}).items():
+                    if k in ('doi', 'url') and v:
+                        r[k] = v
+
     def run(self, registry):
         self.legacy_publications()
         self.legacy_projects()
@@ -711,6 +720,7 @@ class Migration:
         self.classify_streams()
         self.grant_status()
         registry = self.assign_ids(registry)
+        self.apply_links()
         self.build_profile()
         self.build_streams()
         return registry
