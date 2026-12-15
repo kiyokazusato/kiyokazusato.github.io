@@ -410,7 +410,7 @@ PUBLICATION_LINKS = {
     'PUB2007_001': {'doi': '10.82721/jcsara.19.0_23'},                          # 社会関連会計研究 19、J-STAGE
     'PUB2007_002': {'url': 'https://kanazawa-u.repo.nii.ac.jp/records/3226'},   # 金沢大学経済論集 42号、KURA
     'PUB2005_001': {'url': 'https://nebuta.repo.nii.ac.jp/records/136'},        # 青森公立大学経営経済学研究 10(2)
-    'PUB2004_002': {'doi': '10.82721/jcsara.16.0_69'},                          # 社会関連会計研究（J-STAGE では16巻）
+    'PUB2004_002': {'doi': '10.82721/jcsara.16.0_69'},                          # 社会関連会計研究 16、J-STAGE
     'PUB2003_001': {'url': 'https://nebuta.repo.nii.ac.jp/records/288'},        # 青森公立大学経営経済学研究 9(1)
     'PUB1999_002': {'url': 'https://iwate-pu.repo.nii.ac.jp/records/617'},      # 岩手県立大学社会福祉学部紀要 2(1)
     'PUB1999_001': {'url': 'https://nebuta.repo.nii.ac.jp/records/261'},        # 青森公立大学経営経済学研究 4(2)
@@ -468,7 +468,7 @@ Analysis on Earnings Management Using Real Option Approach　2008/05　原著論
 「自治体病院における管理者の選任と採算性」　『社会関連会計研究』　19巻　23-37頁　2007/11　査読有　原著論文　研究論文（学術雑誌）
 自治体病院の採算性評価式--LIMによる社会的コストの推定　佐藤 清和　金沢大学経済論集　63頁　2007/07　査読無　原著論文　研究論文（大学・研究所等紀要）　
 自治体病院における経営状況の分析--地方公営企業法の全部適用と経営状況との関連性　佐藤 清和　青森公立大学経営経済学研究　10巻　2号　75頁　2005/03　査読無　原著論文　研究論文（大学・研究所等紀要）　
-「非営利情報に基づく裁量的利益調整行動の分析」　『社会関連会計研究』　15巻　69-80頁　2004/11　原著論文　研究論文（学術雑誌）
+「非営利情報に基づく裁量的利益調整行動の分析」　『社会関連会計研究』　16巻　69-79頁　2004/11　原著論文　研究論文（学術雑誌）
 キャッシュ・フロー分岐点による利益調整行動の分析　佐藤 清和　會計　166巻　4号　507頁　2004/10　査読無　原著論文　
 Accrual-Based Risk Reduction - An Indicator to Identify Managers' Discretion Using a Break-Even Point of Cash Flows　佐藤 清和　青森公立大学経営経済学研究 = Aomori Public College Journal of Management & Economics　9巻　1号　51頁　2003/09/30　査読無　研究論文（大学・研究所等紀要）　
 裁量的会計発生高の「意味」と測定方法--キャッシュ・フロー分岐点に基づく裁量性の識別基準　佐藤 清和　研究年報経済学　63巻　4号　569頁　2002/02　査読無　原著論文　
