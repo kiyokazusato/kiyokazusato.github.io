@@ -119,6 +119,7 @@ i, em { font-style: italic; }
 .prose blockquote { margin: 2rem 0; padding: .2rem 0 .2rem 1.4rem; border-left: 2px solid var(--accent); font-family: var(--serif); font-size: 1.15rem; color: var(--ink); }
 .refs { list-style: none; padding: 0; font-size: .9rem; }
 .refs li { padding-left: 2em; text-indent: -2em; margin-bottom: .6em; }
+.refs a { overflow-wrap: anywhere; }
 .text-link { font-size: .85rem; font-weight: 600; text-decoration: none; letter-spacing: .02em; }
 .text-link::after { content: " →"; }
 .text-link:hover { text-decoration: underline; }
