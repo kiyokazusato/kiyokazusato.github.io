@@ -194,6 +194,13 @@ SERIES = {
 }
 
 POSTS = [
+    {'slug': 'case-04-earnings-target', 'date': '2026-12-18', 'series': 'case', 'no': 4,
+     'title': '雪嶺化学工業の決算前夜：業績予想に8,000万円届かないとき',
+     'desc': '公表した営業利益の予想に0.8億円届かない。引当金の見積りを下げるか、反応釜の修繕を来期に延ばすか、そのまま締めて説明するか。会計上の利益調整と実体的な利益調整の違いを、2年間の利益と現在価値で比べる架空のケース。',
+     'tags': ['利益調整', '業績予想', '現在価値'],
+     'takeaway_en': 'Shifting an accounting estimate only borrows profit from next year, and needs evidence to be legitimate; deferring real spending keeps the books clean but costs the firm real value.',
+     'takeaway': '会計上の見積りを動かす利益調整は、来期から利益を借りるだけで、しかも根拠がなければ許されない。修繕の先送りのような実体的な利益調整は、帳簿を正しく保ったまま、会社の価値を確かに減らす。',
+     'streams': ['RS1']},
     {'slug': 'case-03-residual-income', 'date': '2026-12-11', 'series': 'case', 'no': 3,
      'title': '白峰電装の事業部評価：ROIを下げる投資を、事業部長はなぜ断ったか',
      'desc': '会社全体では得になる10億円の新ラインを、ROIで成績を測られる事業部長は承認しない。資本コスト、現在価値、残余利益を、稟議と業績評価の言葉で一つずつ説明しながら、事業部の評価と全社の投資判断をそろえる方法を考える架空のケース。',

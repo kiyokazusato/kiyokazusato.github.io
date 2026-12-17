@@ -7,6 +7,20 @@
     <language>ja</language>
     <atom:link href="https://kiyokazusato.github.io/blog/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>雪嶺化学工業の決算前夜：業績予想に8,000万円届かないとき</title>
+      <link>https://kiyokazusato.github.io/blog/case-04-earnings-target.html</link>
+      <guid>https://kiyokazusato.github.io/blog/case-04-earnings-target.html</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0900</pubDate>
+      <description>公表した営業利益の予想に0.8億円届かない。引当金の見積りを下げるか、反応釜の修繕を来期に延ばすか、そのまま締めて説明するか。会計上の利益調整と実体的な利益調整の違いを、2年間の利益と現在価値で比べる架空のケース。</description>
+    </item>
+    <item>
+      <title>リスク中立確率を読む（2）：p*は「距離の比」である</title>
+      <link>https://kiyokazusato.github.io/blog/column-03-risk-neutral-geometry.html</link>
+      <guid>https://kiyokazusato.github.io/blog/column-03-risk-neutral-geometry.html</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0900</pubDate>
+      <description>下落率・預金の伸び・上昇率の三本の線を描くと、リスク中立確率は預金の線の位置を表す距離の比として目に見える。裁定が生じる条件と、権利の値段への応用を、動かせる計算機とともに示す。</description>
+    </item>
+    <item>
       <title>白峰電装の事業部評価：ROIを下げる投資を、事業部長はなぜ断ったか</title>
       <link>https://kiyokazusato.github.io/blog/case-03-residual-income.html</link>
       <guid>https://kiyokazusato.github.io/blog/case-03-residual-income.html</guid>
