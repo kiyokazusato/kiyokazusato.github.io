@@ -194,6 +194,13 @@ SERIES = {
 }
 
 POSTS = [
+    {'slug': 'case-05-shareholder-engagement', 'date': '2026-12-25', 'series': 'case', 'no': 5,
+     'title': '千波アセットの対話計画：3%の株主は、なぜ一人で声を上げにくいか',
+     'desc': '手元資金の厚い投資先が、NPVがマイナスの新工場を計画した。3%を持つ運用会社は、単独で対話するか、売るか、他の株主と組むか。ただ乗りの問題と運用会社の報酬の仕組みを、見込みの取り分と費用で比べる架空のケース。',
+     'tags': ['エンゲージメント', 'ただ乗り', '機関投資家'],
+     'takeaway_en': 'Engagement that creates twenty times its cost for all shareholders can still be a loss for a 3% holder who pays alone; pooling stakes makes it pay, while fee-based asset managers still bear the cost and keep little of the gain.',
+     'takeaway': '株主全体には費用の20倍の値打ちを生む対話も、費用を一人で負担する3%の株主には割に合わない。持分を寄せ集める共同の対話はこれを割に合うものにするが、預かり資産に比例する報酬のもとでは、費用を負担する運用会社の手元に残る成果はわずかである。',
+     'streams': ['RS8']},
     {'slug': 'case-04-earnings-target', 'date': '2026-12-18', 'series': 'case', 'no': 4,
      'title': '雪嶺化学工業の決算前夜：業績予想に8,000万円届かないとき',
      'desc': '公表した営業利益の予想に0.8億円届かない。引当金の見積りを下げるか、反応釜の修繕を来期に延ばすか、そのまま締めて説明するか。会計上の利益調整と実体的な利益調整の違いを、2年間の利益と現在価値で比べる架空のケース。',
