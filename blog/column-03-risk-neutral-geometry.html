@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>リスク中立確率を読む（2）：p*は「距離の比」である | 佐藤 清和（Kiyokazu Sato）</title>
-  <meta name="description" content="下落率・預金の伸び・上昇率の三本の線を描くと、リスク中立確率は預金の線の位置を表す距離の比として目に見える。裁定が生じる条件と、権利の値段への応用を、動かせる計算機とともに示す。">
+  <meta name="description" content="下落率・預金の伸び・上昇率の三本の線を描くと、リスク中立確率は預金の線の位置を表す距離の比として、あなたの目にも見えてきます。裁定が生じる条件と、権利の値段への応用を、動かせる計算機とともにお見せします。">
   <meta name="author" content="佐藤 清和（Kiyokazu Sato）">
   <meta name="robots" content="index, follow">
   <meta name="google-site-verification" content="JE9LcCgO0HDv1C4Ue33xQShNCeOCR3ClZF7HazIJD5Q">
@@ -14,14 +14,14 @@
   <meta property="og:site_name" content="佐藤 清和（Kiyokazu Sato）">
   <meta property="og:locale" content="ja_JP">
   <meta property="og:title" content="リスク中立確率を読む（2）：p*は「距離の比」である | 佐藤 清和（Kiyokazu Sato）">
-  <meta property="og:description" content="下落率・預金の伸び・上昇率の三本の線を描くと、リスク中立確率は預金の線の位置を表す距離の比として目に見える。裁定が生じる条件と、権利の値段への応用を、動かせる計算機とともに示す。">
+  <meta property="og:description" content="下落率・預金の伸び・上昇率の三本の線を描くと、リスク中立確率は預金の線の位置を表す距離の比として、あなたの目にも見えてきます。裁定が生じる条件と、権利の値段への応用を、動かせる計算機とともにお見せします。">
   <meta property="og:url" content="https://kiyokazusato.github.io/blog/column-03-risk-neutral-geometry.html">
   <meta property="og:image" content="https://kiyokazusato.github.io/assets/img/og-image.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="リスク中立確率を読む（2）：p*は「距離の比」である | 佐藤 清和（Kiyokazu Sato）">
-  <meta name="twitter:description" content="下落率・預金の伸び・上昇率の三本の線を描くと、リスク中立確率は預金の線の位置を表す距離の比として目に見える。裁定が生じる条件と、権利の値段への応用を、動かせる計算機とともに示す。">
+  <meta name="twitter:description" content="下落率・預金の伸び・上昇率の三本の線を描くと、リスク中立確率は預金の線の位置を表す距離の比として、あなたの目にも見えてきます。裁定が生じる条件と、権利の値段への応用を、動かせる計算機とともにお見せします。">
   <meta name="twitter:image" content="https://kiyokazusato.github.io/assets/img/og-image.png">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
@@ -33,7 +33,7 @@
   <link rel="stylesheet" href="/assets/css/style.css">
   <script src="/assets/js/main.js" defer></script>
   <script src="/assets/js/analytics.js" defer></script>
-  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "リスク中立確率を読む（2）：p*は「距離の比」である", "description": "下落率・預金の伸び・上昇率の三本の線を描くと、リスク中立確率は預金の線の位置を表す距離の比として目に見える。裁定が生じる条件と、権利の値段への応用を、動かせる計算機とともに示す。", "datePublished": "2026-12-18", "dateModified": "2026-12-18", "inLanguage": "ja", "author": {"@type": "Person", "@id": "https://kiyokazusato.github.io/#person", "name": "佐藤 清和"}, "publisher": {"@type": "Person", "@id": "https://kiyokazusato.github.io/#person", "name": "佐藤 清和"}, "mainEntityOfPage": "https://kiyokazusato.github.io/blog/column-03-risk-neutral-geometry.html", "image": "https://kiyokazusato.github.io/assets/img/og-image.png", "keywords": "リスク中立確率, 二項モデル, 無裁定"}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "リスク中立確率を読む（2）：p*は「距離の比」である", "description": "下落率・預金の伸び・上昇率の三本の線を描くと、リスク中立確率は預金の線の位置を表す距離の比として、あなたの目にも見えてきます。裁定が生じる条件と、権利の値段への応用を、動かせる計算機とともにお見せします。", "datePublished": "2026-12-18", "dateModified": "2026-12-18", "inLanguage": "ja", "author": {"@type": "Person", "@id": "https://kiyokazusato.github.io/#person", "name": "佐藤 清和"}, "publisher": {"@type": "Person", "@id": "https://kiyokazusato.github.io/#person", "name": "佐藤 清和"}, "mainEntityOfPage": "https://kiyokazusato.github.io/blog/column-03-risk-neutral-geometry.html", "image": "https://kiyokazusato.github.io/assets/img/og-image.png", "keywords": "リスク中立確率, 二項モデル, 無裁定"}</script>
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://kiyokazusato.github.io/"}, {"@type": "ListItem", "position": 2, "name": "Research Notes", "item": "https://kiyokazusato.github.io/blog/"}, {"@type": "ListItem", "position": 3, "name": "リスク中立確率を読む（2）：p*は「距離の比」である", "item": "https://kiyokazusato.github.io/blog/column-03-risk-neutral-geometry.html"}]}</script>
 </head>
 <body>
@@ -74,19 +74,19 @@
         <nav class="breadcrumb" aria-label="パンくずリスト"><ol><li><a href="/">Home</a></li><li><a href="/blog/">Research Notes</a></li><li aria-current="page">リスク中立確率を読む（2）：p*は「距離の比」である</li></ol></nav>
         <p class="eyebrow">Academic Column No.3 · 連載「学術コラム」第3回 · リスク中立確率 · 二項モデル · 無裁定</p>
         <h1>リスク中立確率を読む（2）：p*は「距離の比」である</h1>
-        <p class="standfirst">下落率・預金の伸び・上昇率の三本の線を描くと、リスク中立確率は預金の線の位置を表す距離の比として目に見える。裁定が生じる条件と、権利の値段への応用を、動かせる計算機とともに示す。</p>
+        <p class="standfirst">下落率・預金の伸び・上昇率の三本の線を描くと、リスク中立確率は預金の線の位置を表す距離の比として、あなたの目にも見えてきます。裁定が生じる条件と、権利の値段への応用を、動かせる計算機とともにお見せします。</p>
         <p class="byline">佐藤 清和（金沢大学）｜ <time datetime="2026-12-18">2026年12月18日</time></p>
       </div>
     </header>
     <div class="article-body">
       <div class="container">
         <div class="prose">
-<aside class="key-takeaway" aria-label="Key Takeaway"><p class="kt-h">Key Takeaway</p><p class="kt-en" lang="en">The risk-neutral weight is a ratio of distances: where the riskless growth line 1 + r sits between the down line d and the up line u.</p><p class="kt-ja">リスク中立確率は、預金の伸び1+rが、下落率dと上昇率uの間のどこを通るかを表す「距離の比」である。</p></aside>
-<p>営業部長は「好景気になる見込みは6割」と言い、財務部長は「せいぜい4割」と言う。投資審査の会議でよく見る対立である。見通しが合わないかぎり、案件の値段についても合意できないように思える。ところが、二人が「上がればどこまで、下がればどこまで」という幅と金利について合意できれば、見通しが違ったままでも、値段は一つに決まる。今回はその理由を一枚の図で示す。</p>
-<p>前回は、銀行預金を物差しにして、1年後の二つの値を平均すると今日の価格に戻る重みとして、リスク中立確率 <i>p</i>* ＝ 0.55 を求めた。式は <i>p</i>* ＝ (1 + <i>r</i> − <i>d</i>) ÷ (<i>u</i> − <i>d</i>) であった。今回はこの式を図に描く。図にすると、0.55が「好景気になる確率」ではなく、ある線の「位置」を表す数字であることがはっきりする。</p>
+<aside class="key-takeaway" aria-label="Key Takeaway"><p class="kt-h">Key Takeaway</p><p class="kt-en" lang="en">The risk-neutral weight is a ratio of distances: where the riskless growth line 1 + r sits between the down line d and the up line u.</p><p class="kt-ja">リスク中立確率は、預金の伸び1+rが、下落率dと上昇率uの間のどこを通るかを表す「距離の比」です。</p></aside>
+<p>営業部長は「好景気になる見込みは6割」と言い、財務部長は「せいぜい4割」と言います。あなたも投資審査の会議で、こうした対立を見たことがあるかもしれません。見通しが合わないかぎり、案件の値段についても合意できないように思えます。ところが、二人が「上がればどこまで、下がればどこまで」という幅と金利について合意できれば、見通しが違ったままでも、値段は一つに決まります。今回はその理由を一枚の図でお見せします。</p>
+<p>前回は、銀行預金を物差しにして、1年後の二つの値を平均すると今日の価格に戻る重みとして、リスク中立確率 <i>p</i>* ＝ 0.55 を求めました。式は <i>p</i>* ＝ (1 + <i>r</i> − <i>d</i>) ÷ (<i>u</i> − <i>d</i>) でした。今回はこの式を図に描いてみます。図にすると、0.55が「好景気になる確率」ではなく、ある線の「位置」を表す数字であることがはっきりします。</p>
 
-<h2>三本の線を描く</h2>
-<p>北陸精密工業の設例（架空）では、今日の事業価値120が、1年後には180か60になる。今日の価値を1とすると、1年後は上昇率 <i>u</i> ＝ 1.5 か下落率 <i>d</i> ＝ 0.5 である。一方、同じ120を預金すれば1年後に120×(1+0.05)=126、すなわち 1 + <i>r</i> ＝ 1.05 倍になる。今日の点から、この三つの値へ線を引く。</p>
+<h2>三本の線を描きましょう</h2>
+<p>北陸精密工業の設例（架空）では、今日の事業価値120が、1年後には180か60になります。今日の価値を1とすると、1年後は上昇率 <i>u</i> ＝ 1.5 か下落率 <i>d</i> ＝ 0.5 です。一方、同じ120を預金すれば1年後に120×(1+0.05)=126、すなわち 1 + <i>r</i> ＝ 1.05 倍になります。今日の点から、この三つの値へ線を引いてみてください。</p>
 <figure class="note-fig">
 <svg viewBox="0 0 640 280" role="img" aria-labelledby="c3-t c3-d" xmlns="http://www.w3.org/2000/svg">
 <title id="c3-t">三本の線で見るリスク中立確率</title>
@@ -109,37 +109,37 @@
 <text x="374" y="100" text-anchor="end" class="nf-sm">0.45</text>
 <text x="560" y="200" text-anchor="middle" class="nf-sm">全体の幅 u − d ＝ 1.0</text>
 </svg>
-<figcaption>図1　三本の線。d の線から 1 + r の線までの距離（0.55）が、全体の幅（1.0）に占める割合が p* である。</figcaption>
+<figcaption>図1　三本の線。d の線から 1 + r の線までの距離（0.55）が、全体の幅（1.0）に占める割合が p* です。</figcaption>
 </figure>
 
-<h2>p* は「距離の比」である</h2>
-<p>図の右端で、三本の線の高さを比べる。</p>
+<h2>p* は「距離の比」です</h2>
+<p>図の右端で、三本の線の高さを比べてみましょう。</p>
 <div class="calc">
 <p>全体の幅（d から u まで）：　<i>u</i> − <i>d</i> ＝ 1.5 − 0.5 ＝ 1.0</p>
 <p>d から 1 + r まで：　1.05 − 0.5 ＝ 0.55　→　全体に占める割合 0.55 ÷ 1.0 ＝ 0.55 ＝ <i>p</i>*</p>
 <p>1 + r から u まで：　1.5 − 1.05 ＝ 0.45　→　全体に占める割合 0.45 ÷ 1.0 ＝ 0.45 ＝ 1 − <i>p</i>*</p>
 </div>
-<p>式 (1 + <i>r</i> − <i>d</i>) ÷ (<i>u</i> − <i>d</i>) は、まさにこの比を計算している。リスク中立確率とは、預金の伸び 1 + <i>r</i> が、下落率と上昇率の間のどこに位置するかを表す数字である。0.55は「55%の確率で好景気になる」という意味ではない。「預金の線が、不景気の線から数えて全体の55%の高さを通っている」という意味である。</p>
-<p>この見方は、てこの釣り合いにたとえられる。下落率 <i>d</i> と上昇率 <i>u</i> を棒の両端に置き、預金の伸び 1 + <i>r</i> の位置を支点とする。<i>p</i>* は、棒が水平に釣り合うように両端へ配る重さの割合である。支点が <i>u</i> に近いほど、<i>u</i> の側に多くの重さを置かなければ釣り合わない。</p>
+<p>式 (1 + <i>r</i> − <i>d</i>) ÷ (<i>u</i> − <i>d</i>) は、まさにこの比を計算しています。リスク中立確率とは、預金の伸び 1 + <i>r</i> が、下落率と上昇率の間のどこに位置するかを表す数字です。0.55は「55%の確率で好景気になる」という意味ではありません。「預金の線が、不景気の線から数えて全体の55%の高さを通っている」という意味です。</p>
+<p>この見方は、てこの釣り合いにたとえられます。下落率 <i>d</i> と上昇率 <i>u</i> を棒の両端に置き、預金の伸び 1 + <i>r</i> の位置を支点とします。<i>p</i>* は、棒が水平に釣り合うように両端へ配る重さの割合です。支点が <i>u</i> に近いほど、<i>u</i> の側に多くの重さを置かなければ釣り合いません。</p>
 
 <h2>1 + r が d と u の間になければならない理由</h2>
-<p><i>p</i>* が0と1の間に収まるのは、預金の線が二本の線の間を通るときだけである（<i>d</i> ＜ 1 + <i>r</i> ＜ <i>u</i>）。この条件が崩れた極端な場合を考える。</p>
+<p><i>p</i>* が0と1の間に収まるのは、預金の線が二本の線の間を通るときだけです（<i>d</i> ＜ 1 + <i>r</i> ＜ <i>u</i>）。この条件が崩れた極端な場合を考えてみましょう。</p>
 <table class="num txt">
 <thead><tr><th>設定</th><th>何が起こるか</th><th><i>p</i>*</th></tr></thead>
 <tbody>
-<tr><td>1 + <i>r</i> ＝ 1.6（<i>u</i> より上）</td><td>120を預ければ120×(1+0.6)=192。案件は好景気の180でも預金に負ける。案件を売って預金すれば、元手なしで儲かる</td><td>1.1（1を超える）</td></tr>
-<tr><td>1 + <i>r</i> ＝ 0.4（<i>d</i> より下）</td><td>預金は120×(1−0.6)=48に減る。案件は不景気の60でも預金に勝つ。預金を崩して案件を買えば、元手なしで儲かる</td><td>−0.1（負になる）</td></tr>
-<tr><td>1 + <i>r</i> ＝ 1.05（間にある）</td><td>好景気なら案件が勝ち、不景気なら預金が勝つ。どちらが有利とも言えない</td><td>0.55</td></tr>
+<tr><td>1 + <i>r</i> ＝ 1.6（<i>u</i> より上）</td><td>120を預ければ120×(1+0.6)=192。案件は好景気の180でも預金に負けます。案件を売って預金すれば、元手なしで儲かります</td><td>1.1（1を超える）</td></tr>
+<tr><td>1 + <i>r</i> ＝ 0.4（<i>d</i> より下）</td><td>預金は120×(1−0.6)=48に減ります。案件は不景気の60でも預金に勝ちます。預金を崩して案件を買えば、元手なしで儲かります</td><td>−0.1（負になる）</td></tr>
+<tr><td>1 + <i>r</i> ＝ 1.05（間にある）</td><td>好景気なら案件が勝ち、不景気なら預金が勝ちます。どちらが有利とも言えません</td><td>0.55</td></tr>
 </tbody>
 </table>
-<p>条件が崩れると、裁定によってタダで儲かる取引が生まれる。前回見たように、そのような値段は市場に残らない。<i>p</i>* が0と1の間の重みとして使えることは、裁定がない状態と表裏一体である。</p>
+<p>条件が崩れると、裁定によってタダで儲かる取引が生まれます。前回見たように、そのような値段は市場に残りません。<i>p</i>* が0と1の間の重みとして使えることは、裁定がない状態と表裏一体なのです。</p>
 
-<h2>実確率を変えても p* は動かない</h2>
-<p>図1には、社内の見立て（好景気60%）がどこにも描かれていない。三本の線の位置は <i>u</i>・<i>d</i>・<i>r</i> だけで決まるからである。見立てが80%に変わっても、40%に変わっても、<i>p</i>* は0.55のままである。営業部長と財務部長は景気の見通しで対立していたが、二人が同じ <i>u</i>・<i>d</i>・<i>r</i> を認めるかぎり、案件の値段については同じ答えにたどり着く。値段を決めるのは見通しではなく、裁定の可能性だからである。</p>
-<p>もう一つの見方を添えておく。<i>p</i>* で平均すると、案件の価値は預金と同じ5%で伸びる（120×(1+0.05)=126）。割り引いた値を <i>p</i>* で平均すると、今日の値にちょうど戻る。平均すれば増えも減りもしない、という意味で、<i>p</i>* のもとでの割引価値は「公平な賭け」になっている。数学ではこれをマルチンゲールと呼ぶ。裁定がないことと、このような重みが存在することとの結びつきは、Harrison and Kreps（1979）によって体系的に示された。</p>
+<h2>実確率を変えても p* は動きません</h2>
+<p>図1には、社内の見立て（好景気60%）がどこにも描かれていないことに、お気づきでしょうか。三本の線の位置は <i>u</i>・<i>d</i>・<i>r</i> だけで決まるからです。見立てが80%に変わっても、40%に変わっても、<i>p</i>* は0.55のままです。営業部長と財務部長は景気の見通しで対立していましたが、二人が同じ <i>u</i>・<i>d</i>・<i>r</i> を認めるかぎり、案件の値段については同じ答えにたどり着きます。値段を決めるのは見通しではなく、裁定の可能性だからです。</p>
+<p>もう一つの見方を添えておきます。<i>p</i>* で平均すると、案件の価値は預金と同じ5%で伸びます（120×(1+0.05)=126）。割り引いた値を <i>p</i>* で平均すると、今日の値にちょうど戻ります。平均すれば増えも減りもしない、という意味で、<i>p</i>* のもとでの割引価値は「公平な賭け」になっています。数学ではこれをマルチンゲールと呼びます。裁定がないことと、このような重みが存在することとの結びつきは、Harrison and Kreps（1979）によって体系的に示されました。</p>
 
-<h2>権利の値段も同じ手順で求まる</h2>
-<p>社長が知りたいのは、事業そのものの値段ではなく、「1年待って、好景気なら自動化し、不景気ならやめる権利」の値段であった。権利の受取は、好景気なら 180 − 125 ＝ 55、不景気なら投資しないので0である。この受取に、事業と同じ重みと同じ割引を当てはめる。</p>
+<h2>権利の値段も同じ手順で求まります</h2>
+<p>社長が知りたいのは、事業そのものの値段ではなく、「1年待って、好景気なら自動化し、不景気ならやめる権利」の値段でした。権利の受取は、好景気なら 180 − 125 ＝ 55、不景気なら投資しないので0です。この受取に、事業と同じ重みと同じ割引を当てはめてみましょう。</p>
 <table class="num">
 <thead><tr><th></th><th>① 事業そのもの</th><th>② 待つ権利</th></tr></thead>
 <tbody>
@@ -148,13 +148,13 @@
 <tr><td>1年分割り引く（÷1.05）</td><td>120</td><td>28.8</td></tr>
 </tbody>
 </table>
-<p>評価の手順はまったく同じであり、違うのは評価の対象だけである。いま投資すれば NPV は −5、待つ権利を持っていれば価値は約29になる。差の約34は、悪い結果のときに降りられることの値段である。前回述べたように、権利の受取は事業よりぶれ方が激しいため、事業の割引率10%をそのまま使うことはできない。<i>p</i>* の道を通れば、その問題を避けて預金金利だけで割り引ける。</p>
+<p>評価の手順はまったく同じで、違うのは評価の対象だけです。いま投資すれば NPV は −5、待つ権利を持っていれば価値は約29になります。差の約34は、悪い結果のときに降りられることの値段です。前回述べたように、権利の受取は事業よりぶれ方が激しいため、事業の割引率10%をそのまま使うことはできません。<i>p</i>* の道を通れば、その問題を避けて預金金利だけで割り引けます。</p>
 
-<h2>自分で動かしてみる</h2>
-<p>筆者の講義では、受講者がスマートフォンで <i>u</i>・<i>d</i>・<i>r</i> を動かし、三本の線と <i>p</i>* の変化を確かめるWebアプリ（「<i>p</i>* スライダー」）を使っている。以下はその考え方を再現した簡易版である。今日の事業価値は120、投資額は125に固定してある。</p>
+<h2>ご自分で動かしてみてください</h2>
+<p>私の講義では、受講者がスマートフォンで <i>u</i>・<i>d</i>・<i>r</i> を動かし、三本の線と <i>p</i>* の変化を確かめるWebアプリ（「<i>p</i>* スライダー」）を使っています。下にあるのは、その考え方を再現した簡易版です。今日の事業価値は120、投資額は125に固定してあります。</p>
 <div class="pstar"></div>
-<p>試してほしい操作は三つある。第一に、<i>u</i> を大きく、<i>d</i> を小さくして振れ幅を上下に同じだけ広げると（たとえば <i>u</i> ＝ 2.0、<i>d</i> ＝ 0）、<i>p</i>* は0.525に下がるのに、待つ権利の価値は約58に上がる。悪いほうの受取が0で止まるからである。第二に、金利 <i>r</i> を上げると、預金の線が上へ動き、<i>p</i>* が上がる。第三に、<i>d</i> を1.05以上にするか <i>u</i> を1.05以下にすると、裁定の警告が出る。</p>
-<p>次回は、この「待つ権利」にも事業と同じ重みを使ってよい理由を、権利と同じ受取を事業の持ち分と借入れで作って確かめる。</p>
+<p>あなたに試してほしい操作は三つあります。第一に、<i>u</i> を大きく、<i>d</i> を小さくして振れ幅を上下に同じだけ広げると（たとえば <i>u</i> ＝ 2.0、<i>d</i> ＝ 0）、<i>p</i>* は0.525に下がるのに、待つ権利の価値は約58に上がります。悪いほうの受取が0で止まるからです。第二に、金利 <i>r</i> を上げると、預金の線が上へ動き、<i>p</i>* が上がります。第三に、<i>d</i> を1.05以上にするか <i>u</i> を1.05以下にすると、裁定の警告が出ます。</p>
+<p>次回は、この「待つ権利」にも事業と同じ重みを使ってよい理由を、権利と同じ受取を事業の持ち分と借入れで作って確かめます。</p>
 <script src="/assets/js/pstar.js" defer></script>
 
 <h2>参考文献</h2>

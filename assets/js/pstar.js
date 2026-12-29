@@ -49,7 +49,7 @@
       }
       svg.innerHTML = s;
       if (!ok) {
-        out.innerHTML = '<p class="ps-warn">' + (withDelta && dl > 0 ? '1+r−δ' : '1+r') + ' = ' + fmt(base, 2) + ' が d と u の間にない。p* が 0〜1 に収まらず、元手なしで儲かる取引（裁定）が生まれる設定である。</p>';
+        out.innerHTML = '<p class="ps-warn">' + (withDelta && dl > 0 ? '1+r−δ' : '1+r') + ' = ' + fmt(base, 2) + ' が d と u の間にない。p* が 0〜1 に収まらず、元手なしで儲かる取引（裁定）が生まれる設定です。</p>';
         return;
       }
       var Su = S * u, Sd = S * d;
