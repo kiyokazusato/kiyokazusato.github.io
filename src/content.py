@@ -194,6 +194,13 @@ SERIES = {
 }
 
 POSTS = [
+    {'slug': 'column-08-valuation-vs-proceeds', 'date': '2027-01-29', 'series': 'column', 'no': 8,
+     'title': 'その暗号資産、評価額どおりに売れますか：時価と手取りのあいだ',
+     'desc': '1枚10,000円の暗号資産を1,000枚持っていても、一度に売ると手取りは1,000万円になりません。自分の売りが価格を下げる「価格インパクト」を小さな数字で計算し、会計がその差を引かない理由と、資金繰りで見積もる方法を考えます。',
+     'tags': ['暗号資産', '価格インパクト', '公正価値'],
+     'takeaway_en': 'Fair value is the price of one unit times the quantity held; the cash from selling the whole position is lower when the sale itself moves the price.',
+     'takeaway': '時価は「1枚の値段 × 数量」であり、全部を売ったときの手取りではありません。差は会計の誤りではなく、資金繰りで見積もっておく数字です。',
+     'streams': ['RS0']},
     {'slug': 'column-07-clean-surplus', 'date': '2027-01-22', 'series': 'column', 'no': 7,
      'title': 'クリーンサープラスを読む：残余利益の合計がNPVに一致するわけ',
      'desc': 'ナラティブケース第3回で、新ラインの残余利益の現在価値の合計はNPVに一致しました。帳簿の出入りをすべて利益に通すというクリーンサープラス関係から、その理由を同じ数字で一歩ずつ確かめ、一致が崩れる場合もお見せします。',
