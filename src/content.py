@@ -208,6 +208,13 @@ POSTS = [
      'takeaway_en': 'Under clean surplus accounting, the present value of residual income equals NPV whatever the depreciation method; depreciation decides when the rewards show, not how much.',
      'takeaway': '帳簿の出入りをすべて利益に通すかぎり、残余利益の現在価値の合計はNPVに一致します。償却の方法は、もうけが成績に現れる時期を決めますが、合計は決めません。',
      'streams': ['RS5', 'RS4']},
+    {'slug': 'case-06-flexible-line', 'date': '2027-01-02', 'series': 'case', 'no': 6,
+     'title': '翠ヶ浜金属工業の加工ライン：転用できる設備に、8,000万円多く払うか',
+     'desc': '電池ケース専用の加工ラインは9億円、別の部品にも転用できる汎用ラインは9億8,000万円。ふつうのNPVでは専用ラインが有利だが、需要が伸び悩んだ年に転用できる権利の値打ちを二項モデルで測ると、答えが変わる。その境目を考える架空のケース。',
+     'tags': ['リアルオプション', '設備投資', '二項モデル'],
+     'takeaway_en': 'A flexible line that can be switched to another product when demand falls is worth more than a standard NPV suggests; the premium pays off only if the value in the other use is large enough.',
+     'takeaway': '需要が伸び悩んだ年に別の製品へ転用できる設備は、ふつうのNPVに表れない権利の値打ちをもつ。上乗せを払ってよいかは、転用したときの価値の見積りで決まる。',
+     'streams': ['RS4', 'RS9']},
     {'slug': 'case-05-shareholder-engagement', 'date': '2026-12-25', 'series': 'case', 'no': 5,
      'title': '千波アセットの対話計画：3%の株主は、なぜ一人で声を上げにくいか',
      'desc': '手元資金の厚い投資先が、NPVがマイナスの新工場を計画した。3%を持つ運用会社は、単独で対話するか、売るか、他の株主と組むか。ただ乗りの問題と運用会社の報酬の仕組みを、見込みの取り分と費用で比べる架空のケース。',
@@ -314,6 +321,9 @@ COMPANIONS = [
     {'slug': 'case-03-residual-income-answers', 'parent': 'case-03-residual-income', 'date': '2026-12-14',
      'title': '白峰電装の事業部評価：討議のための設問の解答例',
      'desc': 'ナラティブケース第3回「白峰電装の事業部評価」の討議のための設問2問に対する解答例。ROIで測られる事業部長が得な投資を断る理由と、残余利益で評価し直したときの違いを数値例で示す。'},
+    {'slug': 'case-06-flexible-line-answers', 'parent': 'case-06-flexible-line', 'date': '2027-01-02',
+     'title': '翠ヶ浜金属工業の加工ライン：討議のための設問の解答例',
+     'desc': 'ナラティブケース第6回「翠ヶ浜金属工業の加工ライン」の討議のための設問2問に対する解答例。需要が伸び悩んだ年の二つのラインの違いと、転用後の価値が8億円のときの選択を数値例で示す。'},
 ]
 
 # ==========================================================================
